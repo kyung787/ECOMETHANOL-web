@@ -676,30 +676,30 @@
                 </div>
 
                 <div class="lg:col-span-7 reveal">
-                    <form id="contact-form" class="bg-slate-50 rounded-2xl border border-slateBorder p-6 sm:p-10 space-y-5">
+                    <form id="contact-form" action="https://formspree.io/f/xwlbwrrj" method="POST" class="bg-slate-50 rounded-2xl border border-slateBorder p-6 sm:p-10 space-y-5">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
                                 <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_name">성함 *</label>
-                                <input type="text" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="홍길동">
+                                <input type="text" name="name" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="홍길동">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_org">소속 기관 *</label>
-                                <input type="text" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="Company / Organization">
+                                <input type="text" name="organization" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="Company / Organization">
                             </div>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
                                 <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_email">이메일 *</label>
-                                <input type="email" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="name@company.com">
+                                <input type="email" name="email" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="name@company.com">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_subject">문의 제목 *</label>
-                                <input type="text" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" data-i18n-placeholder="f_subject_ph" placeholder="투자 / 구매 / 협력 문의">
+                                <input type="text" name="subject" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" data-i18n-placeholder="f_subject_ph" placeholder="투자 / 구매 / 협력 문의">
                             </div>
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_msg">문의 내용 *</label>
-                            <textarea rows="5" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand resize-none" data-i18n-placeholder="f_msg_ph" placeholder="문의하실 내용을 입력해 주세요."></textarea>
+                            <textarea name="message" rows="5" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand resize-none" data-i18n-placeholder="f_msg_ph" placeholder="문의하실 내용을 입력해 주세요."></textarea>
                         </div>
                         <button type="submit" class="w-full sm:w-auto px-10 py-3.5 rounded-full bg-navy hover:bg-navy-light text-white font-bold text-sm tracking-wide transition-all shadow-lg shadow-navy/15" data-i18n="f_submit">
                             문의 접수하기
@@ -738,8 +738,8 @@
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
         </div>
         <div>
-            <div class="text-sm font-bold" data-i18n="toast_t">메일 앱을 여는 중입니다.</div>
-            <div class="text-xs text-slate-300" data-i18n="toast_d">메일에서 보내기를 눌러야 접수됩니다.</div>
+            <div class="text-sm font-bold" data-i18n="toast_t">문의가 정상적으로 접수되었습니다.</div>
+            <div class="text-xs text-slate-300" data-i18n="toast_d">담당자가 확인 후 신속히 회신드리겠습니다.</div>
         </div>
     </div>
 
@@ -857,7 +857,7 @@ w3_d: "라트비아 리가 그린메탄올 프로젝트.",
                 c_co: "주식회사 에코메탄올 (ECOMETHANOL Co., Ltd.)",
                 f_name: "성함 *", f_org: "소속 기관 *", f_email: "이메일 *", f_subject: "문의 제목 *", f_subject_ph: "투자 / 구매 / 협력 문의",
                 f_msg: "문의 내용 *", f_msg_ph: "문의하실 내용을 입력해 주세요.", f_submit: "문의 접수하기",
-                toast_t: "메일 앱을 여는 중입니다.", toast_d: "메일에서 보내기를 눌러야 접수됩니다."
+                toast_t: "문의가 정상적으로 접수되었습니다.", toast_d: "담당자가 확인 후 신속히 회신드리겠습니다."
             },
             en: {
 h1_r: "Asian hub",
@@ -949,7 +949,7 @@ w3_d: "Green methanol project in Riga, Latvia.",
                 c_co: "ECOMETHANOL Co., Ltd.",
                 f_name: "Name *", f_org: "Organization *", f_email: "Email *", f_subject: "Subject *", f_subject_ph: "Investment / Offtake / Partnership",
                 f_msg: "Message *", f_msg_ph: "Please describe your inquiry.", f_submit: "Send Inquiry",
-                toast_t: "Opening your mail app", toast_d: "Press send in your mail app to complete."
+                toast_t: "Your inquiry has been submitted.", toast_d: "Our team will respond shortly."
             }
         };
 
@@ -996,17 +996,33 @@ w3_d: "Green methanol project in Riga, Latvia.",
             }
         }
 
-        // Contact form toast submission
+        // Contact form Formspree submission
         const form = document.getElementById('contact-form');
         const toast = document.getElementById('toast');
-        form.addEventListener('submit', (e) => {
+        form.addEventListener('submit', async (e) => {
             e.preventDefault();
-            const v=[...form.querySelectorAll('input,textarea')].map(e=>e.value);
-            location.href='mailto:contact@eco-methanol.com?subject='+encodeURIComponent(v[3])+'&body='+encodeURIComponent(v[0]+' / '+v[1]+' / '+v[2]+'\n\n'+v[4]);
-            toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
-            setTimeout(() => {
-                toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
-            }, 4000);
+            const submitBtn = form.querySelector('button[type="submit"]');
+            submitBtn.disabled = true;
+            try {
+                const res = await fetch(form.action, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (res.ok) {
+                    form.reset();
+                    toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+                    setTimeout(() => {
+                        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+                    }, 4000);
+                } else {
+                    alert(currentLang === 'kr' ? '전송 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.' : 'Something went wrong. Please try again later.');
+                }
+            } catch (err) {
+                alert(currentLang === 'kr' ? '네트워크 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.' : 'Network error. Please try again later.');
+            } finally {
+                submitBtn.disabled = false;
+            }
         });
 
         // Scroll Reveal Observer
