@@ -60,6 +60,67 @@
         .lg-d { display: none; }
         #navbar.nav-scrolled .lg-d { display: block; }
         #navbar.nav-scrolled .lg-l { display: none; }
+
+        /* Infographic Styles */
+        .eco-ig {
+            --ig-ink: #0F1E17; --ig-sub: #5A6B62; --ig-mute: #8B9A92; --ig-line: #DDE5E0;
+            --ig-line2: #EDF2EF; --ig-surface: #FFFFFF; --ig-subtle: #F6F9F7; --ig-green: #0E7A4F;
+            --ig-green2: #35A46F; --ig-blue: #1668B3; --ig-blue2: #2C7BC4; --ig-blue-bg: #EAF2FA;
+            --ig-warn: #B8730E;
+            max-width: 758px; margin: 0 auto; padding: 2px 0 4px; color: var(--ig-ink);
+            font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased;
+        }
+        .eco-ig * { box-sizing: border-box; }
+        .eco-ig__eyebrow { font-size: 10.5px; letter-spacing: .14em; color: var(--ig-mute); font-weight: 700; margin: 0; }
+        .eco-ig__title { font-size: 21px; font-weight: 700; line-height: 1.36; margin: 7px 0 5px; letter-spacing: -.01em; }
+        .eco-ig__sub { font-size: 11.5px; color: var(--ig-sub); margin: 0; }
+        .eco-ig__kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 15px; }
+        .eco-ig__kpi { border: 0.5px solid var(--ig-line); border-radius: 8px; padding: 9px 8px; background: var(--ig-surface); }
+        .eco-ig__kpi-v { font-size: 17px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; line-height: 1.15; }
+        .eco-ig--green { color: var(--ig-green); }
+        .eco-ig--blue { color: var(--ig-blue); }
+        .eco-ig__kpi-l { font-size: 10px; color: var(--ig-sub); line-height: 1.35; margin-top: 4px; }
+        .eco-ig__pt { font-size: 12.5px; font-weight: 700; margin: 22px 0 3px; display: flex; align-items: baseline; gap: 7px; }
+        .eco-ig__pt span:first-child { font-size: 10.5px; color: var(--ig-green); font-weight: 700; }
+        .eco-ig__pd { font-size: 11px; color: var(--ig-sub); margin: 0 0 11px; line-height: 1.45; }
+        .eco-ig__bar { display: grid; grid-template-columns: 126px 1fr 74px; gap: 9px; align-items: center; margin-bottom: 7px; }
+        .eco-ig__nm { font-size: 11px; font-weight: 500; line-height: 1.3; }
+        .eco-ig__nm span { display: block; font-size: 9.5px; color: var(--ig-mute); font-weight: 400; }
+        .eco-ig__track { height: 15px; border-radius: 3px; background: var(--ig-subtle); overflow: hidden; }
+        .eco-ig__fill { height: 100%; border-radius: 3px; }
+        .eco-ig__val { font-size: 11.5px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+        .eco-ig__delta { font-size: 10.5px; color: var(--ig-sub); margin: 8px 0 0; padding: 7px 9px; border-radius: 6px; background: var(--ig-subtle); line-height: 1.5; }
+        .eco-ig__delta b { color: var(--ig-ink); }
+        .eco-ig__fig { margin: 0; }
+        .eco-ig__cap { font-size: 10.5px; color: var(--ig-sub); margin-top: 8px; padding: 7px 9px; border-radius: 6px; background: var(--ig-subtle); line-height: 1.5; }
+        .eco-ig__cap b { color: var(--ig-ink); }
+        .eco-ig__mkt { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; align-items: center; margin-top: 6px; }
+        .eco-ig__mcell { border: 0.5px solid var(--ig-line); border-radius: 8px; padding: 12px 8px; text-align: center; background: var(--ig-surface); }
+        .eco-ig__mcell--hi { border-color: var(--ig-blue2); background: var(--ig-blue-bg); }
+        .eco-ig__mv { font-size: 19px; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+        .eco-ig__ml { font-size: 10px; color: var(--ig-sub); margin-top: 3px; }
+        .eco-ig__marrow { text-align: center; }
+        .eco-ig__mx { font-size: 15px; font-weight: 700; color: var(--ig-blue); }
+        .eco-ig__mline { height: 2px; background: var(--ig-blue2); margin: 5px 12px; border-radius: 1px; }
+        .eco-ig__mcagr { font-size: 9.5px; color: var(--ig-mute); }
+        .eco-ig__caution { margin-top: 20px; border-left: 2px solid var(--ig-warn); padding: 9px 0 9px 11px; background: var(--ig-subtle); border-radius: 0 6px 6px 0; }
+        .eco-ig__caution-t { font-size: 10.5px; font-weight: 700; margin-bottom: 5px; }
+        .eco-ig__caution ul { margin: 0; padding-left: 14px; }
+        .eco-ig__caution li { font-size: 10px; color: var(--ig-sub); line-height: 1.65; }
+        .eco-ig__src { margin-top: 16px; padding-top: 11px; border-top: 1px solid var(--ig-line2); font-size: 9.5px; color: var(--ig-mute); line-height: 1.7; }
+        .eco-ig__src b { color: var(--ig-sub); }
+        .eco-ig__src span { display: block; margin-top: 5px; }
+        @media(max-width:520px) {
+            .eco-ig__kpis { grid-template-columns: repeat(2, 1fr); }
+            .eco-ig__bar { grid-template-columns: 100px 1fr 62px; }
+            .eco-ig__mkt { grid-template-columns: 1fr; }
+            .eco-ig__mline { margin: 5px 40px; }
+        }
+        @media print {
+            .eco-ig { max-width: 100%; color: #000; }
+            .eco-ig__kpi, .eco-ig__mcell, .eco-ig__caution, .eco-ig__fig { break-inside: avoid; }
+            .eco-ig__track, .eco-ig__fill, .eco-ig__mcell--hi { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
     </style>
 </head>
 <body class="bg-white text-navy font-sans antialiased selection:bg-emeraldBrand selection:text-white overflow-x-hidden">
@@ -75,6 +136,7 @@
             <nav class="hidden lg:flex items-center gap-8">
                 <a href="#necessity" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">WHY METHANOL</a>
                 <a href="#investment" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">INVESTMENT</a>
+                <a href="#impact-market" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">IMPACT</a>
                 <a href="#derisk" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">EXECUTION</a>
                 <a href="#risks" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">RISKS</a>
                 <a href="#roadmap" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">ROADMAP</a>
@@ -108,6 +170,7 @@
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slateBorder px-6 py-5 space-y-3 shadow-xl">
             <a href="#necessity" class="mobile-link block py-2 font-bold text-navy">Why Methanol</a>
             <a href="#investment" class="mobile-link block py-2 font-bold text-navy">Investment</a>
+            <a href="#impact-market" class="mobile-link block py-2 font-bold text-navy">Impact &amp; Market</a>
             <a href="#derisk" class="mobile-link block py-2 font-bold text-navy">Execution</a>
             <a href="#risks" class="mobile-link block py-2 font-bold text-navy">Risks</a>
             <a href="#roadmap" class="mobile-link block py-2 font-bold text-navy">Roadmap</a>
@@ -340,11 +403,11 @@
                         <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i1">연간 목표 생산능력</div>
                     </div>
                     <div class="border border-slateBorder rounded-xl p-5 flex flex-col justify-center">
-                        <div class="text-2xl font-extrabold text-navy">~2.0~2.3만 t</div>
-                        <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i2">연간 CO₂ 회피 참고치*</div>
+                        <div class="text-2xl font-extrabold text-navy">~19,600 t*</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i2">연간 CO₂e 회피 참고치*</div>
                     </div>
                     <div class="border border-slateBorder rounded-xl p-5 flex flex-col justify-center">
-                        <div class="text-2xl font-extrabold text-navy">~7,400 t</div>
+                        <div class="text-2xl font-extrabold text-navy">~7,400 t*</div>
                         <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i3">화석 선박유 대체 참고치*</div>
                     </div>
                     <div class="border border-slateBorder rounded-xl p-5 flex flex-col justify-center">
@@ -353,34 +416,112 @@
                     </div>
                 </div>
             </div>
-            <p class="mt-4 text-[11px] text-slate-400" data-i18n="s4_disclaimer">* CO₂ 회피량 및 화석 선박유 대체량은 발열량·연소 기준 단순 참고치이며, 제3자 LCA 검증 후 확정됩니다. 구 보도(연 10,000t / 700억 원) 대비 현행 사업계획(연 15,000t / 1,200억 원)은 경제성·규모 최적화로 상향 조정되었습니다.</p>
+            <p class="mt-4 text-[11px] text-slate-400" data-i18n="s4_disclaimer">* CO₂e 회피량 및 화석 선박유 대체량은 발열량·연소 기준 단순 참고치이며, 제3자 LCA 검증 후 확정됩니다. 구 보도(연 10,000t / 700억 원) 대비 현행 사업계획(연 15,000t / 1,200억 원)은 경제성·규모 최적화로 상향 조정되었습니다.</p>
+        </div>
+    </section>
+
+    <!-- ==================== 인포그래픽: 감축 효과 & 시장 규모 ==================== -->
+    <section id="impact-market" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="bg-white border border-slateBorder rounded-2xl p-6 sm:p-10 shadow-sm">
+                <section class="eco-ig" aria-labelledby="eco-ig-title">
+                    <p class="eco-ig__eyebrow">IMPACT &amp; MARKET</p>
+                    <h2 class="eco-ig__title" id="eco-ig-title" data-i18n="ig_title">15,000톤이 만드는 감축 효과와 시장 규모</h2>
+                    <p class="eco-ig__sub" data-i18n="ig_sub">기준일 2026. 12. · 제3자 LCA 검증 전 사업계획 참고치</p>
+
+                    <div class="eco-ig__kpis">
+                        <div class="eco-ig__kpi"><div class="eco-ig__kpi-v eco-ig--green">−70%</div><div class="eco-ig__kpi-l" data-i18n="ig_k1">연료 탄소강도<br>화석 대비</div></div>
+                        <div class="eco-ig__kpi"><div class="eco-ig__kpi-v eco-ig--green">19,600 t*</div><div class="eco-ig__kpi-l" data-i18n="ig_k2">연간 회피 CO₂e<br>Phase 1</div></div>
+                        <div class="eco-ig__kpi"><div class="eco-ig__kpi-v eco-ig--blue">14 Mt</div><div class="eco-ig__kpi-l" data-i18n="ig_k3">2035 해운<br>메탄올 수요</div></div>
+                        <div class="eco-ig__kpi"><div class="eco-ig__kpi-v eco-ig--blue">33%</div><div class="eco-ig__kpi-l" data-i18n="ig_k4">시장 연평균<br>성장률('26→'35)</div></div>
+                    </div>
+
+                    <h3 class="eco-ig__pt"><span>01</span> <span data-i18n="ig_p1_t">탄소 감축 — 규제 대응 기준</span></h3>
+                    <p class="eco-ig__pd" data-i18n="ig_p1_d">Well-to-Wake 탄소강도(gCO₂e/MJ). 낮을수록 규제 대응에 유리합니다.</p>
+                    <div class="eco-ig__bar"><div class="eco-ig__nm"><span data-i18n="ig_b_fossil">화석연료 비교지표</span><span>FuelEU 기준값</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:100%;background:#C0554A"></div></div><div class="eco-ig__val">94.0</div></div>
+                    <div class="eco-ig__bar"><div class="eco-ig__nm"><span data-i18n="ig_b_bio">산림잔재 바이오메탄올</span><span>에코메탄올 공정</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:30%;background:#35A46F"></div></div><div class="eco-ig__val">28.2</div></div>
+                    <p class="eco-ig__delta" data-i18n="ig_d1">감축 폭 <b>65.8 gCO₂e/MJ</b> · 화석연료 대비 <b>−70%</b></p>
+
+                    <h3 class="eco-ig__pt"><span>02</span> <span data-i18n="ig_p2_t">감축량 스케일 — 단계별 확장 시나리오</span></h3>
+                    <p class="eco-ig__pd" data-i18n="ig_p2_d">연간 생산능력과 그에 따른 연간 CO₂e 회피 참고치*.</p>
+                    <div class="eco-ig__bar"><div class="eco-ig__nm">태백 Phase 1<span>15,000 t/yr</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:11%;background:#35A46F"></div></div><div class="eco-ig__val">19,600 t*</div></div>
+                    <div class="eco-ig__bar"><div class="eco-ig__nm">태백 Phase 1~3 [계획]<span>105,000 t/yr</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:77%;background:#35A46F"></div></div><div class="eco-ig__val">137,000 t*</div></div>
+                    <div class="eco-ig__bar"><div class="eco-ig__nm">태백 + 리가 [계획]<span>135,000 t/yr</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:100%;background:#0E7A4F"></div></div><div class="eco-ig__val">177,000 t*</div></div>
+                    <p class="eco-ig__delta" data-i18n="ig_d2">Phase 1 생산량은 화석 선박유 <b>약 7,400톤</b>을 대체하는 열량 기준 참고치입니다.</p>
+
+                    <h3 class="eco-ig__pt"><span>03</span> <span data-i18n="ig_p3_t">시장 수요 — 전망 범위</span></h3>
+                    <p class="eco-ig__pd" data-i18n="ig_p3_d">전 세계 해운용 그린메탄올 수요 전망(백만 톤/년). 음영은 기관별 전망 범위.</p>
+                    <figure class="eco-ig__fig">
+                        <svg viewBox="0 0 678 250" width="100%" role="img" aria-label="해운용 그린메탄올 수요 전망">
+                            <line x1="70" y1="200" x2="640" y2="200" stroke="#DDE5E0" stroke-width="0.5"/>
+                            <line x1="70" y1="152.8" x2="640" y2="152.8" stroke="#EDF2EF" stroke-width="0.5" stroke-dasharray="3 3"/>
+                            <line x1="70" y1="105.6" x2="640" y2="105.6" stroke="#EDF2EF" stroke-width="0.5" stroke-dasharray="3 3"/>
+                            <line x1="70" y1="58.3" x2="640" y2="58.3" stroke="#EDF2EF" stroke-width="0.5" stroke-dasharray="3 3"/>
+                            <text x="62" y="203" text-anchor="end" font-size="11" fill="#8B9A92">0</text>
+                            <text x="62" y="156" text-anchor="end" font-size="11" fill="#8B9A92">5</text>
+                            <text x="62" y="109" text-anchor="end" font-size="11" fill="#8B9A92">10</text>
+                            <text x="62" y="61" text-anchor="end" font-size="11" fill="#8B9A92">15</text>
+                            <polygon points="110,194.3 327.8,171.7 600,105.6 600,30 327.8,143.3 110,194.3" fill="#2C7BC4" opacity="0.10"/>
+                            <polygon points="110,194.3 327.8,157.5 600,67.8 600,200 110,200" fill="#2C7BC4" opacity="0.06"/>
+                            <polyline points="110,194.3 327.8,157.5 600,67.8" fill="none" stroke="#1668B3" stroke-width="2" stroke-linejoin="round"/>
+                            <circle cx="110" cy="194.3" r="4" fill="#1668B3"/><circle cx="327.8" cy="157.5" r="4" fill="#1668B3"/><circle cx="600" cy="67.8" r="4" fill="#1668B3"/>
+                            <text x="110" y="216" text-anchor="middle" font-size="11" fill="#5A6B62">2026</text><text x="327.8" y="216" text-anchor="middle" font-size="11" fill="#5A6B62">2030</text><text x="600" y="216" text-anchor="middle" font-size="11" fill="#5A6B62">2035</text>
+                            <text x="110" y="184" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E17">0.6</text><text x="327.8" y="146" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E17">4.5</text><text x="600" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#0F1E17">14.0</text>
+                            <text x="327.8" y="134" text-anchor="middle" font-size="10.5" fill="#8B9A92">3.0 – 6.0</text><text x="600" y="44" text-anchor="middle" font-size="10.5" fill="#8B9A92">10 – 18</text>
+                            <text x="70" y="238" font-size="10.5" fill="#8B9A92">단위: 백만 톤/년 · 2030년 이후는 전망 범위</text>
+                        </svg>
+                        <figcaption class="eco-ig__cap" data-i18n="ig_cap">태백 Phase 1~3(105,000 t [계획]) 기준 물량은 2030년 수요 전망(4.5 Mt) 대비 <b>약 2.3%</b> 수준입니다.</figcaption>
+                    </figure>
+
+                    <h3 class="eco-ig__pt"><span>04</span> <span data-i18n="ig_p4_t">시장 규모 — 추정 범위 병기</span></h3>
+                    <div class="eco-ig__mkt">
+                        <div class="eco-ig__mcell"><div class="eco-ig__mv">USD 3.5B</div><div class="eco-ig__ml">2026 (범위 1.1B~3.5B)</div></div>
+                        <div class="eco-ig__marrow"><div class="eco-ig__mx">×12.6</div><div class="eco-ig__mline"></div><div class="eco-ig__mcagr">CAGR 32.5%</div></div>
+                        <div class="eco-ig__mcell eco-ig__mcell--hi"><div class="eco-ig__mv">USD 44B</div><div class="eco-ig__ml">2035 (전망)</div></div>
+                    </div>
+
+                    <div class="eco-ig__caution">
+                        <div class="eco-ig__caution-t" data-i18n="ig_c_t">함께 고려할 변수</div>
+                        <ul>
+                            <li data-i18n="ig_c1">메탄올 추진선 신규 발주 추이는 분기·기관별로 변동폭이 큼(DNV 2025 61척 → 2026년 상반기 2척 집계)</li>
+                            <li data-i18n="ig_c2">시장 규모 추정치 편차: 2026년 기준 USD 1.1B ~ 3.5B</li>
+                            <li data-i18n="ig_c3">FuelEU 크레딧 인정은 ISCC·RSB 등 인증 취득이 전제</li>
+                        </ul>
+                    </div>
+
+                    <div class="eco-ig__src">
+                        <b>산출 근거</b> · 메탄올 LHV 19.9 GJ/t, 회피량 = 생산량 × 19.9 GJ × (94 − 28.2) gCO₂e/MJ (Phase 1 19,641 tCO₂e / Phase 1~3 137,490 t / 합산 176,772 t)<br>
+                        <span>출처: IMO 4차 GHG 연구, FuelEU Maritime 기본값, DNV 2026 선박 발주 통계, 시장조사 4개사. *제3자 LCA 검증 전 참고치.</span>
+                    </div>
+                </section>
+            </div>
         </div>
     </section>
 
     <!-- ==================== S5. 실행 준비도 (4개 카드 통일) ==================== -->
-    <section id="derisk" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
+    <section id="derisk" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-10">
                 <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">04 · EXECUTION READINESS</p>
                 <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-snug" data-i18n="s5_h">초기 사업 리스크를 줄이기 위한<br>기반을 다졌습니다.</h2>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                <div class="bg-slate-50 rounded-xl border border-slateBorder p-6">
                     <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b1">부지 · 인허가</span>
                     <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t1">동점산단 · 통합환경허가</h3>
                     <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d1">동점산업단지 부지 확보, 통합환경허가 취득 및 기본설계 완료.</p>
                 </div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                <div class="bg-slate-50 rounded-xl border border-slateBorder p-6">
                     <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b2">기술 기반</span>
                     <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t2">DFB 가스화 공정</h3>
                     <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d2">상업 운전이 검증된 이중유동층 가스화 기술 적용.</p>
                 </div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                <div class="bg-slate-50 rounded-xl border border-slateBorder p-6">
                     <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b3">시공 협력</span>
                     <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t3">한국종합기술 (KECC)</h3>
                     <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d3">EPC 업무협약(MOU) 체결을 통한 설계·시공 협력.</p>
                 </div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                <div class="bg-slate-50 rounded-xl border border-slateBorder p-6">
                     <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b4">수요 · 유통 연계</span>
                     <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t4">글로벌 해운 · 트레이딩</h3>
                     <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d4">현대코퍼레이션·WW Ocean·EUKOR·장금상선 MOU 체결.</p>
@@ -390,7 +531,7 @@
     </section>
 
     <!-- ==================== S6. 리스크 및 관리 ==================== -->
-    <section id="risks" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
+    <section id="risks" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-10">
                 <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">05 · RISKS &amp; MITIGATION</p>
@@ -670,6 +811,7 @@
             <div class="flex flex-wrap gap-6 text-xs font-semibold tracking-wider uppercase">
                 <a href="#necessity" class="hover:text-white transition-colors">WHY METHANOL</a>
                 <a href="#investment" class="hover:text-white transition-colors">INVESTMENT</a>
+                <a href="#impact-market" class="hover:text-white transition-colors">IMPACT</a>
                 <a href="#derisk" class="hover:text-white transition-colors">EXECUTION</a>
                 <a href="#risks" class="hover:text-white transition-colors">RISKS</a>
                 <a href="#contact" class="hover:text-white transition-colors">IR GATE</a>
@@ -760,8 +902,23 @@
                 s4_f_note: "※ 세부 투자자 구성, 확보 현황, 항목별 자금 배분은 NDA 이후 IR 자료에서 안내합니다.",
                 s4_u_t: "자금 사용 내역", s4_u1: "EPC 설비 (DFB 가스화·정제·저장)", s4_u2: "부지 · 토목 (동점산업단지)", s4_u3: "설계 · 인허가", s4_u4: "운전자본 · 예비비",
                 s4_gate: "[IR 요청 시 공개]", s4_btn: "세부 재무·조달 자료 요청",
-                s4_i1: "연간 목표 생산능력", s4_i2: "연간 CO₂ 회피 참고치*", s4_i3: "화석 선박유 대체 참고치*", s4_i4: "리가 거점 검토용 표준 설계",
-                s4_disclaimer: "* CO₂ 회피량 및 화석 선박유 대체량은 발열량·연소 기준 단순 참고치이며, 제3자 LCA 검증 후 확정됩니다. 구 보도(연 10,000t / 700억 원) 대비 현행 사업계획(연 15,000t / 1,200억 원)은 경제성·규모 최적화로 상향 조정되었습니다.",
+                s4_i1: "연간 목표 생산능력", s4_i2: "연간 CO₂e 회피 참고치*", s4_i3: "화석 선박유 대체 참고치*", s4_i4: "리가 거점 검토용 표준 설계",
+                s4_disclaimer: "* CO₂e 회피량 및 화석 선박유 대체량은 발열량·연소 기준 단순 참고치이며, 제3자 LCA 검증 후 확정됩니다. 구 보도(연 10,000t / 700억 원) 대비 현행 사업계획(연 15,000t / 1,200억 원)은 경제성·규모 최적화로 상향 조정되었습니다.",
+                ig_title: "15,000톤이 만드는 감축 효과와 시장 규모",
+                ig_sub: "기준일 2026. 12. · 제3자 LCA 검증 전 사업계획 참고치",
+                ig_k1: "연료 탄소강도<br>화석 대비", ig_k2: "연간 회피 CO₂e<br>Phase 1", ig_k3: "2035 해운<br>메탄올 수요", ig_k4: "시장 연평균<br>성장률('26→'35)",
+                ig_p1_t: "탄소 감축 — 규제 대응 기준", ig_p1_d: "Well-to-Wake 탄소강도(gCO₂e/MJ). 낮을수록 규제 대응에 유리합니다.",
+                ig_b_fossil: "화석연료 비교지표", ig_b_bio: "산림잔재 바이오메탄올",
+                ig_d1: "감축 폭 <b>65.8 gCO₂e/MJ</b> · 화석연료 대비 <b>−70%</b>",
+                ig_p2_t: "감축량 스케일 — 단계별 확장 시나리오", ig_p2_d: "연간 생산능력과 그에 따른 연간 CO₂e 회피 참고치*.",
+                ig_d2: "Phase 1 생산량은 화석 선박유 <b>약 7,400톤</b>을 대체하는 열량 기준 참고치입니다.",
+                ig_p3_t: "시장 수요 — 전망 범위", ig_p3_d: "전 세계 해운용 그린메탄올 수요 전망(백만 톤/년). 음영은 기관별 전망 범위.",
+                ig_cap: "태백 Phase 1~3(105,000 t [계획]) 기준 물량은 2030년 수요 전망(4.5 Mt) 대비 <b>약 2.3%</b> 수준입니다.",
+                ig_p4_t: "시장 규모 — 추정 범위 병기",
+                ig_c_t: "함께 고려할 변수",
+                ig_c1: "메탄올 추진선 신규 발주 추이는 분기·기관별로 변동폭이 큼(DNV 2025 61척 → 2026년 상반기 2척 집계)",
+                ig_c2: "시장 규모 추정치 편차: 2026년 기준 USD 1.1B ~ 3.5B",
+                ig_c3: "FuelEU 크레딧 인정은 ISCC·RSB 등 인증 취득이 전제",
                 s5_h: "초기 사업 리스크를 줄이기 위한<br>기반을 다졌습니다.",
                 s5_b1: "부지 · 인허가", s5_t1: "동점산단 · 통합환경허가", s5_d1: "동점산업단지 부지 확보, 통합환경허가 취득 및 기본설계 완료.",
                 s5_b2: "기술 기반", s5_t2: "DFB 가스화 공정", s5_d2: "상업 운전이 검증된 이중유동층 가스화 기술 적용.",
@@ -833,8 +990,23 @@
                 s4_f_note: "* Detailed investor list, committed amounts, and allocations are shared in IR materials after NDA.",
                 s4_u_t: "Use of Proceeds", s4_u1: "EPC Equipment (DFB, Refining, Storage)", s4_u2: "Land & Civil (Dongjeom Complex)", s4_u3: "Engineering & Permits", s4_u4: "Working Capital & Contingency",
                 s4_gate: "[Available upon IR request]", s4_btn: "Request Detailed Financials",
-                s4_i1: "Annual target capacity", s4_i2: "Est. annual CO₂ avoided*", s4_i3: "Est. fossil bunker displaced*", s4_i4: "Reference design for Riga study",
-                s4_disclaimer: "* Estimated CO₂ avoided and fossil fuel displaced are indicative combustion-basis figures pending third-party LCA verification. The current plan (15,000 t/yr / KRW 120B) reflects an optimization over earlier media reports (10,000 t/yr / KRW 70B).",
+                s4_i1: "Annual target capacity", s4_i2: "Est. annual CO₂e avoided*", s4_i3: "Est. fossil bunker displaced*", s4_i4: "Reference design for Riga study",
+                s4_disclaimer: "* Estimated CO₂e avoided and fossil fuel displaced are indicative combustion-basis figures pending third-party LCA verification. The current plan (15,000 t/yr / KRW 120B) reflects an optimization over earlier media reports (10,000 t/yr / KRW 70B).",
+                ig_title: "Reduction Impact & Market Scale from 15,000 t/yr",
+                ig_sub: "As of Dec 2026 · Indicative business-plan figures prior to third-party LCA",
+                ig_k1: "Fuel GHG intensity<br>vs. fossil", ig_k2: "Est. CO₂e avoided<br>Phase 1 / yr", ig_k3: "2035 marine<br>methanol demand", ig_k4: "Market CAGR<br>('26→'35)",
+                ig_p1_t: "GHG Reduction — Compliance Benchmark", ig_p1_d: "Well-to-Wake GHG intensity (gCO₂e/MJ). Lower supports compliance.",
+                ig_b_fossil: "Fossil comparator", ig_b_bio: "Forest-residue biomethanol",
+                ig_d1: "Reduction of <b>65.8 gCO₂e/MJ</b> · <b>−70%</b> vs. fossil fuel",
+                ig_p2_t: "Reduction Scale — Phased Scenarios", ig_p2_d: "Annual capacity and indicative CO₂e avoided*.",
+                ig_d2: "Phase 1 output equates to roughly <b>7,400 t</b> of fossil marine fuel on an energy basis.",
+                ig_p3_t: "Market Demand — Forecast Range", ig_p3_d: "Global marine green methanol demand (Mt/yr). Shaded area shows forecast range.",
+                ig_cap: "Taebaek Phase 1–3 (105,000 t [Planned]) equals roughly <b>2.3%</b> of the 2030 demand midpoint (4.5 Mt).",
+                ig_p4_t: "Market Size — Estimate Range",
+                ig_c_t: "Key Variables to Track",
+                ig_c1: "New methanol vessel orders fluctuate across periods/sources (DNV: 61 in 2025 → 2 in H1 2026)",
+                ig_c2: "2026 market size estimates span USD 1.1B – 3.5B",
+                ig_c3: "FuelEU credit recognition requires ISCC / RSB certification",
                 s5_h: "Foundations in place to reduce<br>early-stage risk.",
                 s5_b1: "Site & Permits", s5_t1: "Dongjeom · Integrated Permit", s5_d1: "Site secured, Integrated Environmental Permit obtained, and basic engineering completed.",
                 s5_b2: "Technology", s5_t2: "DFB Gasification", s5_d2: "Commercially proven dual fluidized-bed gasification process.",
