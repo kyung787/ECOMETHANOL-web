@@ -65,8 +65,7 @@
         .eco-ig--green { color: var(--ig-green); }
         .eco-ig--blue { color: var(--ig-blue); }
         .eco-ig__kpi-l { font-size: 10px; color: var(--ig-sub); line-height: 1.35; margin-top: 4px; }
-        .eco-ig__pt { font-size: 12.5px; font-weight: 700; margin: 22px 0 3px; display: flex; align-items: baseline; gap: 7px; }
-        .eco-ig__pt span:first-child { font-size: 10.5px; color: var(--ig-green); font-weight: 700; }
+        .eco-ig__pt { font-size: 12.5px; font-weight: 700; margin: 22px 0 4px; color: var(--ig-ink); }
         .eco-ig__pd { font-size: 11px; color: var(--ig-sub); margin: 0 0 11px; line-height: 1.45; }
         .eco-ig__bar { display: grid; grid-template-columns: 126px 1fr 74px; gap: 9px; align-items: center; margin-bottom: 7px; }
         .eco-ig__nm { font-size: 11px; font-weight: 500; line-height: 1.3; }
@@ -228,7 +227,7 @@
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
                 <div class="bg-white rounded-xl border border-slateBorder p-7">
-                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">A · REGULATION COST</div>
+                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">REGULATION COST</div>
                     <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="s2_c1_t">규제 비용의 현실화</h3>
                     <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s2_c1_d">EU ETS와 FuelEU Maritime, IMO 기준이 강화되며 기존 연료의 비용 격차가 커지고 있습니다.</p>
                     <details class="mt-4 text-xs text-slate-500">
@@ -237,12 +236,12 @@
                     </details>
                 </div>
                 <div class="bg-white rounded-xl border border-slateBorder p-7">
-                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">B · DEMAND &amp; GAP</div>
+                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">DEMAND &amp; GAP</div>
                     <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="s2_c2_t">수요 선행, 공급 부재</h3>
                     <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s2_c2_d">메탄올 추진선 발주는 이어지지만 국내 생산 기반은 아직 갖춰지지 않았습니다. 국내 선사들도 해외 조달을 병행 검토하고 있습니다.</p>
                 </div>
                 <div class="bg-white rounded-xl border border-slateBorder p-7">
-                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">C · INFRASTRUCTURE</div>
+                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">INFRASTRUCTURE</div>
                     <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="s2_c3_t">인프라 호환성</h3>
                     <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s2_c3_d">상온·상압 액체 특성으로 기존 저장·벙커링 체계와 접점을 만들기 쉽고, 바이오리파이너리 및 지속가능항공유(MtJ)로 확장됩니다.</p>
                 </div>
@@ -301,7 +300,7 @@
         </div>
     </section>
 
-    <!-- ==================== S3. 수급 격차 (Supply-Demand Gap) ==================== -->
+    <!-- ==================== S2. 수급 격차 (Supply-Demand Gap) ==================== -->
     <section id="scarcity" class="py-20 sm:py-24 bg-navy-deep text-white">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-10">
@@ -333,7 +332,7 @@
         </div>
     </section>
 
-    <!-- ==================== S4. 투자 및 자금 구조 (Investment) ==================== -->
+    <!-- ==================== S3. 투자 및 자금 구조 (Investment) ==================== -->
     <section id="investment" class="py-20 sm:py-28 bg-white border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-12">
@@ -402,7 +401,7 @@
         </div>
     </section>
 
-    <!-- ==================== 인포그래픽: 감축 효과 & 시장 규모 ==================== -->
+    <!-- ==================== 인포그래픽: 감축 효과 & 시장 규모 (내부 번호 제거) ==================== -->
     <section id="impact-market" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="bg-white border border-slateBorder rounded-2xl p-6 sm:p-10 shadow-sm">
@@ -418,20 +417,20 @@
                         <div class="eco-ig__kpi"><div class="eco-ig__kpi-v eco-ig--blue">33%</div><div class="eco-ig__kpi-l" data-i18n="ig_k4">연평균 성장률<br>('26→'35)</div></div>
                     </div>
 
-                    <h3 class="eco-ig__pt"><span>01</span> <span data-i18n="ig_p1_t">연료 탄소강도 비교</span></h3>
+                    <h3 class="eco-ig__pt" data-i18n="ig_p1_t">연료 탄소강도 비교</h3>
                     <p class="eco-ig__pd" data-i18n="ig_p1_d">Well-to-Wake 기준(gCO₂e/MJ). 낮을수록 규제 대응에 유리합니다.</p>
                     <div class="eco-ig__bar"><div class="eco-ig__nm"><span data-i18n="ig_b_fossil">화석연료 비교지표</span><span>FuelEU 기준값</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:100%;background:#C0554A"></div></div><div class="eco-ig__val">94.0</div></div>
                     <div class="eco-ig__bar"><div class="eco-ig__nm"><span data-i18n="ig_b_bio">산림잔재 바이오메탄올</span><span>에코메탄올 공정</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:30%;background:#35A46F"></div></div><div class="eco-ig__val">28.2</div></div>
                     <p class="eco-ig__delta" data-i18n="ig_d1">감축 폭 <b>65.8 gCO₂e/MJ</b> · 화석연료 대비 <b>−70%</b></p>
 
-                    <h3 class="eco-ig__pt"><span>02</span> <span data-i18n="ig_p2_t">단계별 감축 규모</span></h3>
+                    <h3 class="eco-ig__pt" data-i18n="ig_p2_t">단계별 감축 규모</h3>
                     <p class="eco-ig__pd" data-i18n="ig_p2_d">연간 생산능력과 CO₂e 회피 규모.</p>
                     <div class="eco-ig__bar"><div class="eco-ig__nm">태백 Phase 1<span>15,000 t/yr</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:11%;background:#35A46F"></div></div><div class="eco-ig__val">19,600 t</div></div>
                     <div class="eco-ig__bar"><div class="eco-ig__nm">태백 Phase 1~3 계획<span>105,000 t/yr</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:77%;background:#35A46F"></div></div><div class="eco-ig__val">137,000 t</div></div>
                     <div class="eco-ig__bar"><div class="eco-ig__nm">태백 + 리가 계획<span>135,000 t/yr</span></div><div class="eco-ig__track"><div class="eco-ig__fill" style="width:100%;background:#0E7A4F"></div></div><div class="eco-ig__val">177,000 t</div></div>
                     <p class="eco-ig__delta" data-i18n="ig_d2">Phase 1 물량은 열량 기준 화석 선박유 <b>약 7,400톤</b>에 해당합니다.</p>
 
-                    <h3 class="eco-ig__pt"><span>03</span> <span data-i18n="ig_p3_t">글로벌 해운 수요 전망</span></h3>
+                    <h3 class="eco-ig__pt" data-i18n="ig_p3_t">글로벌 해운 수요 전망</h3>
                     <p class="eco-ig__pd" data-i18n="ig_p3_d">연간 수요(백만 톤). 음영은 기관별 전망 범위입니다.</p>
                     <figure class="eco-ig__fig">
                         <svg viewBox="0 0 678 250" width="100%" role="img" aria-label="해운용 그린메탄올 수요 전망">
@@ -455,15 +454,13 @@
                         <figcaption class="eco-ig__cap" data-i18n="ig_cap">태백 Phase 1~3 계획(105,000톤)은 2030년 수요 전망(4.5Mt)의 <b>약 2.3%</b> 수준입니다.</figcaption>
                     </figure>
 
-                    <h3 class="eco-ig__pt"><span>04</span> <span data-i18n="ig_p4_t">시장 규모 전망</span></h3>
+                    <h3 class="eco-ig__pt" data-i18n="ig_p4_t">시장 규모 전망</h3>
                     <div class="eco-ig__mkt">
                         <div class="eco-ig__mcell"><div class="eco-ig__mv">USD 3.5B</div><div class="eco-ig__ml">2026 (1.1B~3.5B 범위)</div></div>
                         <div class="eco-ig__marrow"><div class="eco-ig__mx">×12.6</div><div class="eco-ig__mline"></div><div class="eco-ig__mcagr">CAGR 32.5%</div></div>
                         <div class="eco-ig__mcell eco-ig__mcell--hi"><div class="eco-ig__mv">USD 44B</div><div class="eco-ig__ml">2035 전망</div></div>
                     </div>
 
-                    <div class="eco-ig__caution">
-                        <div class="eco-ig__caution-t" data-i18n="ig_c_t">함께 볼 변수</div>
                         <ul>
                             <li data-i18n="ig_c1">메탄올 추진선 발주 추이는 시기·기관별 편차가 큽니다(DNV 2025년 61척 → 2026년 상반기 2척).</li>
                             <li data-i18n="ig_c2">2026년 시장 규모 추정은 USD 1.1B~3.5B로 폭이 넓습니다.</li>
@@ -473,14 +470,14 @@
 
                     <div class="eco-ig__src">
                         <b>산출 근거</b> · 메탄올 LHV 19.9 GJ/t, 회피량 = 생산량 × 19.9 GJ × (94 − 28.2) gCO₂e/MJ (Phase 1 19,641 tCO₂e, Phase 1~3 137,490 t, 합산 176,772 t)<br>
-                        <span>출처: IMO 4차 GHG 연구, FuelEU Maritime 기본값, DNV 2026 선박 발주 통계, 시장조사 4개사. 제3자 LCA 검증 전 참고치입니다.</span>
+                        <span>출처: IMO 4차 GHG 연구, FuelEU Maritime 기본값, 시장조사 4개사. 2026년 시장 추정 범위는 USD 1.1B~3.5B이며, 규제 크레딧 인정은 인증 요건에 따릅니다. 제3자 LCA 검증 전 참고치입니다.</span>
                     </div>
                 </section>
             </div>
         </div>
     </section>
 
-    <!-- ==================== S5. 실행 기반 ==================== -->
+    <!-- ==================== S4. 실행 기반 ==================== -->
     <section id="derisk" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-10">
@@ -512,7 +509,7 @@
         </div>
     </section>
 
-    <!-- ==================== S6. 리스크 관리 ==================== -->
+    <!-- ==================== S5. 리스크 관리 ==================== -->
     <section id="risks" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-10">
@@ -534,15 +531,15 @@
                         <tr><td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r1_1">화석연료 대비 원가 격차</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r1_2">검토·협의 중</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r1_3">탄소비용 반영, 장기 오프테이크, 규모 확대</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r1_4">톤당 손익분기 단가</td></tr>
                         <tr><td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r2_1">원료(목재칩 150 t/일)</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r2_2">조달 계획 수립</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r2_3">산림 부산물 장기 공급 및 반경 관리</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r2_4">연간 물량·단가</td></tr>
                         <tr><td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r3_1">MOU → 본계약 전환</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r3_2">MOU 단계</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r3_3">장기 오프테이크 협의</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r3_4">계약 물량·기간</td></tr>
-                        <tr><td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r4_1">ISCC EU / REDcert 인증</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_2">일정 협의 중</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_3">유럽 규제 크레딧 기준 사전 검토</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_4">인증 취득 시점</td></tr>
-                        <tr><td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r5_1">라트비아 거점 계획</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_2">Pre-FEED 예정</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_3">파트너십·인허가 단계별 추진</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s6_r5_4">Pre-FEED 완료</td></tr>
+                        <tr><td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r4_1">ISCC EU / REDcert 인증</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_2">준공 후 취득 대상</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_3">사전 요건 설계 후 본심사 추진</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_4">준공 후 인증 심사 통과</td></tr>
+                        <tr><td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r5_1">라트비아 거점 계획</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_2">Pre-FEED 예정</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_3">파트너십·인허가 단계별 추진</td><td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_4">Pre-FEED 완료</td></tr>
                     </tbody>
                 </table>
             </div>
         </div>
     </section>
 
-    <!-- ==================== S7. 확장 로드맵 ==================== -->
+    <!-- ==================== S6. 확장 로드맵 ==================== -->
     <section id="roadmap" class="py-20 sm:py-28 bg-navy-deep text-white">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-12">
@@ -599,7 +596,7 @@
         </div>
     </section>
 
-    <!-- ==================== S8. 파트너십 ==================== -->
+    <!-- ==================== S7. 파트너십 ==================== -->
     <section id="partnerships" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="max-w-3xl mb-10">
@@ -685,7 +682,7 @@
         </div>
     </section>
 
-    <!-- ==================== S10. IR GATE ==================== -->
+    <!-- ==================== S8. IR GATE ==================== -->
     <section id="contact" class="py-20 sm:py-28 bg-white">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -783,7 +780,7 @@
             <h3 class="text-xl font-extrabold text-navy mb-4" data-i18n="pp_title">개인정보처리방침</h3>
             <div class="text-sm text-slate-600 space-y-3 leading-relaxed" data-i18n="pp_body">
                 <p><strong>주식회사 에코메탄올(ECOMETHANOL Co., Ltd.)</strong>은 문의 응대를 위해 아래 개인정보를 수집·이용합니다.</p>
-                <ul class="list-disc pl-5 space-y-1.5">
+                <ul class='list-disc pl-5 space-y-1.5'>
                     <li><strong>수집 항목:</strong> 성함, 소속 기관·직책, 이메일, 문의 유형, 문의 내용</li>
                     <li><strong>이용 목적:</strong> IR 자료 안내 및 사업·제휴 문의 회신</li>
                     <li><strong>보유 기간:</strong> 문의 처리 완료 후 1년(법령상 보존 의무가 있는 경우 해당 기간)</li>
@@ -869,10 +866,6 @@
                 ig_p3_t: "글로벌 해운 수요 전망", ig_p3_d: "연간 수요(백만 톤). 음영은 기관별 전망 범위입니다.",
                 ig_cap: "태백 Phase 1~3 계획(105,000톤)은 2030년 수요 전망(4.5Mt)의 <b>약 2.3%</b> 수준입니다.",
                 ig_p4_t: "시장 규모 전망",
-                ig_c_t: "함께 볼 변수",
-                ig_c1: "메탄올 추진선 발주 추이는 시기·기관별 편차가 큽니다(DNV 2025년 61척 → 2026년 상반기 2척).",
-                ig_c2: "2026년 시장 규모 추정은 USD 1.1B~3.5B로 폭이 넓습니다.",
-                ig_c3: "FuelEU 크레딧 인정은 ISCC·RSB 인증이 전제됩니다.",
                 s5_h: "초기 리스크를 낮추는<br>기반을 다졌습니다.",
                 s5_b1: "부지 · 인허가", s5_t1: "동점산단·통합환경허가·기본설계", s5_d1: "동점산업단지 부지 확보와 통합환경허가, 기본설계를 마쳤습니다.",
                 s5_b2: "기술 기반", s5_t2: "상업 운전 검증 DFB 가스화", s5_d2: "이중유동층 가스화 공정을 적용합니다.",
@@ -884,7 +877,7 @@
                 s6_r1_1: "화석연료 대비 원가 격차", s6_r1_2: "검토·협의 중", s6_r1_3: "탄소비용 반영, 장기 오프테이크, 규모 확대", s6_r1_4: "톤당 손익분기 단가",
                 s6_r2_1: "원료(목재칩 150 t/일)", s6_r2_2: "조달 계획 수립", s6_r2_3: "산림 부산물 장기 공급 및 반경 관리", s6_r2_4: "연간 물량·단가",
                 s6_r3_1: "MOU → 본계약 전환", s6_r3_2: "MOU 단계", s6_r3_3: "장기 오프테이크 협의", s6_r3_4: "계약 물량·기간",
-                s6_r4_1: "ISCC EU / REDcert 인증", s6_r4_2: "일정 협의 중", s6_r4_3: "유럽 규제 크레딧 기준 사전 검토", s6_r4_4: "인증 취득 시점",
+                s6_r4_1: "ISCC EU / REDcert 인증", s6_r4_2: "준공 후 취득 대상", s6_r4_3: "사전 요건 설계 후 본심사 추진", s6_r4_4: "준공 후 인증 심사 통과",
                 s6_r5_1: "라트비아 거점 계획", s6_r5_2: "Pre-FEED 예정", s6_r5_3: "파트너십·인허가 단계별 추진", s6_r5_4: "Pre-FEED 완료",
                 s7_h: "태백 Phase 1을 발판으로<br>확장을 검토합니다.",
                 s7_sub: "태백 Phase 1~3(105,000톤 계획)과 라트비아 리가 거점(30,000톤 계획)은 타당성과 파트너십을 검증하며 단계적으로 추진합니다.",
@@ -944,7 +937,7 @@
                 s4_u_t: "Use of Proceeds", s4_u1: "EPC Equipment (DFB, Refining, Storage)", s4_u2: "Land & Civil (Dongjeom)", s4_u3: "Engineering & Permits", s4_u4: "Working Capital & Contingency",
                 s4_gate: "Post-NDA", s4_btn: "Request IR Materials",
                 s4_i1: "Annual target capacity", s4_i2: "Annual CO₂e avoided", s4_i3: "Fossil bunker equivalent", s4_i4: "Riga study reference",
-                s4_disclaimer: "CO₂e and fossil bunker figures are indicative business-plan estimates prior to third-party LCA verification. Current plan (15,000 t/yr, KRW 120B) optimizes earlier reports (10,000 t/yr, KRW 70B).",
+                s4_disclaimer: "2026 market estimates span USD 1.1B–3.5B; regulatory credits depend on certification. CO₂e and fossil bunker figures are indicative prior to third-party LCA verification. Current plan (15,000 t/yr, KRW 120B) optimizes earlier reports (10,000 t/yr, KRW 70B).",
                 ig_title: "Reduction Impact & Market Outlook",
                 ig_sub: "As of Dec 2026 · Indicative prior to third-party LCA",
                 ig_k1: "Fuel GHG intensity<br>vs. fossil", ig_k2: "CO₂e avoided<br>Phase 1 / yr", ig_k3: "2035 marine<br>demand", ig_k4: "CAGR<br>('26→'35)",
@@ -956,10 +949,6 @@
                 ig_p3_t: "Global Marine Demand Outlook", ig_p3_d: "Annual demand (Mt). Shaded area shows forecast range.",
                 ig_cap: "Taebaek Phase 1–3 plan (105,000 t) equals roughly <b>2.3%</b> of 2030 midpoint demand (4.5 Mt).",
                 ig_p4_t: "Market Size Outlook",
-                ig_c_t: "Variables to Watch",
-                ig_c1: "Vessel orders vary by period and source (DNV: 61 in 2025 → 2 in H1 2026).",
-                ig_c2: "2026 market size estimates span USD 1.1B–3.5B.",
-                ig_c3: "FuelEU credits require ISCC / RSB certification.",
                 s5_h: "Foundations in place to reduce<br>early-stage risk.",
                 s5_b1: "Site & Permits", s5_t1: "Dongjeom · Permit · Basic Design", s5_d1: "Site secured, Integrated Environmental Permit obtained, basic design complete.",
                 s5_b2: "Technology", s5_t2: "Proven DFB Gasification", s5_d2: "Dual fluidized-bed gasification process.",
@@ -971,7 +960,7 @@
                 s6_r1_1: "Cost gap vs. fossil fuel", s6_r1_2: "Under review", s6_r1_3: "Carbon pricing, offtake, scale", s6_r1_4: "Break-even / t",
                 s6_r2_1: "Feedstock (150 t/day woodchips)", s6_r2_2: "Plan set", s6_r2_3: "Long-term forestry supply & radius", s6_r2_4: "Volume & price",
                 s6_r3_1: "MOU → Binding contract", s6_r3_2: "MOU stage", s6_r3_3: "Long-term offtake talks", s6_r3_4: "Tons & tenor",
-                s6_r4_1: "ISCC EU / REDcert", s6_r4_2: "Scheduling", s6_r4_3: "EU credit pre-review", s6_r4_4: "Certification",
+                s6_r4_1: "ISCC EU / REDcert", s6_r4_2: "Post-commissioning", s6_r4_3: "Pre-design & audit after startup", s6_r4_4: "Audit pass post-startup",
                 s6_r5_1: "Riga hub plan", s6_r5_2: "Pre-FEED pending", s6_r5_3: "Phased partner & permit work", s6_r5_4: "Pre-FEED close",
                 s7_h: "Phased expansion anchored by<br>Taebaek Phase 1.",
                 s7_sub: "Taebaek Phase 1–3 (105,000 t planned) and Riga (30,000 t planned) advance through feasibility and partner checks.",
