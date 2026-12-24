@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>ECOMETHANOL | Pioneering Zero-Emission Green Methanol</title>
-    <meta name="description" content="ECOMETHANOL develops green methanol from biomass waste for global shipping decarbonization, biorefineries, and Sustainable Aviation Fuel (Methanol-to-Jet).">
+    <title>ECOMETHANOL | 국내 첫 상업 규모 청정메탄올 프로젝트</title>
+    <meta name="description" content="ECOMETHANOL은 버려지는 바이오매스로 연 15,000톤의 청정메탄올을 생산합니다. 총사업비 1,200억 원(자본금 320억 원 + 금융조달 880억 원), 2027년 착공 및 2029년 하반기 상업생산 목표.">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="ECOMETHANOL | Pioneering Zero-Emission Green Methanol">
-    <meta property="og:description" content="Sustainable marine fuel begins in Taebaek. Green methanol for global shipping, biorefineries, and SAF.">
+    <meta property="og:title" content="ECOMETHANOL | 국내 첫 상업 규모 청정메탄올 프로젝트">
+    <meta property="og:description" content="한국의 그린메탄올 생산량 0톤을 연 15,000톤으로. 태백 동점산업단지 청정메탄올 플랜트 투자·사업 안내.">
     <meta property="og:url" content="https://eco-methanol.com">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-    <!-- Google Fonts: Inter & Pretendard Variable -->
+    <!-- Google Fonts: Inter & Noto Sans KR -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 
     <script>
         tailwind.config = {
@@ -43,94 +43,26 @@
     </script>
 
     <style>
-        /* Prevent awkward mid-word Korean line breaks globally */
-        body {
-            word-break: keep-all;
-            overflow-wrap: break-word;
-        }
-
-        /* Hero Dark Gradient Overlay for authoritative Hanwha Ocean feel */
+        body { word-break: keep-all; overflow-wrap: break-word; }
         .hero-gradient {
-            background: linear-gradient(
-                180deg,
-                rgba(7, 19, 36, 0.68) 0%,
-                rgba(7, 19, 36, 0.45) 45%,
-                rgba(7, 19, 36, 0.85) 100%
-            );
+            background: linear-gradient(180deg, rgba(7, 19, 36, 0.72) 0%, rgba(7, 19, 36, 0.48) 45%, rgba(7, 19, 36, 0.88) 100%);
         }
-
-        /* Header transitions */
-        #navbar {
-            transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease;
-        }
-        #navbar.nav-scrolled {
-            background-color: rgba(255, 255, 255, 0.98);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid #E2E8F0;
-            box-shadow: 0 4px 20px rgba(10, 25, 47, 0.06);
-        }
-        #navbar .nav-text-adaptive {
-            color: #FFFFFF;
-            transition: color 0.3s ease;
-        }
-        #navbar.nav-scrolled .nav-text-adaptive {
-            color: #0A192F;
-        }
-        #navbar .nav-link-adaptive {
-            color: rgba(255, 255, 255, 0.85);
-            transition: color 0.25s ease;
-        }
-        #navbar .nav-link-adaptive:hover {
-            color: #00A870;
-        }
-        #navbar.nav-scrolled .nav-link-adaptive {
-            color: #334155;
-        }
-        #navbar.nav-scrolled .nav-link-adaptive:hover {
-            color: #00A870;
-        }
-
-        /* Logo SVG text adaptive fill */
-        #navbar .logo-wordmark {
-            fill: #FFFFFF;
-            transition: fill 0.3s ease;
-        }
-        #navbar.nav-scrolled .logo-wordmark {
-            fill: #0A192F;
-        }
-
-        /* Scroll down indicator animation */
-        @keyframes scrollBounce {
-            0%, 100% { transform: translateY(0); opacity: 0.9; }
-            50% { transform: translateY(8px); opacity: 0.4; }
-        }
-        .animate-scroll-down {
-            animation: scrollBounce 2s infinite ease-in-out;
-        }
-
-        /* Reveal animation */
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Toast notification */
-        #toast {
-            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
-        }
-        .sea{background:linear-gradient(170deg,#1d4e6e,#0b2a45 55%,#04101f)}
-        .panels{display:flex;flex-direction:column}
-        .panel{min-height:180px;padding:2rem;display:flex;flex-direction:column;justify-content:flex-end;transition:flex-grow .5s}
-        .p1{background:linear-gradient(#14523f,#071f1a)}.p2{background:linear-gradient(#1b4d75,#071a2e)}.p3{background:linear-gradient(#3b4a5c,#0c131d)}
-        @media(min-width:1024px){.panels{flex-direction:row;height:260px}.panel{flex:1;padding:3rem}.panel:hover,.panel:focus-visible{flex-grow:1.8}}
-        .rounded-2xl,.rounded-xl{border-radius:4px}.reveal{opacity:1;transform:none}
-        .lg-d{display:none}#navbar.nav-scrolled .lg-d{display:block}#navbar.nav-scrolled .lg-l{display:none}
-        .cc-en{display:none}html[lang="en"] .cc-en{display:block}html[lang="en"] .cc-ko{display:none}
+        #navbar { transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease; }
+        #navbar.nav-scrolled { background-color: rgba(255, 255, 255, 0.98); backdrop-filter: blur(12px); border-bottom: 1px solid #E2E8F0; box-shadow: 0 4px 20px rgba(10, 25, 47, 0.06); }
+        #navbar .nav-text-adaptive { color: #FFFFFF; transition: color 0.3s ease; }
+        #navbar.nav-scrolled .nav-text-adaptive { color: #0A192F; }
+        #navbar .nav-link-adaptive { color: rgba(255, 255, 255, 0.85); transition: color 0.25s ease; }
+        #navbar .nav-link-adaptive:hover { color: #00A870; }
+        #navbar.nav-scrolled .nav-link-adaptive { color: #334155; }
+        #navbar.nav-scrolled .nav-link-adaptive:hover { color: #00A870; }
+        #toast { transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease; }
+        .sea { background: linear-gradient(170deg, #1d4e6e, #0b2a45 55%, #04101f); }
+        .lg-d { display: none; }
+        #navbar.nav-scrolled .lg-d { display: block; }
+        #navbar.nav-scrolled .lg-l { display: none; }
+        .cc-en { display: none; }
+        html[lang="en"] .cc-en { display: block; }
+        html[lang="en"] .cc-ko { display: none; }
     </style>
 </head>
 <body class="bg-white text-navy font-sans antialiased selection:bg-emeraldBrand selection:text-white overflow-x-hidden">
@@ -139,20 +71,20 @@
     <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-transparent border-b border-white/10">
         <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
             <a href="#top" class="flex items-center shrink-0 focus:outline-none" aria-label="ECOMETHANOL Home">
-                <img src="logo-light.png" alt="ECOMETHANOL" class="lg-l h-5 sm:h-6 w-auto"><img src="logo-dark.png" alt="ECOMETHANOL" class="lg-d h-5 sm:h-6 w-auto">
+                <img src="logo-light.png" alt="ECOMETHANOL" class="lg-l h-5 sm:h-6 w-auto">
+                <img src="logo-dark.png" alt="ECOMETHANOL" class="lg-d h-5 sm:h-6 w-auto">
             </a>
 
-            <!-- Desktop Navigation -->
-            <nav class="hidden lg:flex items-center gap-9">
-                <a href="#why-now" class="nav-link-adaptive py-7 text-sm font-bold">WHY NOW</a>
-                <a href="#why-ecomethanol" class="nav-link-adaptive py-7 text-sm font-bold">WHY US</a>
-                <a href="#who" class="nav-link-adaptive py-7 text-sm font-bold">WHO WE ARE</a>
-                <a href="#projects" class="nav-link-adaptive py-7 text-sm font-bold">PROJECTS</a>
-                <a href="#press" class="nav-link-adaptive py-7 text-sm font-bold">MEDIA</a>
-                <a href="#contact" class="nav-link-adaptive py-7 text-sm font-bold">CONTACT</a>
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#necessity" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">WHY METHANOL</a>
+                <a href="#investment" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">INVESTMENT</a>
+                <a href="#derisk" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">EXECUTION</a>
+                <a href="#risks" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">RISKS</a>
+                <a href="#roadmap" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">ROADMAP</a>
+                <a href="#press" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">MEDIA</a>
+                <a href="#contact" class="nav-link-adaptive py-7 text-xs font-bold tracking-wider uppercase">IR GATE</a>
             </nav>
 
-            <!-- Right Controls: Language Toggle -->
             <div class="hidden md:flex items-center gap-4 shrink-0">
                 <div class="flex items-center text-[13px] font-bold tracking-wide nav-text-adaptive" role="group" aria-label="Language Switcher">
                     <button id="btn-kr" onclick="setLanguage('kr')" class="px-2 py-1 text-emeraldBrand transition-colors">KR</button>
@@ -160,11 +92,10 @@
                     <button id="btn-en" onclick="setLanguage('en')" class="px-2 py-1 opacity-70 hover:opacity-100 transition-opacity">EN</button>
                 </div>
                 <a href="#contact" class="px-5 py-2.5 rounded-full bg-emeraldBrand hover:bg-emeraldBrand-hover text-white text-xs font-bold tracking-wider uppercase transition-all shadow-lg shadow-emeraldBrand/20" data-i18n="nav_cta">
-                    INVEST &amp; CONTACT
+                    IR 티저 요청
                 </a>
             </div>
 
-            <!-- Mobile Controls -->
             <div class="flex items-center gap-2 md:hidden">
                 <div class="flex items-center text-xs font-bold nav-text-adaptive mr-1">
                     <button id="btn-kr-m" onclick="setLanguage('kr')" class="px-1.5 py-1 text-emeraldBrand">KR</button>
@@ -172,520 +103,521 @@
                     <button id="btn-en-m" onclick="setLanguage('en')" class="px-1.5 py-1 opacity-70">EN</button>
                 </div>
                 <button id="mobile-menu-btn" class="p-2 nav-text-adaptive rounded-lg focus:outline-none" aria-label="Open Menu">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                    </svg>
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
                 </button>
             </div>
         </div>
 
-        <!-- Mobile Dropdown Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slateBorder px-6 py-5 space-y-3 shadow-xl">
-            <a href="#why-now" class="mobile-link block py-2 font-bold text-navy">Why Now</a>
-            <a href="#why-ecomethanol" class="mobile-link block py-2 font-bold text-navy">Why Us</a>
-            <a href="#who" class="mobile-link block py-2 font-bold text-navy">Who We Are</a>
-            <a href="#projects" class="mobile-link block py-2 font-bold text-navy">Projects</a>
+            <a href="#necessity" class="mobile-link block py-2 font-bold text-navy">Why Methanol</a>
+            <a href="#investment" class="mobile-link block py-2 font-bold text-navy">Investment</a>
+            <a href="#derisk" class="mobile-link block py-2 font-bold text-navy">Execution</a>
+            <a href="#risks" class="mobile-link block py-2 font-bold text-navy">Risks</a>
+            <a href="#roadmap" class="mobile-link block py-2 font-bold text-navy">Roadmap</a>
             <a href="#press" class="mobile-link block py-2 font-bold text-navy">Media</a>
-            <a href="#contact" class="mobile-link block py-2 font-bold text-navy">Contact</a>
+            <a href="#contact" class="mobile-link block py-2 font-bold text-navy">IR Gate</a>
         </div>
     </header>
 
-    <!-- ==================== Hero Section (with Dual CTA) ==================== -->
-    <section id="top" class="relative h-screen min-h-[600px] flex items-end overflow-hidden sea">
-        <img src="taebaek-plant.jpg" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+    <!-- ==================== S1. HERO: 0 → 15,000 t/yr ==================== -->
+    <section id="top" class="relative min-h-screen flex items-end overflow-hidden sea pt-24">
+        <img src="taebaek-plant.jpg" alt="태백 동점산업단지 청정메탄올 플랜트 조감도" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
         <div class="absolute inset-0 hero-gradient"></div>
-        <div class="relative z-10 max-w-7xl mx-auto w-full px-6 sm:px-8 pb-24 text-white">
-            <p class="text-emeraldBrand text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase mb-4" data-i18n="hero_badge">GLOBAL CLEAN ENERGY &amp; MARITIME DECARBONIZATION</p>
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-light leading-tight" data-i18n="hero_title">지속가능한 해양연료,<br>태백에서 시작합니다</h1>
-            <p class="mt-5 text-base sm:text-xl opacity-85 max-w-2xl" data-i18n="hero_sub">Green methanol for global shipping, biorefineries, and sustainable aviation fuel</p>
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-6 sm:px-8 pb-20 text-white">
+            <p class="text-emeraldBrand text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase mb-4" data-i18n="hero_eyebrow">REPUBLIC OF KOREA · GANGWON · TAEBAEK</p>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight max-w-4xl" data-i18n="hero_title">
+                연 15,000톤.<br>한국 선박이 태우는 기름을 지우는,<br class="hidden sm:block"> 국내 유일의 생산량.
+            </h1>
+            <p class="mt-6 text-sm sm:text-lg text-slate-200 max-w-3xl leading-relaxed" data-i18n="hero_sub">
+                국제해운은 전 세계 온실가스의 약 3%를 배출합니다. 규제는 이미 발효됐고 수요는 규제로 강제되는데, 한국에서 생산되는 청정메탄올은 아직 0톤입니다. 에코메탄올은 태백 동점산업단지에서 연 15,000톤을 생산합니다. 남은 것은 설비이고, 설비를 세우는 것은 투자입니다.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm font-bold text-emeraldBrand">
+                <span data-i18n="hero_b1">● 2027년 착공 목표</span>
+                <span data-i18n="hero_b2">● 2029년 하반기 상업생산 목표</span>
+                <span data-i18n="hero_b3">● 총사업비 1,200억 원</span>
+            </div>
             <div class="mt-9 flex flex-wrap gap-4">
-                <a href="#projects" class="px-7 py-3.5 rounded-full bg-emeraldBrand hover:bg-emeraldBrand-hover text-white text-sm font-bold tracking-wide inline-flex items-center gap-2 transition-all shadow-lg shadow-emeraldBrand/25" data-i18n="hero_cta_1">
-                    <span>프로젝트 보기</span>
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                <a href="#contact" class="px-7 py-3.5 rounded-full bg-emeraldBrand hover:bg-emeraldBrand-hover text-white text-sm font-bold tracking-wide inline-flex items-center gap-2 transition-all shadow-lg shadow-emeraldBrand/25" data-i18n="hero_cta_1">
+                    투자 안내서(티저) 요청
                 </a>
-                <a href="#contact" class="px-7 py-3.5 rounded-full border border-white/40 hover:border-white bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white text-sm font-bold tracking-wide inline-flex items-center gap-2 transition-all" data-i18n="hero_cta_2">
-                    투자 · IR 자료 요청
+                <a href="#investment" class="px-7 py-3.5 rounded-full border border-white/40 hover:border-white bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white text-sm font-bold tracking-wide inline-flex items-center gap-2 transition-all" data-i18n="hero_cta_2">
+                    1,200억 조달 구조 보기
                 </a>
             </div>
         </div>
-        <p class="absolute z-10 bottom-3 left-6 text-white/70 text-xs">태백 플랜트 조감도</p>
-        <a href="#metrics" class="absolute z-10 bottom-8 right-8 text-white text-2xl animate-scroll-down" aria-label="아래로">↓</a>
+        <a href="#metrics" class="absolute z-10 bottom-8 right-8 text-white text-2xl animate-bounce" aria-label="아래로">↓</a>
     </section>
 
-    <!-- ==================== Key Metrics Strip ==================== -->
+    <!-- ==================== METRIC STRIP ==================== -->
     <section id="metrics" class="relative z-20 bg-navy text-white border-t border-white/10">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/10 border-b lg:border-b-0 border-white/10">
-                <div class="py-8 sm:py-10 px-4 sm:px-8 text-center lg:text-left">
+            <div class="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
+                <div class="py-8 px-4 sm:px-8">
                     <div class="text-2xl sm:text-4xl font-extrabold text-emeraldBrand tracking-tight">15,000 t/yr</div>
-                    <div class="text-xs sm:text-sm text-slate-300 mt-2 font-medium" data-i18n="m1_label">태백 청정메탄올 연간 생산 규모</div>
+                    <div class="text-xs text-slate-300 mt-1.5" data-i18n="m1_label">태백 Phase 1 생산능력 (사업계획)</div>
                 </div>
-                <div class="py-8 sm:py-10 px-4 sm:px-8 text-center lg:text-left">
-                    <div class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">2027</div>
-                    <div class="text-xs sm:text-sm text-slate-300 mt-2 font-medium" data-i18n="m2_label">태백 동점산업단지 착공 목표</div>
+                <div class="py-8 px-4 sm:px-8">
+                    <div class="text-2xl sm:text-4xl font-extrabold text-emeraldBrand tracking-tight">0 t</div>
+                    <div class="text-xs text-slate-300 mt-1.5" data-i18n="m2_label">현재 한국 그린메탄올 생산량</div>
                 </div>
-                <div class="py-8 sm:py-10 px-4 sm:px-8 text-center lg:text-left">
-                    <div class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">2029</div>
-                    <div class="text-xs sm:text-sm text-slate-300 mt-2 font-medium" data-i18n="m3_label">국내 상업 생산 목표</div>
+                <div class="py-8 px-4 sm:px-8">
+                    <div class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">105,000 t/yr</div>
+                    <div class="text-xs text-slate-300 mt-1.5" data-i18n="m3_label">태백 Phase 1~3 확장 [계획]</div>
                 </div>
-                <div class="py-8 sm:py-10 px-4 sm:px-8 text-center lg:text-left">
-                    <div class="text-2xl sm:text-4xl font-extrabold text-emeraldBrand tracking-tight">2031</div>
-                    <div class="text-xs sm:text-sm text-slate-300 mt-2 font-medium" data-i18n="m4_label">라트비아 리가 그린메탄올 생산 목표</div>
+                <div class="py-8 px-4 sm:px-8">
+                    <div class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">30,000 t/yr</div>
+                    <div class="text-xs text-slate-300 mt-1.5" data-i18n="m4_label">라트비아 리가 [계획]</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== Why Now: Market Necessity ==================== -->
-    <section id="why-now" class="py-20 sm:py-28 bg-slate-50 border-b border-slateBorder">
+    <!-- ==================== S2. 필연성 (Why Methanol) ==================== -->
+    <section id="necessity" class="py-20 sm:py-28 bg-slate-50 border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="max-w-3xl mb-12 reveal">
-                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">WHY NOW · MARKET OPPORTUNITY</p>
-                <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-normal mb-4" data-i18n="wn_heading">왜 지금, 청정메탄올인가</h2>
-                <p class="text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="wn_sub">
-                    글로벌 탄소 규제는 선택이 아닌 생존 조건이 되었습니다. 청정메탄올은 수요는 폭증하지만 공급은 턱없이 부족한 대표적 성장 시장입니다.
-                </p>
+            <div class="max-w-3xl mb-12">
+                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">01 · NECESSITY</p>
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-snug mb-4" data-i18n="s2_h">선택의 문제가 아닙니다.<br>이미 발효된 비용의 문제입니다.</h2>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="s2_lead">화석연료를 태우는 선박의 운항 비용은 규제로 매년 올라갑니다. 청정연료 전환은 새로운 지출이 아니라, 이미 부과된 탄소 비용을 피하는 일입니다.</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
-                <div class="bg-white rounded-2xl border border-slateBorder p-7 hover:border-emeraldBrand transition-colors">
-                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">01 · MANDATORY REGULATION</div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3" data-i18n="wn_c1_t">해운 탄소규제가 만드는 필수 시장</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="wn_c1_d">EU ETS, FuelEU Maritime 및 IMO 배출 규제 강화로 화석연료 선박의 비용 부담이 급증하고 있습니다. 국내에서도 「석유 및 석유대체연료 사업법」상 바이오메탄올이 석유대체연료로 명시되어 있으며, 「녹색해운항로법」과 「북극항로 활용 촉진 및 연관산업 육성에 관한 특별법」을 통해 친환경 선박연료 생태계 조성이 제도화되고 있어 청정메탄올은 즉시 상용화 가능한 가장 현실적인 대안입니다.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-white rounded-xl border border-slateBorder p-7">
+                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">01 · PRICED REGULATION</div>
+                    <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="s2_c1_t">규제가 만든 가격</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s2_c1_d">EU ETS, FuelEU Maritime, IMO 배출 규제로 화석연료 선박에는 매년 더 큰 탄소 비용이 붙습니다. 그 비용 차이가 곧 청정메탄올의 가격 경쟁력이 됩니다.</p>
+                    <details class="mt-4 text-xs text-slate-500">
+                        <summary class="cursor-pointer font-bold text-navy hover:text-emeraldBrand" data-i18n="s2_law_toggle">국내 관련 법적 근거 보기</summary>
+                        <p class="mt-2 leading-relaxed" data-i18n="s2_law_body">국내에서는 「석유 및 석유대체연료 사업법」상 바이오메탄올이 석유대체연료로 명시되어 있으며, 「녹색해운항로법」과 「북극항로 활용 촉진 및 연관산업 육성에 관한 특별법」을 통해 친환경 선박연료 생태계 조성이 제도화되고 있습니다.</p>
+                    </details>
                 </div>
-                <div class="bg-white rounded-2xl border border-slateBorder p-7 hover:border-emeraldBrand transition-colors">
-                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">02 · SUPPLY-DEMAND GAP</div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3" data-i18n="wn_c2_t">선박 발주 대비 극심한 공급 부족</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="wn_c2_d">글로벌 선사들의 메탄올 추진선 발주 속도를 실제 청정메탄올 생산 설비가 따라가지 못하고 있습니다. 선제적으로 생산 거점을 확보하는 기업이 시장을 주도합니다.</p>
+                <div class="bg-white rounded-xl border border-slateBorder p-7">
+                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">02 · FORCED DEMAND</div>
+                    <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="s2_c2_t">규제가 강제한 수요</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s2_c2_d">메탄올 추진선 발주는 계속되는데 국내 생산 설비는 0입니다. 한국계 선박은 이미 해외에서 연료를 수입해 싣고 있습니다. 수요는 실증됐고, 국내 공급만 없습니다.</p>
                 </div>
-                <div class="bg-white rounded-2xl border border-slateBorder p-7 hover:border-emeraldBrand transition-colors">
-                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">03 · MULTI-INDUSTRY PLATFORM</div>
-                    <h3 class="text-xl font-extrabold text-navy mb-3" data-i18n="wn_c3_t">항공유·화학까지 확장되는 플랫폼</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="wn_c3_d">선박연료에 머무르지 않고 바이오리파이너리 기초원료와 지속가능항공유(Methanol-to-Jet, MtJ)로 확장되어 장기적인 수요 다각화와 수익성을 확보할 수 있습니다.</p>
+                <div class="bg-white rounded-xl border border-slateBorder p-7">
+                    <div class="text-emeraldBrand font-extrabold text-xs tracking-wider uppercase mb-3">03 · DROP-IN INFRASTRUCTURE</div>
+                    <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="s2_c3_t">대체 불가능한 연료 (인프라 호환)</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s2_c3_d">메탄올은 상온·상압 액체라 기존 저장탱크와 벙커링 설비를 그대로 쓸 수 있습니다. 또한 바이오리파이너리 기초원료와 지속가능항공유(MtJ)로도 확장됩니다.</p>
+                </div>
+            </div>
+
+            <!-- Fuel Comparison Table -->
+            <div class="bg-white rounded-xl border border-slateBorder overflow-hidden">
+                <div class="px-6 py-4 bg-navy text-white flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <h3 class="text-sm font-extrabold tracking-wide" data-i18n="fc_title">차세대 선박연료 비교 (상온·상압 인프라 기준)</h3>
+                    <span class="text-[11px] text-slate-300" data-i18n="fc_note">일반적 물성·인프라 기준 비교</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-slate-50 border-b border-slateBorder text-xs text-slate-500 uppercase">
+                            <tr>
+                                <th class="px-6 py-3.5 font-bold" data-i18n="fc_h0">항목</th>
+                                <th class="px-6 py-3.5 font-extrabold text-emeraldBrand" data-i18n="fc_h1">청정메탄올</th>
+                                <th class="px-6 py-3.5 font-bold">LNG</th>
+                                <th class="px-6 py-3.5 font-bold" data-i18n="fc_h3">암모니아</th>
+                                <th class="px-6 py-3.5 font-bold" data-i18n="fc_h4">액화수소</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slateBorder">
+                            <tr>
+                                <td class="px-6 py-3.5 font-semibold text-navy" data-i18n="fc_r1">상온·상압 액체</td>
+                                <td class="px-6 py-3.5 font-extrabold text-emeraldBrand" data-i18n="fc_yes">예</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_no">아니오 (-162°C)</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_no2">아니오</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_no3">아니오 (-253°C)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-3.5 font-semibold text-navy" data-i18n="fc_r2">기존 인프라 재사용</td>
+                                <td class="px-6 py-3.5 font-extrabold text-emeraldBrand" data-i18n="fc_ok">가능</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_part">부분 가능</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_imp">제한적</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_imp2">어려움</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-3.5 font-semibold text-navy" data-i18n="fc_r3">독성 / 누출 이슈</td>
+                                <td class="px-6 py-3.5 font-extrabold text-emeraldBrand" data-i18n="fc_low">낮음</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_lng">메탄 누출 우려</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_high">높음</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_low2">낮음 (폭발 주의)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-3.5 font-semibold text-navy" data-i18n="fc_r4">상업 공급 실적</td>
+                                <td class="px-6 py-3.5 font-extrabold text-emeraldBrand" data-i18n="fc_s1">축적 중</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_s2">성숙</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_s3">초기</td>
+                                <td class="px-6 py-3.5 text-slate-600" data-i18n="fc_s4">극초기</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== Why ECOMETHANOL: Investment De-risking (Non-sensitive) ==================== -->
-    <section id="why-ecomethanol" class="py-20 sm:py-28 bg-white border-b border-slateBorder">
+    <!-- ==================== S3. 희소성 (Demand vs Supply Gap) ==================== -->
+    <section id="scarcity" class="py-20 sm:py-24 bg-navy-deep text-white">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="max-w-3xl mb-12 reveal">
-                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">WHY ECOMETHANOL</p>
-                <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-normal mb-4" data-i18n="we_heading">투자 관점의 4대 핵심 경쟁력</h2>
-                <p class="text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="we_sub">
-                    단순한 구상을 넘어 부지, 수요처, 검증된 기술, 글로벌 확장 로드맵까지 실행 기반을 갖춘 프로젝트입니다.
-                </p>
+            <div class="max-w-3xl mb-10">
+                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">02 · SCARCITY</p>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-snug mb-3" data-i18n="s3_h">수요는 규제가 만들었습니다.<br>공급은 아직 없습니다.</h2>
+                <p class="text-sm sm:text-base text-slate-300" data-i18n="s3_sub">우리가 파는 것은 연료가 아닙니다. 규제를 통과할 수 있는 국내 유일의 조달처입니다.</p>
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
-                <div class="border-t-2 border-emeraldBrand pt-5 bg-slate-50 p-6 rounded-xl">
-                    <div class="text-xs font-extrabold text-emeraldBrand uppercase tracking-wider mb-2">EXECUTION READINESS</div>
-                    <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="we_c1_t">부지 확보 및 사업 실행력</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="we_c1_d">태백 동점산업단지 부지 확보를 마치고 단계별 확장 기반을 구축했습니다. 세부 사업 구조 및 인허가 현황은 미팅 시 상세 공유합니다.</p>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <div class="md:col-span-5 border border-white/15 bg-white/5 rounded-xl p-7">
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3" data-i18n="s3_d_lbl">DEMAND (수요)</p>
+                    <ul class="space-y-2.5 text-sm text-slate-200">
+                        <li data-i18n="s3_d1">• 글로벌 메탄올 추진선 발주 지속 증가</li>
+                        <li data-i18n="s3_d2">• EU·IMO 탄소 비용 부과로 전환 강제</li>
+                        <li data-i18n="s3_d3">• 오프테이크·트레이딩 MOU 4개사 체결</li>
+                    </ul>
                 </div>
-                <div class="border-t-2 border-navy pt-5 bg-slate-50 p-6 rounded-xl">
-                    <div class="text-xs font-extrabold text-navy uppercase tracking-wider mb-2">OFFTAKE PIPELINE</div>
-                    <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="we_c2_t">글로벌 수요처 네트워크</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="we_c2_d">현대코퍼레이션, Wallenius Wilhelmsen, EUKOR, 장금상선 등 글로벌 해운·물류 파트너들과 MOU를 체결해 수요 연계 기반을 확보했습니다.</p>
+                <div class="md:col-span-2 text-center py-2">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-emeraldBrand text-white text-xs font-extrabold tracking-widest">GAP ▶▶▶</span>
                 </div>
-                <div class="border-t-2 border-emeraldBrand pt-5 bg-slate-50 p-6 rounded-xl">
-                    <div class="text-xs font-extrabold text-emeraldBrand uppercase tracking-wider mb-2">PROVEN TECH &amp; EPC</div>
-                    <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="we_c3_t">검증된 기술 및 EPC 협력</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="we_c3_d">상업 운전이 검증된 이중유동층(DFB) 가스화 공정을 적용하며, 한국종합기술(KECC)과의 EPC 업무협약으로 시공 안정성을 높였습니다.</p>
-                </div>
-                <div class="border-t-2 border-navy pt-5 bg-slate-50 p-6 rounded-xl">
-                    <div class="text-xs font-extrabold text-navy uppercase tracking-wider mb-2">GLOBAL SCALABILITY</div>
-                    <h3 class="text-lg font-extrabold text-navy mb-2.5" data-i18n="we_c4_t">아시아–유럽 양대 거점 확장</h3>
-                    <p class="text-sm text-slate-600 leading-relaxed" data-i18n="we_c4_d">태백 Phase 1~3(총 105,000 TPA) 모델을 유럽 라트비아 리가 자유항(30,000 TPA)으로 그대로 이식해 글로벌 공급망을 완성합니다.</p>
+                <div class="md:col-span-5 border border-emeraldBrand/50 bg-emeraldBrand/10 rounded-xl p-7">
+                    <p class="text-xs font-bold text-emeraldBrand uppercase tracking-wider mb-3" data-i18n="s3_s_lbl">SUPPLY (국내 공급)</p>
+                    <ul class="space-y-2.5 text-sm text-white font-semibold">
+                        <li data-i18n="s3_s1">• 현재 한국 그린메탄올 생산량: 0 t</li>
+                        <li data-i18n="s3_s2">• 태백 Phase 1 (2029 하반기 목표): 15,000 t/yr</li>
+                        <li data-i18n="s3_s3">• 태백 Phase 1~3 확장 [계획]: 105,000 t/yr</li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== Taebaek Story ==================== -->
-    <section id="taebaek" class="bg-navy-deep text-white py-24 sm:py-32">
-        <div class="max-w-6xl mx-auto px-6 sm:px-8">
-            <h2 class="text-3xl sm:text-5xl font-light leading-tight" data-i18n="tb_h"></h2>
-            <p class="mt-6 max-w-2xl text-slate-300 leading-relaxed" data-i18n="tb_past"></p>
-            <div class="mt-10 grid sm:grid-cols-2 gap-3">
-                <img src="tb-past1.jpg" alt="태백 석탄 생산 시설" class="w-full h-full object-cover">
-                <img src="tb-past2.jpg" alt="갱도를 걷는 광부들" class="w-full h-full object-cover">
-            </div>
-            <h2 class="mt-24 text-3xl sm:text-5xl font-light leading-tight text-emeraldBrand" data-i18n="tb_h2"></h2>
-            <p class="mt-6 max-w-2xl text-slate-300 leading-relaxed" data-i18n="tb_now"></p>
-            <div class="mt-10 grid sm:grid-cols-2 gap-3">
-                <img src="tb-future1.jpg" alt="청정에너지 산업 이미지" class="w-full h-full object-cover">
-                <img src="tb-future2.jpg" alt="친환경 연료 이미지" class="w-full h-full object-cover">
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== Who We Are ==================== -->
-    <section id="who" class="py-24 sm:py-32 px-6 text-center bg-white">
-        <p class="text-emeraldBrand font-bold mb-6">WHO WE ARE</p>
-        <h2 class="text-3xl sm:text-6xl font-light text-navy leading-tight" data-i18n="who_t"></h2>
-        <p class="mt-8 max-w-3xl mx-auto text-slate-600 leading-relaxed" data-i18n="who_d"></p>
-        <figure class="mt-12 max-w-5xl mx-auto">
-            <img src="who is ecomethanol.png" alt="숲과 산림 부산물에서 청정메탄올, 선박 연료, 지속가능항공유(SAF)로 이어지는 탄소중립 밸류체인" class="w-full h-auto rounded-xl border border-slateBorder shadow-lg">
-        </figure>
-    </section>
-
-    <!-- ==================== Carbon Cycle ==================== -->
-    <section id="carbon" class="py-24 sm:py-32 bg-slate-50">
-        <div class="max-w-7xl mx-auto px-6 sm:px-8">
-            <h2 class="text-3xl sm:text-5xl font-light text-navy leading-tight" data-i18n="cy_h"></h2>
-            <p class="mt-5 max-w-2xl text-slate-600" data-i18n="cy_i"></p>
-            <div class="mt-14">
-                <h3 class="text-2xl sm:text-4xl font-bold text-navy" data-i18n="bio_t"></h3>
-                <p class="mt-4 text-lg sm:text-xl font-bold text-emeraldBrand" data-i18n="bio_h"></p>
-                <ul class="mt-4 list-disc pl-5 space-y-2 text-slate-700">
-                    <li data-i18n="bio_1"></li>
-                    <li data-i18n="bio_2"></li>
-                </ul>
-            </div>
-            <figure class="mt-10 bg-white border border-slateBorder p-2 sm:p-6 overflow-x-auto">
-                <img src="carbon-cycle-ko.png" alt="2050 탄소중립 사회 탄소 순환도" class="cc-ko w-full min-w-[640px] max-w-5xl mx-auto">
-                <img src="carbon-cycle.png" alt="Carbon Neutral Society 2050 carbon cycle diagram" class="cc-en w-full min-w-[640px] max-w-5xl mx-auto">
-            </figure>
-            <ol class="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-                <li class="border-t-2 border-emeraldBrand pt-5"><span class="text-4xl font-light text-emeraldBrand">1</span><h3 class="text-lg font-bold mt-3 mb-2" data-i18n="cy1_t"></h3><p class="text-sm text-slate-600 leading-relaxed" data-i18n="cy1_d"></p></li>
-                <li class="border-t-2 border-emeraldBrand pt-5"><span class="text-4xl font-light text-emeraldBrand">2</span><h3 class="text-lg font-bold mt-3 mb-2" data-i18n="cy2_t"></h3><p class="text-sm text-slate-600 leading-relaxed" data-i18n="cy2_d"></p></li>
-                <li class="border-t-2 border-emeraldBrand pt-5"><span class="text-4xl font-light text-emeraldBrand">3</span><h3 class="text-lg font-bold mt-3 mb-2" data-i18n="cy3_t"></h3><p class="text-sm text-slate-600 leading-relaxed" data-i18n="cy3_d"></p></li>
-                <li class="border-t-2 border-emeraldBrand pt-5"><span class="text-4xl font-light text-emeraldBrand">4</span><h3 class="text-lg font-bold mt-3 mb-2" data-i18n="cy4_t"></h3><p class="text-sm text-slate-600 leading-relaxed" data-i18n="cy4_d"></p></li>
-            </ol>
-            <p class="mt-8 font-bold text-emeraldBrand" data-i18n="cy_loop"></p>
-            <div class="mt-10 grid md:grid-cols-2 gap-4">
-                <p class="p-6 bg-white border border-slateBorder" data-i18n="cy_fossil"></p>
-                <p class="p-6 bg-navy text-white" data-i18n="cy_green"></p>
-            </div>
-            <p class="mt-5 text-xs text-slate-500" data-i18n="cy_note"></p>
-        </div>
-    </section>
-
-    <!-- ==================== What we do ==================== -->
-    <section id="what" class="bg-navy-deep text-white">
-        <div class="px-6 sm:px-8 max-w-7xl mx-auto py-10">
-            <p class="text-emeraldBrand font-bold mb-3">WHAT WE DO</p>
-            <h2 class="text-3xl sm:text-5xl font-light" data-i18n="what_t"></h2>
-        </div>
-        <div class="panels">
-            <a href="#projects" class="panel p1"><h3 class="text-2xl sm:text-3xl font-bold" data-i18n="w1_t"></h3><p class="mt-3 text-sm leading-relaxed" data-i18n="w1_d"></p></a>
-            <a href="#nsr" class="panel p2"><h3 class="text-2xl sm:text-3xl font-bold" data-i18n="w2_t"></h3><p class="mt-3 text-sm leading-relaxed" data-i18n="w2_d"></p></a>
-            <a href="#projects" class="panel p3"><h3 class="text-2xl sm:text-3xl font-bold" data-i18n="w3_t"></h3><p class="mt-3 text-sm leading-relaxed" data-i18n="w3_d"></p></a>
-        </div>
-    </section>
-
-    <!-- ==================== Northern Sea Route (NSR) Green Marine Fuel Hub ==================== -->
-    <section id="nsr" class="py-20 sm:py-28 bg-navy-deep text-white relative overflow-hidden">
-        <div class="mb-20">
-            <div class="max-w-4xl mx-auto px-6 text-center mb-10">
-                <h2 class="text-3xl sm:text-5xl font-light leading-tight" data-i18n="ar_h"></h2>
-                <p class="mt-6 text-slate-300 leading-relaxed" data-i18n="ar_p"></p>
-            </div>
-            <figure class="max-w-7xl mx-auto">
-                <img src="arctic-bear.jpg" alt="북극 유빙 위의 어미 북극곰과 새끼" class="w-full h-auto">
-                <figcaption class="px-6 mt-2 text-xs text-slate-400" data-i18n="ar_c"></figcaption>
-            </figure>
-        </div>
+    <!-- ==================== S4. 투자 필요 (1,200억 조달 구조) ==================== -->
+    <section id="investment" class="py-20 sm:py-28 bg-white border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="max-w-3xl mb-12 reveal">
-                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">NORTHERN SEA ROUTE</p>
-                <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-normal mb-5" data-i18n="nsr_heading">
-                    북극항로 양 끝단을 잇는<br>청정 선박연료 허브
-                </h2>
-                <p class="text-sm sm:text-base text-slate-300 leading-relaxed" data-i18n="nsr_intro">
-                    아시아와 유럽을 연결하는 북극항로(NSR)는 기존 수에즈 운하 대비 항해 거리를 약 40% 단축합니다. 에코메탄올은 대한민국 태백과 라트비아 리가를 양대 거점으로 삼아 친환경 선박연료 공급망을 구축합니다.
+            <div class="max-w-3xl mb-12">
+                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">03 · INVESTMENT</p>
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-snug mb-4" data-i18n="s4_h">투자는 선택이 아니라,<br>이 사업의 유일한 스위치입니다.</h2>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed" data-i18n="s4_sub">
+                    총사업비 1,200억 원의 선행 투자가 있어야 연 15,000톤이 생산되고, 국내 선박이 기름 대신 청정연료를 실을 수 있습니다. 투자가 없으면 생산은 0이고, 배출은 그대로입니다.
                 </p>
             </div>
 
-            <div class="flex flex-col items-center max-w-4xl mx-auto mb-14">
-                <div class="w-full border border-white/20 bg-white/5 p-7 text-center">
-                    <img src="taebaek-plant.jpg" alt="" class="w-48 h-48 mx-auto mb-5 rounded-full object-cover border-4 border-emeraldBrand">
-                    <p class="text-emeraldBrand font-bold" data-i18n="h1_r"></p>
-                    <h4 class="text-3xl font-bold mt-2" data-i18n="h1_n"></h4>
-                    <p class="mt-3 text-sm text-slate-300 leading-relaxed" data-i18n="h1_d"></p>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Funding Structure -->
+                <div class="border border-slateBorder rounded-xl p-7 bg-slate-50">
+                    <h3 class="text-lg font-extrabold text-navy mb-5" data-i18n="s4_f_t">총사업비 조달 구조</h3>
+                    <table class="w-full text-sm">
+                        <tbody class="divide-y divide-slateBorder">
+                            <tr>
+                                <td class="py-3 font-semibold text-navy" data-i18n="s4_f_eq">자본금 (Equity)</td>
+                                <td class="py-3 text-right font-extrabold text-emeraldBrand">320억 원 (26.7%)</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 font-semibold text-navy" data-i18n="s4_f_dt">금융조달 (Debt / PF 등)</td>
+                                <td class="py-3 text-right font-extrabold text-navy">880억 원 (73.3%)</td>
+                            </tr>
+                            <tr class="font-extrabold">
+                                <td class="pt-4 text-navy" data-i18n="s4_f_sum">합계</td>
+                                <td class="pt-4 text-right text-navy text-base">1,200억 원 (100%)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="mt-5 text-xs text-slate-500 leading-relaxed" data-i18n="s4_f_note">※ 세부 투자자 구성, 확보액 및 사용 내역은 [IR 요청 시 공개]됩니다.</p>
                 </div>
-                <div class="w-full text-center py-4">
-                    <span class="block w-1 h-10 bg-red-500 mx-auto"></span>
-                    <img src="nsr-route.jpg" alt="한국과 라트비아를 잇는 북극항로 지도" class="w-full h-auto my-3">
-                    <p class="font-bold mb-3" data-i18n="h_route"></p>
-                    <span class="block w-1 h-10 bg-red-500 mx-auto"></span>
+
+                <!-- Use of Proceeds -->
+                <div class="border border-slateBorder rounded-xl p-7 bg-slate-50 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-extrabold text-navy mb-5" data-i18n="s4_u_t">자금 사용 내역</h3>
+                        <ul class="space-y-3 text-sm text-slate-600">
+                            <li class="flex justify-between"><span data-i18n="s4_u1">EPC 설비 (DFB 가스화·정제·저장)</span><span class="font-bold text-slate-400">[IR 요청 시 공개]</span></li>
+                            <li class="flex justify-between"><span data-i18n="s4_u2">부지 · 토목 (동점산업단지)</span><span class="font-bold text-slate-400">[IR 요청 시 공개]</span></li>
+                            <li class="flex justify-between"><span data-i18n="s4_u3">설계 · 인허가</span><span class="font-bold text-slate-400">[IR 요청 시 공개]</span></li>
+                            <li class="flex justify-between"><span data-i18n="s4_u4">운전자본 · 예비비</span><span class="font-bold text-slate-400">[IR 요청 시 공개]</span></li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="mt-6 w-full py-3 rounded-lg bg-navy hover:bg-navy-light text-white text-xs font-bold text-center tracking-wider uppercase transition-colors" data-i18n="s4_btn">세부 재무·조달 자료 요청</a>
                 </div>
-                <div class="w-full border border-white/20 bg-white/5 p-7 text-center">
-                    <img src="latvia.jpg" alt="" class="w-48 h-48 mx-auto mb-5 rounded-full object-cover border-4 border-emeraldBrand">
-                    <p class="text-emeraldBrand font-bold" data-i18n="h2_r"></p>
-                    <h4 class="text-3xl font-bold mt-2" data-i18n="h2_n"></h4>
-                    <p class="mt-3 text-sm text-slate-300 leading-relaxed" data-i18n="h2_d"></p>
+
+                <!-- Impact Cards -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="border border-slateBorder rounded-xl p-5 flex flex-col justify-center">
+                        <div class="text-2xl font-extrabold text-emeraldBrand">15,000 t</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i1">연간 청정메탄올 생산능력</div>
+                    </div>
+                    <div class="border border-slateBorder rounded-xl p-5 flex flex-col justify-center">
+                        <div class="text-2xl font-extrabold text-navy">~2.0~2.3만 t</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i2">연간 CO₂ 회피 추정치*</div>
+                    </div>
+                    <div class="border border-slateBorder rounded-xl p-5 flex flex-col justify-center">
+                        <div class="text-2xl font-extrabold text-navy">~7,400 t</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i3">화석 선박유 대체 추정치*</div>
+                    </div>
+                    <div class="border border-slateBorder rounded-xl p-5 flex flex-col justify-center">
+                        <div class="text-2xl font-extrabold text-emeraldBrand">1 Model</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="s4_i4">리가 복제용 표준 설계</div>
+                    </div>
                 </div>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
-                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-7 hover:border-[#009E6D]/60 transition-colors">
-                    <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-5" style="background-color: rgba(0, 158, 109, 0.16); color: #009E6D;">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3l8 4v5c0 5.25-3.438 9.938-8 11-4.562-1.062-8-5.75-8-11V7l8-4z"/></svg>
-                    </div>
-                    <h3 class="text-lg font-extrabold text-white mb-2.5" data-i18n="nsr_c1_t">북극 생태계 보호 및 블랙카본 감축</h3>
-                    <p class="text-sm text-slate-300 leading-relaxed" data-i18n="nsr_c1_d"></p>
+            <p class="mt-4 text-[11px] text-slate-400" data-i18n="s4_disclaimer">* CO₂ 회피량 및 화석 선박유 대체량은 발열량·연소 기준 단순 환산 추정치이며, 향후 ISO/ISCC 기준 제3자 전과정평가(LCA) 검증 후 확정 공시됩니다. 구 보도(연 10,000t / 700억 원) 대비 현행 사업계획(연 15,000t / 1,200억 원)은 경제성·규모 최적화로 상향 조정된 수치입니다.</p>
+        </div>
+    </section>
+
+    <!-- ==================== S5. 실행 준비도 (리스크 5개 제거) ==================== -->
+    <section id="derisk" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="max-w-3xl mb-10">
+                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">04 · EXECUTION READINESS</p>
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight leading-snug" data-i18n="s5_h">그린테크에서 가장 비싼 5개의 리스크,<br>이미 상당 부분 해소했습니다.</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                    <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b1">부지 확보</span>
+                    <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t1">태백 동점산업단지</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d1">사업 부지 확보 및 단계별 확장 기반 마련.</p>
                 </div>
-                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-7 hover:border-[#009E6D]/60 transition-colors">
-                    <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-5" style="background-color: rgba(0, 158, 109, 0.16); color: #009E6D;">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                    </div>
-                    <h3 class="text-lg font-extrabold text-white mb-2.5" data-i18n="nsr_c2_t">글로벌 해운 탄소규제 선제 대응</h3>
-                    <p class="text-sm text-slate-300 leading-relaxed" data-i18n="nsr_c2_d"></p>
+                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                    <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b2">인허가 취득</span>
+                    <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t2">통합환경허가·기본설계</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d2">통합환경허가 취득 및 기본설계 완료.</p>
                 </div>
-                <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-7 hover:border-[#009E6D]/60 transition-colors">
-                    <div class="w-12 h-12 rounded-xl flex items-center justify-center mb-5" style="background-color: rgba(0, 158, 109, 0.16); color: #009E6D;">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
-                    </div>
-                    <h3 class="text-lg font-extrabold text-white mb-2.5" data-i18n="nsr_c3_t">하나의 항로, 두 개의 청정연료 거점</h3>
-                    <p class="text-sm text-slate-300 leading-relaxed" data-i18n="nsr_c3_d"></p>
+                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                    <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b3">기술 검증</span>
+                    <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t3">DFB 가스화 공정</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d3">상업 운전이 검증된 이중유동층 가스화 기술 적용.</p>
+                </div>
+                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                    <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b4">시공 협약</span>
+                    <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t4">한국종합기술 (KECC)</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d4">EPC 업무협약 체결로 설계·시공 안정성 확보.</p>
+                </div>
+                <div class="bg-white rounded-xl border border-slateBorder p-6">
+                    <span class="inline-block px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-extrabold mb-3" data-i18n="s5_b5">판매 MOU</span>
+                    <h3 class="font-extrabold text-navy text-base mb-1.5" data-i18n="s5_t5">글로벌 해운·트레이딩</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" data-i18n="s5_d5">현대코퍼레이션·WW Ocean·EUKOR·장금상선 MOU.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== Our Projects Section (Editorial Cards) ==================== -->
-    <section id="projects" class="pt-24 pb-12 sm:pt-32 sm:pb-16 bg-white">
+    <!-- ==================== S6. 리스크 선공개 ==================== -->
+    <section id="risks" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+            <div class="max-w-3xl mb-10">
+                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">05 · RISKS &amp; MITIGATION</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-3" data-i18n="s6_h">남은 과제는 정직하게 먼저 밝힙니다.</h2>
+                <p class="text-sm sm:text-base text-slate-600" data-i18n="s6_lead">화석연료 대비 원가 격차와 인증·계약 전환 과제를 숨기지 않고, 단계별 해소 경로를 관리합니다.</p>
+            </div>
+            <div class="overflow-x-auto border border-slateBorder rounded-xl">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-navy text-white text-xs uppercase">
+                        <tr>
+                            <th class="px-6 py-3.5 font-bold" data-i18n="s6_h1">리스크</th>
+                            <th class="px-6 py-3.5 font-bold" data-i18n="s6_h2">현재 상태</th>
+                            <th class="px-6 py-3.5 font-bold" data-i18n="s6_h3">해소 경로</th>
+                            <th class="px-6 py-3.5 font-bold" data-i18n="s6_h4">확인 지표</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slateBorder bg-white">
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r1_1">화석연료 대비 원가 격차</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r1_2">주요 과제</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r1_3">탄소비용 상승, 장기 오프테이크, 규모 확장</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r1_4">톤당 손익분기 단가</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r2_1">원료 (목재칩 150 t/일)</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r2_2">조달 계획 수립</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r2_3">산림 부산물 장기 공급계약 및 반경 관리</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r2_4">연간 계약 물량·단가</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r3_1">MOU → 구속력 계약</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r3_2">MOU 체결 단계</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r3_3">장기 오프테이크 본계약 전환 추진</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r3_4">계약 톤수·기간</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r4_1">ISCC EU / REDcert 인증</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_2">취득 준비 중</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_3">유럽 규제 크레딧 인정을 위한 사전 검토</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r4_4">인증 취득 시점</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 font-bold text-navy" data-i18n="s6_r5_1">라트비아 거점 [계획]</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_2">Pre-FEED 예정</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_3">파트너·인허가 단계 분리 추진</td>
+                            <td class="px-6 py-4 text-slate-600" data-i18n="s6_r5_4">Pre-FEED 완료 시점</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== S7. 확장 로드맵 & 북극항로 ==================== -->
+    <section id="roadmap" class="py-20 sm:py-28 bg-navy-deep text-white">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="max-w-3xl mb-12">
+                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">06 · EXPANSION &amp; NSR HUB</p>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-snug mb-4" data-i18n="s7_h">태백에서 검증한 모델을,<br>리가로 그대로 옮깁니다.</h2>
+                <p class="text-sm sm:text-base text-slate-300 leading-relaxed" data-i18n="s7_sub">태백 Phase 1~3은 총 105,000 TPA [계획]로 확장됩니다. 동일 설계를 라트비아 리가 자유항(30,000 TPA, 2031년 목표 [계획])에 이식해 북극항로 양 끝단의 공급망을 완성합니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14">
+                <div class="border border-white/15 bg-white/5 rounded-xl p-7">
+                    <div class="flex items-center justify-between mb-5">
+                        <h3 class="text-xl font-extrabold">대한민국 · 태백</h3>
+                        <span class="px-3 py-1 rounded bg-emeraldBrand text-white text-xs font-bold">Phase 1 확정 추진</span>
+                    </div>
+                    <div class="space-y-3 text-sm">
+                        <div class="bg-white/5 border border-white/10 rounded-lg p-4 flex justify-between items-center">
+                            <div><div class="text-xs text-slate-400">2027 착공 목표 → 2029 하반기</div><div class="font-bold mt-0.5">Phase 1 · 동점산업단지</div></div>
+                            <div class="text-emeraldBrand font-extrabold text-lg">15,000 TPA</div>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-lg p-4 flex justify-between items-center">
+                            <div><div class="text-xs text-slate-400">[계획] 2028 → 2031</div><div class="font-bold mt-0.5">Phase 2 · 고토실</div></div>
+                            <div class="text-white font-extrabold text-lg">30,000 TPA</div>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-lg p-4 flex justify-between items-center">
+                            <div><div class="text-xs text-slate-400">[계획] 2030 → 2032</div><div class="font-bold mt-0.5">Phase 3 · 장성</div></div>
+                            <div class="text-white font-extrabold text-lg">60,000 TPA</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="border border-white/15 bg-white/5 rounded-xl p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <h3 class="text-xl font-extrabold">라트비아 · 리가</h3>
+                            <span class="px-3 py-1 rounded bg-white/15 text-white text-xs font-bold">[계획] Freeport of Riga</span>
+                        </div>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6" data-i18n="s7_lv_d">리가 자유항만청 및 AE Risinājumi와의 MOU(2026.10.20)를 기반으로 유럽 항만 거점(30,000 TPA, 50/50 SPV, 2031년 생산 목표)을 단계별로 검토·추진합니다.</p>
+                    </div>
+                    <img src="nsr-route.jpg" alt="한국과 라트비아를 잇는 북극항로 지도" class="w-full h-auto rounded-lg border border-white/10">
+                </div>
+            </div>
+
+            <!-- Compact Value Chain Visual -->
+            <div class="bg-white rounded-xl p-6 sm:p-8 text-navy">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5">
+                        <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-2">WHO WE ARE · VALUE CHAIN</p>
+                        <h3 class="text-2xl font-extrabold mb-3" data-i18n="who_t">숲에서 바다와 하늘까지,<br>탄소중립의 길을 잇습니다</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed" data-i18n="who_d">에코메탄올은 버려지는 바이오매스를 청정메탄올로 전환해 해운 탈탄소를 이끌고, 바이오리파이너리 기초원료와 지속가능항공유(Methanol-to-Jet)로 확장되는 핵심 플랫폼을 구축합니다.</p>
+                    </div>
+                    <div class="lg:col-span-7">
+                        <img src="who is ecomethanol.png" alt="숲과 산림 부산물에서 청정메탄올, 선박 연료, 지속가능항공유(SAF)로 이어지는 탄소중립 밸류체인" class="w-full h-auto rounded-lg border border-slateBorder">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== S8. 파트너 (역할 + 구속력 구분) ==================== -->
+    <section id="partnerships" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="max-w-3xl mb-10">
+                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">07 · PARTNERS</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-2" data-i18n="s8_h">역할과 구속력을 투명하게 구분합니다.</h2>
+                <p class="text-sm text-slate-600" data-i18n="s8_sub">MOU(양해각서)와 확정 계약·투자를 명확히 구분해 표기합니다.</p>
+            </div>
+            <div class="overflow-x-auto bg-white border border-slateBorder rounded-xl">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-slate-100 text-xs text-slate-600 uppercase border-b border-slateBorder">
+                        <tr>
+                            <th class="px-6 py-3.5 font-bold" data-i18n="s8_h1">파트너</th>
+                            <th class="px-6 py-3.5 font-bold" data-i18n="s8_h2">역할</th>
+                            <th class="px-6 py-3.5 font-bold" data-i18n="s8_h3">구속력 / 단계</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slateBorder">
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">강원특별자치도 · 태백시</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r1">자본금 투자 및 인허가·부지 협력</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-emeraldBrand-soft text-emeraldBrand text-xs font-bold">투자·협력 추진</span></td></tr>
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">현대코퍼레이션</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r2">글로벌 트레이딩 · 판매</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-bold">MOU</span></td></tr>
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">Wallenius Wilhelmsen Ocean AS</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r3">글로벌 해운 수요 (오프테이크)</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-bold">MOU</span></td></tr>
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">EUKOR Car Carriers</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r4">글로벌 해운 수요 (오프테이크)</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-bold">MOU</span></td></tr>
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">장금상선 (Sinokor)</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r5">국내 해운 수요 (오프테이크)</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-bold">MOU</span></td></tr>
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">한국종합기술 (KECC)</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r6">EPC 설계·조달·시공</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-bold">업무협약 (MOU)</span></td></tr>
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">Freeport of Riga Authority</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r7">유럽 거점 항만 협력</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-bold">MOU (2026.10.20)</span></td></tr>
+                        <tr><td class="px-6 py-3.5 font-extrabold text-navy">AE Risinājumi</td><td class="px-6 py-3.5 text-slate-600" data-i18n="s8_r8">라트비아 현지 파트너</td><td class="px-6 py-3.5"><span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-bold">MOU (2026.10.20)</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Press / Media ==================== -->
+    <section id="press" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
                 <div>
-                    <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">KEY PROJECTS</p>
-                    <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight" data-i18n="proj_heading">핵심 프로젝트</h2>
+                    <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-2">PRESS &amp; MEDIA</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight" data-i18n="press_heading">언론 보도</h2>
                 </div>
-                <p class="text-sm sm:text-base text-slate-500 max-w-md leading-relaxed" data-i18n="proj_intro"></p>
+                <p class="text-sm text-slate-500" data-i18n="press_sub">국내외 주요 업무협약 및 해운 탈탄소 동향</p>
             </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
-                <!-- Card 1: Taebaek -->
-                <article class="group rounded-2xl overflow-hidden border border-slateBorder bg-white shadow-sm hover:shadow-2xl hover:shadow-navy/10 transition-all duration-500 flex flex-col">
-                    <button type="button" onclick="toggleSpec('taebaek')" class="text-left focus:outline-none w-full">
-                        <div class="relative h-72 sm:h-80 overflow-hidden bg-navy">
-                            <img src="taebaek-plant.jpg" onerror="this.remove()" alt="Taebaek Green Methanol Plant" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
-                            <div class="absolute inset-0 bg-gradient-to-t from-navy-deep/80 via-transparent to-transparent"></div>
-                            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-emeraldBrand text-white text-[11px] font-bold tracking-wider uppercase">REPUBLIC OF KOREA</div>
-                            <div class="absolute bottom-5 left-6 right-6 text-white">
-                                <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight" data-i18n="p1_title">태백 청정메탄올 플랜트</h3>
-                                <p class="text-sm text-slate-200 mt-1" data-i18n="p1_loc">강원특별자치도 태백시 동점산업단지</p>
-                            </div>
-                        </div>
-                    </button>
-                    <div class="p-7 flex-1 flex flex-col justify-between">
-                        <div>
-                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6" data-i18n="p1_desc"></p>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="px-3 py-1 rounded-full bg-slate-100 text-navy text-xs font-bold">15,000 t/yr</span>
-                                <span class="px-3 py-1 rounded-full bg-slate-100 text-navy text-xs font-bold" data-i18n="p1_pill2">목재칩 150t/일</span>
-                                <span class="px-3 py-1 rounded-full bg-emeraldBrand-soft text-emeraldBrand text-xs font-bold" data-i18n="p1_pill3">총 사업비 1,200억 원</span>
-                            </div>
-                        </div>
-                        <button type="button" onclick="toggleSpec('taebaek')" class="w-full py-3 rounded-xl border border-slateBorder hover:border-emeraldBrand hover:text-emeraldBrand text-navy font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-colors">
-                            <span id="spec-btn-taebaek" data-i18n="spec_toggle_open">상세 스펙 보기</span>
-                            <svg class="w-4 h-4 transition-transform" id="spec-icon-taebaek" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div id="spec-panel-taebaek" class="hidden mt-5 pt-5 border-t border-slateBorder">
-                            <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_feed">원료 투입량</dt><dd class="font-bold text-navy" data-i18n="p1_s_feed"></dd></div>
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_cap">생산 능력</dt><dd class="font-bold text-emeraldBrand" data-i18n="p1_s_cap"></dd></div>
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_tech">핵심 기술</dt><dd class="font-bold text-navy" data-i18n="p1_s_tech"></dd></div>
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_budget">총 투자 규모</dt><dd class="font-bold text-navy" data-i18n="p1_s_budget"></dd></div>
-                            </dl>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Card 2: Latvia Riga -->
-                <article class="group rounded-2xl overflow-hidden border border-slateBorder bg-white shadow-sm hover:shadow-2xl hover:shadow-navy/10 transition-all duration-500 flex flex-col">
-                    <button type="button" onclick="toggleSpec('latvia')" class="text-left focus:outline-none w-full">
-                        <div class="relative h-72 sm:h-80 overflow-hidden bg-navy">
-                            <img src="latvia.jpg" alt="Latvia Riga Freeport Maritime Hub" onerror="this.remove()" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" />
-                            <div class="absolute inset-0 bg-gradient-to-t from-navy-deep/85 via-navy-deep/20 to-transparent"></div>
-                            <div class="absolute top-5 left-5 px-3 py-1 rounded-full bg-white text-navy text-[11px] font-bold tracking-wider uppercase">EUROPE · LATVIA</div>
-                            <div class="absolute bottom-5 left-6 right-6 text-white">
-                                <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight" data-i18n="p2_title">라트비아 리가 그린메탄올 프로젝트</h3>
-                                <p class="text-sm text-slate-200 mt-1" data-i18n="p2_loc">Freeport of Riga, Latvia</p>
-                            </div>
-                        </div>
-                    </button>
-                    <div class="p-7 flex-1 flex flex-col justify-between">
-                        <div>
-                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6" data-i18n="p2_desc"></p>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="px-3 py-1 rounded-full bg-slate-100 text-navy text-xs font-bold">50/50 Joint SPV</span>
-                                <span class="px-3 py-1 rounded-full bg-slate-100 text-navy text-xs font-bold">2027 Pre-FEED</span>
-                                <span class="px-3 py-1 rounded-full bg-emeraldBrand-soft text-emeraldBrand text-xs font-bold" data-i18n="p2_pill3">2031년 생산 목표</span>
-                            </div>
-                        </div>
-                        <button type="button" onclick="toggleSpec('latvia')" class="w-full py-3 rounded-xl border border-slateBorder hover:border-emeraldBrand hover:text-emeraldBrand text-navy font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition-colors">
-                            <span id="spec-btn-latvia" data-i18n="spec_toggle_open">상세 스펙 보기</span>
-                            <svg class="w-4 h-4 transition-transform" id="spec-icon-latvia" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </button>
-                        <div id="spec-panel-latvia" class="hidden mt-5 pt-5 border-t border-slateBorder">
-                            <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_part">전략 파트너</dt><dd class="font-bold text-navy">Freeport of Riga &amp; AE Risinājumi</dd></div>
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_mou">MOU 체결일</dt><dd class="font-bold text-navy">2026.10.20</dd></div>
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_struct">사업 구조</dt><dd class="font-bold text-emeraldBrand" data-i18n="p2_s_struct"></dd></div>
-                                <div class="bg-slate-50 p-3.5 rounded-lg"><dt class="text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-1" data-i18n="s_sched">목표 일정</dt><dd class="font-bold text-navy" data-i18n="p2_s_sched"></dd></div>
-                            </dl>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-            <!-- Korea-Latvia Expansion Roadmap -->
-            <div class="mt-20 pt-16 border-t border-slateBorder reveal">
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <article class="rounded-xl border border-slateBorder bg-slate-50 p-6 flex flex-col justify-between hover:border-emeraldBrand transition-colors">
                     <div>
-                        <p class="text-xs font-extrabold tracking-[0.2em] uppercase mb-2" style="color: #009E6D;">EXPANSION ROADMAP</p>
-                        <h3 class="text-2xl sm:text-3xl font-extrabold text-navy tracking-tight" data-i18n="rm_heading">한국–라트비아 단계별 확장 로드맵</h3>
+                        <div class="flex justify-between text-xs mb-3"><span class="font-bold text-emeraldBrand" data-i18n="pr0_outlet">해양통신</span><time class="text-slate-400">2026.12.23</time></div>
+                        <h3 class="font-extrabold text-navy mb-2 leading-snug" data-i18n="pr0_title">ONE, 첫 메탄올 이중연료 '컨'선 명명식</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4" data-i18n="pr0_desc">1만 3,000TEU급 첫 메탄올 이중연료 선박 'ONE GREEN호' 명명식 개최.</p>
                     </div>
-                    <p class="text-sm text-slate-500 max-w-md" data-i18n="rm_sub"></p>
-                </div>
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                    <div class="rounded-2xl border border-slateBorder bg-slate-50 p-7 sm:p-8">
-                        <div class="flex items-center justify-between gap-4 mb-6">
-                            <div><span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">REPUBLIC OF KOREA</span><h4 class="text-xl font-extrabold text-navy" data-i18n="rm_tb_title"></h4></div>
-                            <span class="px-3 py-1 rounded-full text-xs font-extrabold text-white" style="background-color: #009E6D;">7× Phase 1</span>
-                        </div>
-                        <div class="space-y-4">
-                            <div class="bg-white rounded-xl border border-slateBorder p-4 flex items-center justify-between gap-4"><div><div class="text-xs font-bold text-slate-400" data-i18n="rm_tb_p1_d"></div><div class="font-extrabold text-navy mt-0.5" data-i18n="rm_tb_p1_t"></div></div><div class="text-right shrink-0"><div class="text-lg font-extrabold" style="color: #009E6D;">15,000 TPA</div></div></div>
-                            <div class="bg-white rounded-xl border border-slateBorder p-4 flex items-center justify-between gap-4"><div><div class="text-xs font-bold text-slate-400" data-i18n="rm_tb_p2_d"></div><div class="font-extrabold text-navy mt-0.5" data-i18n="rm_tb_p2_t"></div></div><div class="text-right shrink-0"><div class="text-lg font-extrabold text-navy">30,000 TPA</div></div></div>
-                            <div class="bg-white rounded-xl border border-slateBorder p-4 flex items-center justify-between gap-4"><div><div class="text-xs font-bold text-slate-400" data-i18n="rm_tb_p3_d"></div><div class="font-extrabold text-navy mt-0.5" data-i18n="rm_tb_p3_t"></div></div><div class="text-right shrink-0"><div class="text-lg font-extrabold text-navy">60,000 TPA</div></div></div>
-                        </div>
-                    </div>
-                    <div class="rounded-2xl border border-slateBorder bg-slate-50 p-7 sm:p-8 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between gap-4 mb-6">
-                                <div><span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">LATVIA · EUROPE</span><h4 class="text-xl font-extrabold text-navy" data-i18n="rm_lv_title"></h4></div>
-                                <span class="px-3 py-1 rounded-full bg-navy text-white text-xs font-extrabold">Freeport of Riga</span>
-                            </div>
-                            <p class="text-sm text-slate-600 leading-relaxed mb-6" data-i18n="rm_lv_desc"></p>
-                        </div>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
-                            <div class="bg-white rounded-xl border border-slateBorder p-3.5 text-center"><div class="text-xs font-extrabold" style="color: #009E6D;">NOW</div><div class="text-[11px] font-bold text-navy mt-1" data-i18n="rm_lv_s1"></div></div>
-                            <div class="bg-white rounded-xl border border-slateBorder p-3.5 text-center"><div class="text-xs font-extrabold text-navy">2027</div><div class="text-[11px] font-bold text-navy mt-1" data-i18n="rm_lv_s2"></div></div>
-                            <div class="bg-white rounded-xl border border-slateBorder p-3.5 text-center"><div class="text-xs font-extrabold text-navy">2028</div><div class="text-[11px] font-bold text-navy mt-1" data-i18n="rm_lv_s3"></div></div>
-                            <div class="bg-white rounded-xl border border-slateBorder p-3.5 text-center"><div class="text-xs font-extrabold" style="color: #009E6D;">2030/31</div><div class="text-[11px] font-bold text-navy mt-1" data-i18n="rm_lv_s4"></div></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="technology" class="pt-12 pb-24 sm:pt-16 sm:pb-32 bg-white">
-        <div class="max-w-7xl mx-auto px-6 sm:px-8">
-            <p class="text-emeraldBrand font-bold mb-4">WHAT WE INNOVATE</p>
-            <h2 class="text-3xl sm:text-5xl font-light text-navy" data-i18n="tech_heading"></h2>
-            <p class="mt-5 max-w-2xl text-slate-600" data-i18n="tech_intro"></p>
-            <div class="mt-14 grid md:grid-cols-3 gap-10">
-                <div class="border-t-2 border-navy pt-6"><h3 class="text-xl font-bold mb-3" data-i18n="t1_sub"></h3><p class="text-sm text-slate-600 leading-relaxed" data-i18n="t1_desc"></p></div>
-                <div class="border-t-2 border-navy pt-6"><h3 class="text-xl font-bold mb-3" data-i18n="t2_sub"></h3><p class="text-sm text-slate-600 leading-relaxed" data-i18n="t2_desc"></p></div>
-                <div class="border-t-2 border-navy pt-6"><h3 class="text-xl font-bold mb-3" data-i18n="t3_sub"></h3><p class="text-sm text-slate-600 leading-relaxed" data-i18n="t3_desc"></p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== Global Partnerships ==================== -->
-    <section id="partnerships" class="py-24 sm:py-32 bg-slate-50 border-b border-slateBorder">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">GLOBAL PARTNERSHIPS</p>
-                <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight mb-4" data-i18n="part_heading">글로벌 파트너십</h2>
-                <p class="text-sm sm:text-base text-slate-600" data-i18n="part_sub"></p>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">Public Partner</span><h3 class="text-lg font-extrabold text-navy mt-3">강원특별자치도</h3><p class="text-xs text-slate-500 mt-1">GANGWON STATE</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">Public Partner</span><h3 class="text-lg font-extrabold text-navy mt-3">태백시</h3><p class="text-xs text-slate-500 mt-1">Taebaek City</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">Global Bunkering</span><h3 class="text-lg font-extrabold text-navy mt-3">현대코퍼레이션</h3><p class="text-xs text-slate-500 mt-1">Hyundai Corporation</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">Global Shipping</span><h3 class="text-lg font-extrabold text-navy mt-3">Wallenius Wilhelmsen</h3><p class="text-xs text-slate-500 mt-1">Ocean AS</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">Global Shipping</span><h3 class="text-lg font-extrabold text-navy mt-3">EUKOR</h3><p class="text-xs text-slate-500 mt-1">EUKOR Car Carriers</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">Global Shipping</span><h3 class="text-lg font-extrabold text-navy mt-3">장금상선</h3><p class="text-xs text-slate-500 mt-1">Sinokor Merchant Marine</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">EPC PARTNER</span><h3 class="text-lg font-extrabold text-navy mt-3">한국종합기술</h3><p class="text-xs text-slate-500 mt-1">KECC</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">European Port</span><h3 class="text-lg font-extrabold text-navy mt-3">Freeport of Riga</h3><p class="text-xs text-slate-500 mt-1">Authority (Latvia)</p></div>
-                <div class="bg-white rounded-xl border border-slateBorder p-6 flex flex-col justify-between hover:border-emeraldBrand hover:shadow-md transition-all"><span class="text-[11px] font-bold text-emeraldBrand uppercase tracking-wider">Local Partner</span><h3 class="text-lg font-extrabold text-navy mt-3">AE Risinājumi</h3><p class="text-xs text-slate-500 mt-1">Latvia Green Energy</p></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== Press / Media Section ==================== -->
-    <section id="press" class="py-24 sm:py-32 bg-white border-b border-slateBorder">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
-                <div>
-                    <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">PRESS &amp; MEDIA</p>
-                    <h2 class="text-3xl sm:text-5xl font-extrabold text-navy tracking-tight" data-i18n="press_heading">언론 보도</h2>
-                </div>
-                <p class="text-sm sm:text-base text-slate-500 max-w-md leading-relaxed" data-i18n="press_sub"></p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 reveal">
-                <article class="group rounded-2xl border border-slateBorder bg-slate-50/60 hover:bg-white hover:border-emeraldBrand hover:shadow-xl hover:shadow-navy/5 transition-all duration-300 p-7 flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between gap-3 mb-4"><span class="px-3 py-1 rounded-full bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-bold tracking-wider uppercase" data-i18n="pr0_outlet">해양통신</span><time class="text-xs font-semibold text-slate-400">2026.12.23</time></div>
-                        <h3 class="text-lg sm:text-xl font-extrabold text-navy group-hover:text-emeraldBrand transition-colors leading-snug mb-3" data-i18n="pr0_title"></h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6" data-i18n="pr0_desc"></p>
-                    </div>
-                    <a href="https://oceanpress.co.kr/news/article.html?no=32197" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-emeraldBrand hover:text-emeraldBrand-hover uppercase tracking-wider transition-colors" data-i18n="press_read">원문 보기 ↗</a>
+                    <a href="https://oceanpress.co.kr/news/article.html?no=32197" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-emeraldBrand hover:underline">원문 보기 ↗</a>
                 </article>
-                <article class="group rounded-2xl border border-slateBorder bg-slate-50/60 hover:bg-white hover:border-emeraldBrand hover:shadow-xl hover:shadow-navy/5 transition-all duration-300 p-7 flex flex-col justify-between">
+                <article class="rounded-xl border border-slateBorder bg-slate-50 p-6 flex flex-col justify-between hover:border-emeraldBrand transition-colors">
                     <div>
-                        <div class="flex items-center justify-between gap-3 mb-4"><span class="px-3 py-1 rounded-full bg-navy text-white text-[11px] font-bold tracking-wider uppercase" data-i18n="pr1_outlet">Bunker Market</span><time class="text-xs font-semibold text-slate-400">2026.10.21</time></div>
-                        <h3 class="text-lg sm:text-xl font-extrabold text-navy group-hover:text-emeraldBrand transition-colors leading-snug mb-3" data-i18n="pr1_title"></h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6" data-i18n="pr1_desc"></p>
+                        <div class="flex justify-between text-xs mb-3"><span class="font-bold text-navy">Bunker Market</span><time class="text-slate-400">2026.10.21</time></div>
+                        <h3 class="font-extrabold text-navy mb-2 leading-snug" data-i18n="pr1_title">라트비아 리가 자유항·에코메탄올, 그린메탄올 허브 조성 협약 체결</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4" data-i18n="pr1_desc">리가 자유항, 에코메탄올, AE Risinajumi 3자 MOU 체결.</p>
                     </div>
-                    <a href="https://bunkermarket.com/port-of-riga-to-develop-methanol-hub-ecomethanol/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-emeraldBrand hover:text-emeraldBrand-hover uppercase tracking-wider transition-colors" data-i18n="press_read">원문 보기 ↗</a>
+                    <a href="https://bunkermarket.com/port-of-riga-to-develop-methanol-hub-ecomethanol/" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-emeraldBrand hover:underline">원문 보기 ↗</a>
                 </article>
-                <article class="group rounded-2xl border border-slateBorder bg-slate-50/60 hover:bg-white hover:border-emeraldBrand hover:shadow-xl hover:shadow-navy/5 transition-all duration-300 p-7 flex flex-col justify-between">
+                <article class="rounded-xl border border-slateBorder bg-slate-50 p-6 flex flex-col justify-between hover:border-emeraldBrand transition-colors">
                     <div>
-                        <div class="flex items-center justify-between gap-3 mb-4"><span class="px-3 py-1 rounded-full bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-bold tracking-wider uppercase" data-i18n="pr2_outlet">강원도민일보</span><time class="text-xs font-semibold text-slate-400">2026.09.28</time></div>
-                        <h3 class="text-lg sm:text-xl font-extrabold text-navy group-hover:text-emeraldBrand transition-colors leading-snug mb-3" data-i18n="pr2_title"></h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6" data-i18n="pr2_desc"></p>
+                        <div class="flex justify-between text-xs mb-3"><span class="font-bold text-emeraldBrand" data-i18n="pr2_outlet">강원도민일보</span><time class="text-slate-400">2026.09.28</time></div>
+                        <h3 class="font-extrabold text-navy mb-2 leading-snug" data-i18n="pr2_title">태백시 동점산단 청정메탄올 거점 속도</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4" data-i18n="pr2_desc">태백시·에코메탄올·장금상선 업무협약 체결.</p>
                     </div>
-                    <a href="https://www.kado.net/news/articleView.html?idxno=2074947" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-emeraldBrand hover:text-emeraldBrand-hover uppercase tracking-wider transition-colors" data-i18n="press_read">원문 보기 ↗</a>
+                    <a href="https://www.kado.net/news/articleView.html?idxno=2074947" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-emeraldBrand hover:underline">원문 보기 ↗</a>
                 </article>
-                <article class="group rounded-2xl border border-slateBorder bg-slate-50/60 hover:bg-white hover:border-emeraldBrand hover:shadow-xl hover:shadow-navy/5 transition-all duration-300 p-7 flex flex-col justify-between">
+                <article class="rounded-xl border border-slateBorder bg-slate-50 p-6 flex flex-col justify-between hover:border-emeraldBrand transition-colors">
                     <div>
-                        <div class="flex items-center justify-between gap-3 mb-4"><span class="px-3 py-1 rounded-full bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-bold tracking-wider uppercase" data-i18n="pr3_outlet">에너지프로슈머</span><time class="text-xs font-semibold text-slate-400">2026.09.16</time></div>
-                        <h3 class="text-lg sm:text-xl font-extrabold text-navy group-hover:text-emeraldBrand transition-colors leading-snug mb-3" data-i18n="pr3_title"></h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6" data-i18n="pr3_desc"></p>
+                        <div class="flex justify-between text-xs mb-3"><span class="font-bold text-emeraldBrand" data-i18n="pr3_outlet">에너지프로슈머</span><time class="text-slate-400">2026.09.16</time></div>
+                        <h3 class="font-extrabold text-navy mb-2 leading-snug" data-i18n="pr3_title">버려진 폐바이오매스가 선박연료로… 태백 청정메탄올 플랜트 '시동'</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4" data-i18n="pr3_desc">에코메탄올·한국종합기술 EPC 업무협약 체결.</p>
                     </div>
-                    <a href="https://m.energyprosumer.info/6374" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-emeraldBrand hover:text-emeraldBrand-hover uppercase tracking-wider transition-colors" data-i18n="press_read">원문 보기 ↗</a>
+                    <a href="https://m.energyprosumer.info/6374" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-emeraldBrand hover:underline">원문 보기 ↗</a>
                 </article>
-                <article class="group rounded-2xl border border-slateBorder bg-slate-50/60 hover:bg-white hover:border-emeraldBrand hover:shadow-xl hover:shadow-navy/5 transition-all duration-300 p-7 flex flex-col justify-between">
+                <article class="rounded-xl border border-slateBorder bg-slate-50 p-6 flex flex-col justify-between hover:border-emeraldBrand transition-colors">
                     <div>
-                        <div class="flex items-center justify-between gap-3 mb-4"><span class="px-3 py-1 rounded-full bg-emeraldBrand-soft text-emeraldBrand text-[11px] font-bold tracking-wider uppercase" data-i18n="pr4_outlet">강원도민일보</span><time class="text-xs font-semibold text-slate-400">2026.08.30</time></div>
-                        <h3 class="text-lg sm:text-xl font-extrabold text-navy group-hover:text-emeraldBrand transition-colors leading-snug mb-3" data-i18n="pr4_title"></h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6" data-i18n="pr4_desc"></p>
+                        <div class="flex justify-between text-xs mb-3"><span class="font-bold text-emeraldBrand" data-i18n="pr4_outlet">강원도민일보</span><time class="text-slate-400">2026.08.30</time></div>
+                        <h3 class="font-extrabold text-navy mb-2 leading-snug" data-i18n="pr4_title">“청정메탄올 생산부터 수요까지 잇는다”…태백시, 산업 생태계 구축</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4" data-i18n="pr4_desc">태백시·에코메탄올·현대코퍼레이션·WW·EUKOR 다자간 MOU 체결.</p>
                     </div>
-                    <a href="https://www.kado.net/news/curationView.html?idxno=2069315" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold text-emeraldBrand hover:text-emeraldBrand-hover uppercase tracking-wider transition-colors" data-i18n="press_read">원문 보기 ↗</a>
+                    <a href="https://www.kado.net/news/curationView.html?idxno=2069315" target="_blank" rel="noopener noreferrer" class="text-xs font-extrabold text-emeraldBrand hover:underline">원문 보기 ↗</a>
                 </article>
             </div>
         </div>
     </section>
 
-    <!-- ==================== Contact Section (Investor Lead Conversion) ==================== -->
-    <section id="contact" class="py-24 sm:py-32 bg-white">
+    <!-- ==================== S10. IR GATE ==================== -->
+    <section id="contact" class="py-20 sm:py-28 bg-white">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-                <div class="lg:col-span-5 reveal">
-                    <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">INVESTOR &amp; PARTNER RELATIONS</p>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-5" data-i18n="c_heading">투자 · IR 및 사업 제휴 문의</h2>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-10" data-i18n="c_desc"></p>
-                    <div class="space-y-5 border-t border-slateBorder pt-8 text-sm">
-                        <div>
-                            <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Company</div>
-                            <div class="font-bold text-navy mt-1" data-i18n="c_co">주식회사 에코메탄올 (ECOMETHANOL Co., Ltd.)</div>
-                        </div>
-                        <div>
-                            <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Locations</div>
-                            <div class="font-semibold text-navy mt-1">Seoul &amp; Taebaek, Republic of Korea</div>
-                        </div>
-                        <div>
-                            <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Email</div>
-                            <a href="mailto:contact@eco-methanol.com" class="font-bold text-emeraldBrand hover:underline mt-1 block">contact@eco-methanol.com</a>
-                        </div>
+                <div class="lg:col-span-5">
+                    <p class="text-emeraldBrand text-xs font-extrabold tracking-[0.2em] uppercase mb-3">08 · IR GATE</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4" data-i18n="c_heading">검토를 시작하시겠습니까.</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-8" data-i18n="c_desc">단계별로 검증 가능한 자료를 제공합니다. 세부 사업 구조, 재무 모델, 인허가 원본은 비밀유지협약(NDA) 체결 후 공유합니다.</p>
+                    <div class="space-y-3 mb-8 text-sm">
+                        <div class="p-4 rounded-lg bg-slate-50 border border-slateBorder flex justify-between"><span class="font-bold text-navy">① 1페이지 투자 티저</span><span class="text-xs font-bold text-emeraldBrand">요청 시 즉시 제공</span></div>
+                        <div class="p-4 rounded-lg bg-slate-50 border border-slateBorder flex justify-between"><span class="font-bold text-navy">② 사업계획 요약</span><span class="text-xs font-bold text-slate-500">NDA 체결 후</span></div>
+                        <div class="p-4 rounded-lg bg-slate-50 border border-slateBorder flex justify-between"><span class="font-bold text-navy">③ 재무모델 · 인허가 원본</span><span class="text-xs font-bold text-slate-500">NDA + 대면 미팅</span></div>
+                    </div>
+                    <div class="border-t border-slateBorder pt-6 text-sm space-y-2">
+                        <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">IR &amp; Partnership Desk</div>
+                        <div class="font-bold text-navy">주식회사 에코메탄올 IR · 사업개발팀</div>
+                        <a href="mailto:contact@eco-methanol.com" class="font-bold text-emeraldBrand hover:underline block">contact@eco-methanol.com</a>
                     </div>
                 </div>
 
-                <div class="lg:col-span-7 reveal">
+                <div class="lg:col-span-7">
                     <form id="contact-form" action="https://formspree.io/f/xwlbwrrj" method="POST" class="bg-slate-50 rounded-2xl border border-slateBorder p-6 sm:p-10 space-y-5">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
@@ -693,19 +625,19 @@
                                 <input type="text" name="name" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="홍길동">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_org">소속 기관 *</label>
-                                <input type="text" name="organization" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="Company / Organization">
+                                <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_org">소속 기관 · 직책 *</label>
+                                <input type="text" name="organization" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="Company / Title">
                             </div>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
-                                <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_email">이메일 *</label>
+                                <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_email">이메일 (회사 도메인) *</label>
                                 <input type="email" name="email" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" placeholder="name@company.com">
                             </div>
                             <div>
                                 <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_type">문의 유형 *</label>
                                 <select name="inquiry_type" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand">
-                                    <option value="Investment / IR" data-i18n="f_opt1">투자 / IR 자료 및 미팅 요청</option>
+                                    <option value="Investment / IR" data-i18n="f_opt1">투자 안내서(티저) / IR 미팅</option>
                                     <option value="Offtake" data-i18n="f_opt2">장기 구매 (Offtake) 문의</option>
                                     <option value="Tech / EPC" data-i18n="f_opt3">기술 · EPC 협력 문의</option>
                                     <option value="Media / Other" data-i18n="f_opt4">언론 / 기타 문의</option>
@@ -713,12 +645,8 @@
                             </div>
                         </div>
                         <div>
-                            <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_subject">문의 제목 *</label>
-                            <input type="text" name="subject" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand" data-i18n-placeholder="f_subject_ph" placeholder="투자 / 구매 / 협력 문의">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_msg">문의 내용 *</label>
-                            <textarea name="message" rows="5" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand resize-none" data-i18n-placeholder="f_msg_ph" placeholder="문의하실 내용을 입력해 주세요."></textarea>
+                            <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_msg">관심 분야 및 문의 내용 *</label>
+                            <textarea name="message" rows="4" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand resize-none" placeholder="관심 투자 유형(지분/PF 등), NDA 필요 여부, 문의 내용을 입력해 주세요."></textarea>
                         </div>
                         <div class="flex items-start gap-2.5 pt-1">
                             <input id="privacy-consent" type="checkbox" name="privacy_consent" required class="mt-1 h-4 w-4 rounded border-slateBorder text-emeraldBrand focus:ring-emeraldBrand">
@@ -728,7 +656,7 @@
                             </label>
                         </div>
                         <button type="submit" class="w-full sm:w-auto px-10 py-3.5 rounded-full bg-navy hover:bg-navy-light text-white font-bold text-sm tracking-wide transition-all shadow-lg shadow-navy/15" data-i18n="f_submit">
-                            IR 자료 / 미팅 요청하기
+                            투자 안내서 / IR 미팅 요청
                         </button>
                     </form>
                 </div>
@@ -745,16 +673,16 @@
                     주식회사 에코메탄올 (ECOMETHANOL Co., Ltd.) · Seoul &amp; Taebaek, Republic of Korea<br>
                     Email: <a href="mailto:contact@eco-methanol.com" class="text-slate-300 hover:text-emeraldBrand">contact@eco-methanol.com</a>
                 </p>
-                <p class="text-[11px] text-slate-500 mt-3">© 2026 ECOMETHANOL Co., Ltd. All rights reserved.</p>
+                <p class="text-[11px] text-slate-500 mt-3">© 2026 ECOMETHANOL Co., Ltd. All rights reserved. 본 페이지의 수치는 사업계획 기준이며 투자 권유를 목적으로 하지 않습니다.</p>
             </div>
             <div class="flex flex-wrap gap-6 text-xs font-semibold tracking-wider uppercase">
-                <a href="#why-now" class="hover:text-white transition-colors">WHY NOW</a>
-                <a href="#why-ecomethanol" class="hover:text-white transition-colors">WHY US</a>
-                <a href="#projects" class="hover:text-white transition-colors">PROJECTS</a>
-                <a href="#partnerships" class="hover:text-white transition-colors">PARTNERSHIPS</a>
-                <a href="#press" class="hover:text-white transition-colors">PRESS</a>
-                <a href="#contact" class="hover:text-white transition-colors">CONTACT</a>
+                <a href="#necessity" class="hover:text-white transition-colors">WHY METHANOL</a>
+                <a href="#investment" class="hover:text-white transition-colors">INVESTMENT</a>
+                <a href="#derisk" class="hover:text-white transition-colors">EXECUTION</a>
+                <a href="#risks" class="hover:text-white transition-colors">RISKS</a>
+                <a href="#contact" class="hover:text-white transition-colors">IR GATE</a>
                 <button type="button" onclick="openPrivacyModal()" class="hover:text-white transition-colors uppercase">PRIVACY POLICY</button>
+                <button type="button" onclick="setLanguage(currentLang === 'kr' ? 'en' : 'kr')" class="text-emeraldBrand hover:text-white transition-colors uppercase">KR / EN</button>
             </div>
         </div>
     </footer>
@@ -767,7 +695,7 @@
             <div class="text-sm text-slate-600 space-y-3 leading-relaxed" data-i18n="pp_body">
                 <p><strong>주식회사 에코메탄올(ECOMETHANOL Co., Ltd.)</strong>은 투자·제휴 문의 응대를 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
                 <ul class="list-disc pl-5 space-y-1.5">
-                    <li><strong>수집 항목:</strong> 성함, 소속 기관, 이메일, 문의 유형, 문의 제목 및 내용</li>
+                    <li><strong>수집 항목:</strong> 성함, 소속 기관·직책, 이메일, 문의 유형, 문의 내용</li>
                     <li><strong>수집 및 이용 목적:</strong> 투자·IR 자료 안내, 장기 구매(Offtake)·협력 문의 응대 및 회신</li>
                     <li><strong>보유 및 이용 기간:</strong> 문의 처리 완료 후 1년 (단, 관계 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관)</li>
                     <li><strong>동의 거부 권리:</strong> 귀하는 개인정보 수집·이용에 대한 동의를 거부할 수 있으나, 거부 시 문의 접수가 제한됩니다.</li>
@@ -780,18 +708,17 @@
         </div>
     </div>
 
-    <!-- Interactive Confirmation Toast -->
+    <!-- Toast -->
     <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-24 opacity-0 pointer-events-none bg-navy text-white px-6 py-4 rounded-xl shadow-2xl border border-emeraldBrand/40 flex items-center gap-3">
         <div class="w-8 h-8 rounded-full bg-emeraldBrand/20 text-emeraldBrand flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
         </div>
         <div>
-            <div class="text-sm font-bold" data-i18n="toast_t">문의가 정상적으로 접수되었습니다.</div>
-            <div class="text-xs text-slate-300" data-i18n="toast_d">담당자가 확인 후 신속히 회신드리겠습니다.</div>
+            <div class="text-sm font-bold" data-i18n="toast_t">요청이 정상적으로 접수되었습니다.</div>
+            <div class="text-xs text-slate-300" data-i18n="toast_d">IR 담당팀이 확인 후 신속히 회신드리겠습니다.</div>
         </div>
     </div>
 
-    <!-- ==================== JavaScript ==================== -->
     <script>
         const navbar = document.getElementById('navbar');
         function handleScroll() {
@@ -804,224 +731,79 @@
         const mobileBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-        document.querySelectorAll('.mobile-link').forEach(el => {
-            el.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-        });
+        document.querySelectorAll('.mobile-link').forEach(el => el.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 
-        function openPrivacyModal() {
-            document.getElementById('privacy-modal').classList.remove('hidden');
-        }
-        function closePrivacyModal() {
-            document.getElementById('privacy-modal').classList.add('hidden');
-        }
+        function openPrivacyModal() { document.getElementById('privacy-modal').classList.remove('hidden'); }
+        function closePrivacyModal() { document.getElementById('privacy-modal').classList.add('hidden'); }
 
         const i18n = {
             kr: {
-                nav_cta: "INVEST & CONTACT",
-                hero_badge: "GLOBAL CLEAN ENERGY & MARITIME DECARBONIZATION",
-                hero_title: "지속가능한 해양연료,<br>태백에서 시작합니다",
-                hero_sub: "글로벌 해운 탈탄소에서 바이오리파이너리, 지속가능항공유(SAF)까지",
-                hero_cta_1: '<span>프로젝트 보기</span><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>',
-                hero_cta_2: "투자 · IR 자료 요청",
-                m1_label: "태백 청정메탄올 연간 생산 규모", m2_label: "태백 동점산업단지 착공 목표", m3_label: "국내 상업 생산 목표", m4_label: "라트비아 리가 그린메탄올 생산 목표",
-                wn_heading: "왜 지금, 청정메탄올인가",
-                wn_sub: "글로벌 탄소 규제는 선택이 아닌 생존 조건이 되었습니다. 청정메탄올은 수요는 폭증하지만 공급은 턱없이 부족한 대표적 성장 시장입니다.",
-                wn_c1_t: "해운 탄소규제가 만드는 필수 시장",
-                wn_c1_d: "EU ETS, FuelEU Maritime 및 IMO 배출 규제 강화로 화석연료 선박의 비용 부담이 급증하고 있습니다. 국내에서도 「석유 및 석유대체연료 사업법」상 바이오메탄올이 석유대체연료로 명시되어 있으며, 「녹색해운항로법」과 「북극항로 활용 촉진 및 연관산업 육성에 관한 특별법」을 통해 친환경 선박연료 생태계 조성이 제도화되고 있어 청정메탄올은 즉시 상용화 가능한 가장 현실적인 대안입니다.",
-                wn_c2_t: "선박 발주 대비 극심한 공급 부족",
-                wn_c2_d: "글로벌 선사들의 메탄올 추진선 발주 속도를 실제 청정메탄올 생산 설비가 따라가지 못하고 있습니다. 선제적으로 생산 거점을 확보하는 기업이 시장을 주도합니다.",
-                wn_c3_t: "항공유·화학까지 확장되는 플랫폼",
-                wn_c3_d: "선박연료에 머무르지 않고 바이오리파이너리 기초원료와 지속가능항공유(Methanol-to-Jet, MtJ)로 확장되어 장기적인 수요 다각화와 수익성을 확보할 수 있습니다.",
-                we_heading: "투자 관점의 4대 핵심 경쟁력",
-                we_sub: "단순한 구상을 넘어 부지, 수요처, 검증된 기술, 글로벌 확장 로드맵까지 실행 기반을 갖춘 프로젝트입니다.",
-                we_c1_t: "부지 확보 및 사업 실행력",
-                we_c1_d: "태백 동점산업단지 부지 확보를 마치고 단계별 확장 기반을 구축했습니다. 세부 사업 구조 및 인허가 현황은 미팅 시 상세 공유합니다.",
-                we_c2_t: "글로벌 수요처 네트워크",
-                we_c2_d: "현대코퍼레이션, Wallenius Wilhelmsen, EUKOR, 장금상선 등 글로벌 해운·물류 파트너들과 MOU를 체결해 수요 연계 기반을 확보했습니다.",
-                we_c3_t: "검증된 기술 및 EPC 협력",
-                we_c3_d: "상업 운전이 검증된 이중유동층(DFB) 가스화 공정을 적용하며, 한국종합기술(KECC)과의 EPC 업무협약으로 시공 안정성을 높였습니다.",
-                we_c4_t: "아시아–유럽 양대 거점 확장",
-                we_c4_d: "태백 Phase 1~3(총 105,000 TPA) 모델을 유럽 라트비아 리가 자유항(30,000 TPA)으로 그대로 이식해 글로벌 공급망을 완성합니다.",
-                h1_r: "아시아 거점", h1_n: "대한민국", h1_d: "태백에서 생산해<br>국내 항만에서 선박에 공급",
-                h_route: "북극항로",
-                h2_r: "유럽 거점", h2_n: "라트비아", h2_d: "리가 자유항에서<br>생산하고 선박에 공급",
-                ar_h: "얼음이 녹아 열리는 바닷길,<br>그 길을 가는 배는 달라야 합니다",
-                ar_p: "이곳은 북극곰의 삶터입니다. 배에서 나온 검은 그을음이 얼음에 쌓이면 얼음은 더 빨리 녹습니다. <br>청정메탄올은 그을음을 크게 줄이는 선박연료입니다.",
-                tb_h: "검은 석탄으로<br>나라를 밝힌 도시",
-                tb_past: "태백은 한때 전국 석탄 생산량의 약 30%를 담당했습니다. 광부들의 땀이 산업화의 힘이 되었습니다. 그러나 탄광이 문을 닫으며 12만 명이던 인구는 3만 7천 명으로 줄었습니다.",
-                tb_h2: "이제, 청정에너지 도시로",
-                tb_now: "태백이 다시 일어서려 합니다. <br>석탄을 캐던 도시에서 버려지는 바이오매스로 청정메탄올을 만드는 도시로. <br>에코메탄올이 태백과 함께 시작합니다.",
-                bio_t: "2050 탄소중립 사회", bio_h: "바이오리파이너리 산업: 바이오매스 기반 그린메탄올로 석유 대체",
-                bio_1: "바이오매스 원료 → 그린메탄올 → 석유 및 석유화학 제품 대체",
-                bio_2: "화석 탄소를 바이오매스 탄소로 대체 (연료, 소재, 플라스틱, 섬유)",
-                cy_h: "버려지는 바이오매스가<br>탄소중립에 중요한 이유", cy_i: "답은 지구의 탄소 순환에 있습니다.",
-                cy1_t: "광합성", cy1_d: "식물은 공기 중 이산화탄소를 흡수해 바이오매스를 만듭니다.",
-                cy2_t: "버려지는 바이오매스", cy2_d: "버려진 바이오매스는 썩거나 타면서 탄소를 다시 공기로 보냅니다. 에너지는 쓰이지 못합니다.",
-                cy3_t: "청정메탄올", cy3_d: "그 탄소와 에너지를 청정메탄올에 담습니다.",
-                cy4_t: "선박연료", cy4_d: "연료를 쓰면 이산화탄소가 나옵니다. 원래 식물이 공기에서 가져온 탄소입니다.",
-                cy_loop: "↻ 배출된 이산화탄소는 광합성을 통해 다시 식물로 돌아갑니다.",
-                cy_fossil: "<b>화석연료</b><br>땅속에 묻혀 있던 탄소를 꺼냅니다. 공기 중 이산화탄소가 늘어납니다.",
-                cy_green: "<b>청정메탄올</b><br>이미 순환 중인 탄소를 씁니다. 화석연료를 대신하면 새로운 화석탄소가 더해지지 않습니다.",
-                cy_note: "원료 수집·운송·생산 과정에서도 배출이 생깁니다. 실제 감축 효과는 전 과정 평가(LCA)로 확인합니다.",
-                who_t: "숲에서 바다와 하늘까지,<br>탄소중립의 길을 잇습니다",
-                who_d: "에코메탄올은 버려지는 바이오매스를 청정메탄올로 전환하여 글로벌 해운의 탈탄소를 이끕니다.<br>나아가 청정메탄올은 석유를 대체하는 바이오리파이너리의 기초원료이자,<br>지속가능항공유(Methanol-to-Jet)로 확장되는 미래 에너지·화학 산업의 핵심 플랫폼입니다.",
-                what_t: "우리가 하는 일",
-                w1_t: "청정메탄올 생산", w1_d: "태백 동점산업단지. 목재칩 가스화로 연 15,000톤 생산 목표.",
-                w2_t: "선박연료 공급망", w2_d: "태백과 리가를 거점으로 하는 공급망 구상.",
-                w3_t: "해외 사업", w3_d: "라트비아 리가 그린메탄올 프로젝트.",
-                nsr_heading: "북극항로 양 끝단을 잇는<br>청정 선박연료 허브",
-                nsr_intro: "북극항로를 지나는 배에는 양 끝에서 채울 청정연료가 필요합니다. <br>아시아 쪽은 태백에서 만든 청정메탄올로, 유럽 쪽은 라트비아 리가에서 만든 청정메탄올로 공급하는 것이 에코메탄올의 목표입니다.",
-                nsr_c1_t: "북극 생태계 보호 및 블랙카본 감축", nsr_c1_d: "기존 선박유 연소 시 발생하는 블랙카본(그을음)은 북극 해빙을 가속화합니다. 청정메탄올은 황산화물(SOx) 배출을 제로(0)에 가깝게 줄이고 블랙카본을 획기적으로 감축하여 취약한 북극 해양 생태계를 보호합니다.",
-                nsr_c2_t: "글로벌 해운 탄소규제 선제 대응", nsr_c2_d: "EU ETS, FuelEU Maritime 및 강화되는 IMO 환경 규제에 부합할 뿐 아니라, 국내 「녹색해운항로법」 및 「북극항로 활용 촉진 및 연관산업 육성에 관한 특별법」이 지향하는 친환경 선박연료·항만 생태계 조성 기조와도 맞닿아 있습니다.",
-                nsr_c3_t: "하나의 항로, 두 개의 청정연료 거점", nsr_c3_d: "아시아에서는 태백의 고원 풍력과 목재칩 바이오매스를, 유럽에서는 라트비아 리가 자유항과 현지 바이오매스를 결합해 양 끝단에서 안정적인 그린메탄올 벙커링 허브를 완성합니다.",
-                rm_heading: "한국–라트비아 단계별 확장 로드맵", rm_sub: "태백 Phase 1 모델을 기반으로 2032년까지 국내 105,000 TPA, 유럽 리가 30,000 TPA 규모로 확장합니다.",
-                rm_tb_title: "태백 단계별 확장 (총 105,000 TPA)", rm_tb_p1_d: "2027 착공 → 2029 상업생산", rm_tb_p1_t: "Phase 1 · 동점산업단지",
-                rm_tb_p2_d: "2028 착공 → 2031 상업생산", rm_tb_p2_t: "Phase 2 · 고토실",
-                rm_tb_p3_d: "2030 착공 → 2032 상업생산", rm_tb_p3_t: "Phase 3 · 장성",
-                rm_lv_title: "라트비아 리가 확장 (30,000 TPA)", rm_lv_desc: "한국 가스화 기술 + 라트비아 목재칩 바이오매스 + 유럽 해운 시장을 결합하여 태백 모델을 유럽 항만에 그대로 이식합니다.",
-                rm_lv_s1: "사전타당성", rm_lv_s2: "설계 · F/S", rm_lv_s3: "착공", rm_lv_s4: "상업생산",
-                proj_heading: "핵심 프로젝트", proj_intro: "대한민국 태백과 유럽 라트비아를 잇는 글로벌 청정메탄올 생산 거점을 구축하고 있습니다.",
-                p1_title: "태백 청정메탄올 플랜트", p1_loc: "강원특별자치도 태백시 동점산업단지",
-                p1_desc: "버려지는 바이오매스(목재칩 150톤/일)를 이중유동층(DFB) 가스화 공정으로 전환하여 연간 15,000톤의 청정메탄올을 생산하는 국내 선도 프로젝트입니다.",
-                p1_pill2: "목재칩 150t/일", p1_pill3: "총 사업비 1,200억 원",
-                p2_title: "라트비아 리가 그린메탄올 프로젝트", p2_loc: "Freeport of Riga, Latvia",
-                p2_desc: "리가 자유항만청(Freeport of Riga Authority) 및 AE Risinājumi와의 전략적 MOU(2026.10.20)를 기반으로 유럽 해양 연료 시장을 겨냥한 합작 그린메탄올 허브를 조성합니다.",
-                p2_pill3: "2031년 생산 목표",
-                spec_toggle_open: "상세 스펙 보기", spec_toggle_close: "상세 스펙 닫기",
-                s_feed: "원료 투입량", s_cap: "생산 능력", s_tech: "핵심 기술", s_budget: "총 투자 규모",
-                p1_s_feed: "목재칩 150 t/day (버려지는 바이오매스)", p1_s_cap: "청정메탄올 15,000 t/yr", p1_s_tech: "이중유동층(DFB) 가스화", p1_s_budget: "1,200억 원 (KRW 120B)",
-                s_part: "전략 파트너", s_mou: "MOU 체결일", s_struct: "사업 구조", s_sched: "목표 일정",
-                p2_s_struct: "50/50 합작 SPV 추진", p2_s_sched: "2027 Pre-FEED → 2031 상업생산",
-                tech_heading: "기술력과 지속가능성", tech_intro: "검증된 친환경 가스화 기술과 자원순환 모델을 통해 글로벌 해운·에너지 산업의 넷제로(Net-Zero) 전환을 가속화합니다.",
-                t1_sub: "검증된 이중유동층 가스화 기술", t1_desc: "고효율 스팀 가스화 공정으로 타르 생성을 최소화하고, 고순도 합성가스(Syngas)를 안정적으로 생산하여 청정메탄올 전환율을 극대화합니다.",
-                t2_sub: "버려지는 바이오매스 자원순환", t2_desc: "버려지는 바이오매스와 목재칩을 고부가가치 청정에너지원으로 전환하여 지역 경제 활성화와 탄소중립을 동시에 달성합니다.",
-                t3_sub: "글로벌 해운 탈탄소 청정 연료 공급", t3_desc: "IMO 환경 규제에 완벽히 대응하는 차세대 선박용 바이오·청정메탄올을 생산하여 글로벌 선사들의 탈탄소 항해를 지원합니다.",
-                part_heading: "글로벌 파트너십", part_sub: "지자체, 글로벌 해운사, 종합 엔지니어링 기업 및 해외 항만청과 견고한 협력 네트워크를 구축하고 있습니다.",
-                press_heading: "언론 보도", press_sub: "에코메탄올의 국내외 주요 업무협약 및 프로젝트 추진 현황과 글로벌 해운 탈탄소 동향을 언론 보도로 만나보세요.",
-                press_read: "원문 보기 ↗",
-                pr0_outlet: "해양통신", pr0_title: "ONE, 첫 메탄올 이중연료 '컨'선 명명식", pr0_desc: "일본 정기선사 ONE가 상하이 장난조선소에서 1만 3,000TEU급 첫 메탄올 이중연료 컨테이너선 'ONE GREEN호' 명명식을 개최하며, 바이오메탄올을 포함한 그린메탄올 기반의 2050 넷제로 전환에 속도를 내고 있습니다.",
-                pr1_outlet: "Bunker Market", pr1_title: "라트비아 리가 자유항·에코메탄올, 그린메탄올 허브 조성 협약 체결", pr1_desc: "리가 자유항, 에코메탄올, AE Risinajumi가 리가 시청에서 3자 MOU를 체결하고 아시아(태백)와 유럽(리가)을 북극항로로 잇는 그린메탄올 생산·벙커링 허브 조성에 착수했습니다.",
-                pr2_outlet: "강원도민일보", pr2_title: "태백시 동점산단 청정메탄올 거점 속도", pr2_desc: "태백시·에코메탄올·장금상선이 업무협약을 체결하고 동점산단 내 1,200억원 규모 청정메탄올 생산시설 구축 및 친환경 선박연료 수요 연계를 추진합니다.",
-                pr3_outlet: "에너지프로슈머", pr3_title: "버려진 폐바이오매스가 선박연료로… 태백 청정메탄올 플랜트 '시동'", pr3_desc: "에코메탄올과 한국종합기술이 태백 동점 청정메탄올 프로젝트 EPC 업무협약을 체결하며 설계부터 조달·시공·시운전 전 과정 협력에 돌입했습니다.",
-                pr4_outlet: "강원도민일보", pr4_title: "“청정메탄올 생산부터 수요까지 잇는다”…태백시, 산업 생태계 구축", pr4_desc: "태백시·에코메탄올·현대코퍼레이션·발레니우스 빌헬름센·유코카캐리어스가 다자간 MOU를 체결해 청정메탄올 생산·물류·수요 생태계 구축에 속도를 냅니다.",
-                c_heading: "투자 · IR 및 사업 제휴 문의",
-                c_desc: "태백·라트비아 프로젝트 투자, IR 자료 요청(NDA 기반), 장기 구매(Offtake) 및 기술·EPC 협력 문의를 남겨주시면 담당자가 신속히 회신드리겠습니다.",
-                c_co: "주식회사 에코메탄올 (ECOMETHANOL Co., Ltd.)",
-                f_name: "성함 *", f_org: "소속 기관 *", f_email: "이메일 *", f_type: "문의 유형 *",
-                f_opt1: "투자 / IR 자료 및 미팅 요청", f_opt2: "장기 구매 (Offtake) 문의", f_opt3: "기술 · EPC 협력 문의", f_opt4: "언론 / 기타 문의",
-                f_subject: "문의 제목 *", f_subject_ph: "투자 / 구매 / 협력 문의",
-                f_msg: "문의 내용 *", f_msg_ph: "문의하실 내용을 입력해 주세요.",
-                f_consent_pre: "개인정보 수집 및 이용에 동의합니다. (필수)",
-                f_privacy_link: "개인정보처리방침 보기",
-                pp_title: "개인정보처리방침",
-                pp_close: "닫기",
-                pp_body: "<p><strong>주식회사 에코메탄올(ECOMETHANOL Co., Ltd.)</strong>은 투자·제휴 문의 응대를 위해 아래와 같이 개인정보를 수집·이용합니다.</p><ul class='list-disc pl-5 space-y-1.5'><li><strong>수집 항목:</strong> 성함, 소속 기관, 이메일, 문의 유형, 문의 제목 및 내용</li><li><strong>수집 및 이용 목적:</strong> 투자·IR 자료 안내, 장기 구매(Offtake)·협력 문의 응대 및 회신</li><li><strong>보유 및 이용 기간:</strong> 문의 처리 완료 후 1년 (단, 관계 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관)</li><li><strong>동의 거부 권리:</strong> 귀하는 개인정보 수집·이용에 대한 동의를 거부할 수 있으나, 거부 시 문의 접수가 제한됩니다.</li><li><strong>문의 및 처리 부서:</strong> contact@eco-methanol.com</li></ul>",
-                f_submit: "IR 자료 / 미팅 요청하기",
-                toast_t: "문의가 정상적으로 접수되었습니다.", toast_d: "담당자가 확인 후 신속히 회신드리겠습니다."
+                nav_cta: "IR 티저 요청",
+                hero_eyebrow: "REPUBLIC OF KOREA · GANGWON · TAEBAEK",
+                hero_title: "연 15,000톤.<br>한국 선박이 태우는 기름을 지우는,<br class='hidden sm:block'> 국내 유일의 생산량.",
+                hero_sub: "국제해운은 전 세계 온실가스의 약 3%를 배출합니다. 규제는 이미 발효됐고 수요는 규제로 강제되는데, 한국에서 생산되는 청정메탄올은 아직 0톤입니다. 에코메탄올은 태백 동점산업단지에서 연 15,000톤을 생산합니다. 남은 것은 설비이고, 설비를 세우는 것은 투자입니다.",
+                hero_b1: "● 2027년 착공 목표", hero_b2: "● 2029년 하반기 상업생산 목표", hero_b3: "● 총사업비 1,200억 원",
+                hero_cta_1: "투자 안내서(티저) 요청", hero_cta_2: "1,200억 조달 구조 보기",
+                m1_label: "태백 Phase 1 생산능력 (사업계획)", m2_label: "현재 한국 그린메탄올 생산량", m3_label: "태백 Phase 1~3 확장 [계획]", m4_label: "라트비아 리가 [계획]",
+                s2_h: "선택의 문제가 아닙니다.<br>이미 발효된 비용의 문제입니다.",
+                s2_lead: "화석연료를 태우는 선박의 운항 비용은 규제로 매년 올라갑니다. 청정연료 전환은 새로운 지출이 아니라, 이미 부과된 탄소 비용을 피하는 일입니다.",
+                s2_c1_t: "규제가 만든 가격", s2_c1_d: "EU ETS, FuelEU Maritime, IMO 배출 규제로 화석연료 선박에는 매년 더 큰 탄소 비용이 붙습니다. 그 비용 차이가 곧 청정메탄올의 가격 경쟁력이 됩니다.",
+                s2_law_toggle: "국내 관련 법적 근거 보기",
+                s2_law_body: "국내에서는 「석유 및 석유대체연료 사업법」상 바이오메탄올이 석유대체연료로 명시되어 있으며, 「녹색해운항로법」과 「북극항로 활용 촉진 및 연관산업 육성에 관한 특별법」을 통해 친환경 선박연료 생태계 조성이 제도화되고 있습니다.",
+                s2_c2_t: "규제가 강제한 수요", s2_c2_d: "메탄올 추진선 발주는 계속되는데 국내 생산 설비는 0입니다. 한국계 선박은 이미 해외에서 연료를 수입해 싣고 있습니다. 수요는 실증됐고, 국내 공급만 없습니다.",
+                s2_c3_t: "대체 불가능한 연료 (인프라 호환)", s2_c3_d: "메탄올은 상온·상압 액체라 기존 저장탱크와 벙커링 설비를 그대로 쓸 수 있습니다. 또한 바이오리파이너리 기초원료와 지속가능항공유(MtJ)로도 확장됩니다.",
+                s3_h: "수요는 규제가 만들었습니다.<br>공급은 아직 없습니다.", s3_sub: "우리가 파는 것은 연료가 아닙니다. 규제를 통과할 수 있는 국내 유일의 조달처입니다.",
+                s4_h: "투자는 선택이 아니라,<br>이 사업의 유일한 스위치입니다.", s4_sub: "총사업비 1,200억 원의 선행 투자가 있어야 연 15,000톤이 생산되고, 국내 선박이 기름 대신 청정연료를 실을 수 있습니다. 투자가 없으면 생산은 0이고, 배출은 그대로입니다.",
+                s4_f_t: "총사업비 조달 구조", s4_f_eq: "자본금 (Equity)", s4_f_dt: "금융조달 (Debt / PF 등)", s4_f_sum: "합계", s4_f_note: "※ 세부 투자자 구성, 확보액 및 사용 내역은 [IR 요청 시 공개]됩니다.",
+                s4_u_t: "자금 사용 내역", s4_btn: "세부 재무·조달 자료 요청",
+                s5_h: "그린테크에서 가장 비싼 5개의 리스크,<br>이미 상당 부분 해소했습니다.",
+                s6_h: "남은 과제는 정직하게 먼저 밝힙니다.", s6_lead: "화석연료 대비 원가 격차와 인증·계약 전환 과제를 숨기지 않고, 단계별 해소 경로를 관리합니다.",
+                s7_h: "태백에서 검증한 모델을,<br>리가로 그대로 옮깁니다.", s7_sub: "태백 Phase 1~3은 총 105,000 TPA [계획]로 확장됩니다. 동일 설계를 라트비아 리가 자유항(30,000 TPA, 2031년 목표 [계획])에 이식해 북극항로 양 끝단의 공급망을 완성합니다.",
+                s8_h: "역할과 구속력을 투명하게 구분합니다.", s8_sub: "MOU(양해각서)와 확정 계약·투자를 명확히 구분해 표기합니다.",
+                who_t: "숲에서 바다와 하늘까지,<br>탄소중립의 길을 잇습니다", who_d: "에코메탄올은 버려지는 바이오매스를 청정메탄올로 전환해 해운 탈탄소를 이끌고, 바이오리파이너리 기초원료와 지속가능항공유(Methanol-to-Jet)로 확장되는 핵심 플랫폼을 구축합니다.",
+                press_heading: "언론 보도", press_sub: "국내외 주요 업무협약 및 해운 탈탄소 동향",
+                c_heading: "검토를 시작하시겠습니까.", c_desc: "단계별로 검증 가능한 자료를 제공합니다. 세부 사업 구조, 재무 모델, 인허가 원본은 비밀유지협약(NDA) 체결 후 공유합니다.",
+                f_name: "성함 *", f_org: "소속 기관 · 직책 *", f_email: "이메일 (회사 도메인) *", f_type: "문의 유형 *",
+                f_opt1: "투자 안내서(티저) / IR 미팅", f_opt2: "장기 구매 (Offtake) 문의", f_opt3: "기술 · EPC 협력 문의", f_opt4: "언론 / 기타 문의",
+                f_msg: "관심 분야 및 문의 내용 *", f_consent_pre: "개인정보 수집 및 이용에 동의합니다. (필수)", f_privacy_link: "개인정보처리방침 보기",
+                pp_title: "개인정보처리방침", pp_close: "닫기",
+                pp_body: "<p><strong>주식회사 에코메탄올(ECOMETHANOL Co., Ltd.)</strong>은 투자·제휴 문의 응대를 위해 아래와 같이 개인정보를 수집·이용합니다.</p><ul class='list-disc pl-5 space-y-1.5'><li><strong>수집 항목:</strong> 성함, 소속 기관·직책, 이메일, 문의 유형, 문의 내용</li><li><strong>수집 및 이용 목적:</strong> 투자·IR 자료 안내, 장기 구매(Offtake)·협력 문의 응대 및 회신</li><li><strong>보유 및 이용 기간:</strong> 문의 처리 완료 후 1년 (단, 관계 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관)</li><li><strong>동의 거부 권리:</strong> 귀하는 개인정보 수집·이용에 대한 동의를 거부할 수 있으나, 거부 시 문의 접수가 제한됩니다.</li><li><strong>문의 및 처리 부서:</strong> contact@eco-methanol.com</li></ul>",
+                f_submit: "투자 안내서 / IR 미팅 요청",
+                toast_t: "요청이 정상적으로 접수되었습니다.", toast_d: "IR 담당팀이 확인 후 신속히 회신드리겠습니다."
             },
             en: {
-                nav_cta: "INVEST & CONTACT",
-                hero_badge: "GLOBAL CLEAN ENERGY & MARITIME DECARBONIZATION",
-                hero_title: "Sustainable marine fuel<br>begins in Taebaek",
-                hero_sub: "From maritime decarbonization to biorefineries and Sustainable Aviation Fuel (SAF)",
-                hero_cta_1: '<span>Explore Projects</span><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>',
-                hero_cta_2: "Request IR / Meeting",
-                m1_label: "Taebaek Annual Production Capacity", m2_label: "Taebaek Groundbreaking Target", m3_label: "Domestic Commercial Production", m4_label: "Latvia Riga Production Target",
-                wn_heading: "Why Green Methanol, Why Now",
-                wn_sub: "Global decarbonization mandates are reshaping maritime energy. Green methanol stands out as a high-growth market with surging demand and limited supply.",
-                wn_c1_t: "Regulation-Driven Essential Market",
-                wn_c1_d: "Stricter EU ETS, FuelEU Maritime, and IMO rules are sharply raising fossil fuel compliance costs. In South Korea as well, biomethanol is legally recognized as an alternative fuel under the Petroleum and Alternative Fuel Business Act, while legislation such as the Green Shipping Corridor Act and the Special Act on Promoting the Use of Arctic Shipping Routes is institutionalizing an eco-friendly marine fuel ecosystem—positioning green methanol as the most practical low-carbon fuel ready for deployment.",
-                wn_c2_t: "Widening Supply-Demand Gap",
-                wn_c2_d: "New methanol-capable vessel orders are outpacing actual green methanol production capacity. Early movers who secure production hubs will lead the market.",
-                wn_c3_t: "Platform Extending to SAF & Chemicals",
-                wn_c3_d: "Beyond marine fuel, green methanol serves as a biorefinery feedstock and a Methanol-to-Jet (MtJ) pathway for Sustainable Aviation Fuel, enabling multi-sector growth.",
-                we_heading: "4 Pillars of Execution Readiness",
-                we_sub: "Backed by secured industrial land, global shipping partnerships, proven gasification technology, and a cross-continental expansion roadmap.",
-                we_c1_t: "Site & Execution Readiness",
-                we_c1_d: "Industrial site secured in Taebaek Dongjeom Complex with phased expansion plans. Detailed project structure and permitting updates are shared in direct meetings.",
-                we_c2_t: "Global Offtake Pipeline",
-                we_c2_d: "Strategic MOUs executed with Hyundai Corporation, Wallenius Wilhelmsen, EUKOR, and Sinokor Merchant Marine to connect production with global shipping demand.",
-                we_c3_t: "Proven Tech & EPC Partnership",
-                we_c3_d: "Utilizing commercially proven Dual Fluidized Bed (DFB) gasification alongside an EPC MOU with Korea Engineering Consultants Corp. (KECC).",
-                we_c4_t: "Asia–Europe Dual-Hub Scalability",
-                we_c4_d: "Replicating the Taebaek blueprint (105,000 TPA target) in Europe at the Freeport of Riga (30,000 TPA target) to build a dual-hub clean fuel supply chain.",
-                h1_r: "Asian hub", h1_n: "Korea", h1_d: "Produced in Taebaek,<br>bunkered at Korean ports",
-                h_route: "Northern Sea Route",
-                h2_r: "European hub", h2_n: "Latvia", h2_d: "Produced and bunkered<br>at the Freeport of Riga",
-                ar_h: "As the ice retreats, sea routes open.<br>The ships that use them must change.",
-                ar_p: "This is the polar bear’s home. Black soot from ships settles on the ice and makes it melt faster. Green methanol is a marine fuel that cuts soot sharply.",
-                ar_c: "AI-generated image",
-                tb_h: "The city that powered<br>a nation with coal",
-                tb_past: "Taebaek once produced about 30% of Korea’s coal. Its miners fuelled the country’s industrialization. When the mines closed, the population fell from 120,000 to 37,000.",
-                tb_h2: "Now, a city of clean energy",
-                tb_now: "Taebaek is rising again. From a city that mined coal to a city that makes green methanol from biomass waste. ECOMETHANOL begins this journey with Taebaek.",
-                bio_t: "Carbon Neutral Society 2050", bio_h: "Biorefinery industry: replacing petroleum with biomass-derived green methanol",
-                bio_1: "Biomass feedstock → green methanol → replacing petroleum and petrochemical products",
-                bio_2: "Replacing fossil carbon with biomass carbon (fuels, materials, plastics, fibers)",
-                cy_h: "Why biomass waste matters<br>for carbon neutrality", cy_i: "The answer lies in the Earth’s carbon cycle.",
-                cy1_t: "Photosynthesis", cy1_d: "Plants absorb CO₂ from the air and turn it into biomass.",
-                cy2_t: "Biomass waste", cy2_d: "Discarded biomass rots or burns and sends its carbon back to the air. Its energy goes unused.",
-                cy3_t: "Green methanol", cy3_d: "We capture that carbon and energy in green methanol.",
-                cy4_t: "Marine fuel", cy4_d: "Using the fuel releases CO₂. It is carbon that plants took from the air.",
-                cy_loop: "↻ Photosynthesis brings the released CO₂ back into plants.",
-                cy_fossil: "<b>Fossil fuel</b><br>Brings up carbon stored underground. CO₂ in the air increases.",
-                cy_green: "<b>Green methanol</b><br>Uses carbon already in circulation. Replacing fossil fuel avoids adding new fossil carbon.",
-                cy_note: "Feedstock collection, transport and production also cause emissions. Actual reductions are verified by life cycle assessment (LCA).",
-                who_t: "From forest to sea and sky,<br>connecting the path to net-zero",
-                who_d: "ECOMETHANOL converts biomass waste into green methanol to decarbonize global shipping.<br>Beyond marine fuel, green methanol serves as a foundational feedstock for biorefineries replacing petroleum<br>and as a key pathway to Sustainable Aviation Fuel (Methanol-to-Jet).",
-                what_t: "What we do",
-                w1_t: "Green methanol", w1_d: "Dongjeom, Taebaek. Targeting 15,000 t/yr from woodchip gasification.",
-                w2_t: "Fuel supply chain", w2_d: "A planned supply chain anchored in Taebaek and Riga.",
-                w3_t: "Global business", w3_d: "Green methanol project in Riga, Latvia.",
-                nsr_heading: "Green Fuel for Both Ends<br>of the Northern Sea Route",
-                nsr_intro: "Ships on the Northern Sea Route need clean fuel at both ends. ECOMETHANOL aims to supply green methanol from Taebaek on the Asian side and from Riga, Latvia, on the European side.",
-                nsr_c1_t: "Protecting the Arctic & Black Carbon Reduction", nsr_c1_d: "Soot (black carbon) from conventional marine fuels accelerates Arctic ice melt. Green methanol cuts SOx to near-zero and drastically reduces black carbon to safeguard fragile Arctic ecosystems.",
-                nsr_c2_t: "Global Maritime Decarbonization Compliance", nsr_c2_d: "Aligned with EU ETS, FuelEU Maritime, and IMO regulations, as well as South Korea's policy direction under the Green Shipping Corridor Act and the Special Act on Promoting the Use of Arctic Shipping Routes to foster eco-friendly marine fuel and port ecosystems.",
-                nsr_c3_t: "One Route, Two Green Fuel Hubs", nsr_c3_d: "Combining Taebaek highland wind and biomass woodchips in Asia with Freeport of Riga and Latvian biomass in Europe to supply green methanol at both ends of the NSR.",
-                rm_heading: "Korea–Latvia Expansion Roadmap", rm_sub: "Scaling the Taebaek Phase 1 blueprint to 105,000 TPA in Korea and 30,000 TPA in Europe by 2032.",
-                rm_tb_title: "Taebaek Phased Expansion (105,000 TPA)", rm_tb_p1_d: "Dec 2026 / Feb 2027 → 2029 Commercial", rm_tb_p1_t: "Phase 1 · Dongjeom",
-                rm_tb_p2_d: "2028 Groundbreaking → 2031 Commercial", rm_tb_p2_t: "Phase 2 · Gotosil",
-                rm_tb_p3_d: "2030 Groundbreaking → 2032 Commercial", rm_tb_p3_t: "Phase 3 · Jangseong",
-                rm_lv_title: "Latvia Riga Expansion (30,000 TPA)", rm_lv_desc: "Pairing Korean gasification technology with Latvian woodchip biomass and the European maritime market at the Freeport of Riga.",
-                rm_lv_s1: "Pre-Feasibility", rm_lv_s2: "F/S & Design", rm_lv_s3: "Groundbreaking", rm_lv_s4: "Production",
-                proj_heading: "KEY PROJECTS", proj_intro: "Building global green methanol production hubs linking Taebaek, Republic of Korea, and Riga, Latvia.",
-                p1_title: "Taebaek Green Methanol Plant", p1_loc: "Dongjeom Industrial Complex, Taebaek, Korea",
-                p1_desc: "Korea's pioneering project converting 150 t/day of biomass waste into 15,000 t/yr of green methanol via Dual Fluidized Bed (DFB) gasification.",
-                p1_pill2: "150 t/day Woodchips", p1_pill3: "KRW 120B Budget",
-                p2_title: "Latvia Riga Green Methanol Project", p2_loc: "Freeport of Riga, Latvia",
-                p2_desc: "Establishing a joint green methanol hub for European maritime fuel markets under the strategic MOU (Oct 20, 2026) with Freeport of Riga Authority and AE Risinājumi.",
-                p2_pill3: "2031 Production Target",
-                spec_toggle_open: "View Specifications", spec_toggle_close: "Hide Specifications",
-                s_feed: "Feedstock", s_cap: "Capacity", s_tech: "Core Technology", s_budget: "Total Budget",
-                p1_s_feed: "150 t/day woodchips (biomass waste)", p1_s_cap: "15,000 t/yr green methanol", p1_s_tech: "Austrian DFB Gasification", p1_s_budget: "KRW 120 Billion",
-                s_part: "Partners", s_mou: "MOU Date", s_struct: "Structure", s_sched: "Schedule",
-                p2_s_struct: "50/50 Joint Venture SPV", p2_s_sched: "2027 Pre-FEED → 2031 Production",
-                tech_heading: "Technology & Sustainability", tech_intro: "Accelerating the global maritime and energy Net-Zero transition with proven clean gasification and circular biomass models.",
-                t1_sub: "Proven DFB Gasification Technology", t1_desc: "High-efficiency steam gasification minimizes tar and produces high-purity syngas to maximize green methanol conversion.",
-                t2_sub: "Circular Biomass Waste Economy", t2_desc: "Upcycling biomass waste and woodchips into high-value clean energy, supporting regional economies and carbon neutrality.",
-                t3_sub: "Net-Zero Maritime Fuel Supply", t3_desc: "Delivering next-generation green methanol fuels fully compliant with IMO regulations for global shipping decarbonization.",
-                part_heading: "Global Partnerships", part_sub: "Partnering with municipalities, global shipping leaders, EPC firms, and European port authorities.",
-                press_heading: "Press & Media", press_sub: "Explore verified news coverage of ECOMETHANOL's milestones and global maritime decarbonization trends.",
-                press_read: "Read Article ↗",
-                pr0_outlet: "Ocean Press", pr0_title: "ONE Holds Naming Ceremony for Its First Methanol Dual-Fuel Container Ship", pr0_desc: "Singapore-based carrier ONE held the naming ceremony for its first 13,000 TEU methanol dual-fuel container ship, 'ONE GREEN,' at Jiangnan Shipyard, accelerating its fleet transition toward green methanol and 2050 net-zero goals.",
-                pr1_outlet: "Bunker Market", pr1_title: "Port Of Riga Inks Deal With EcoMethanol To Develop Green Methanol Hub", pr1_desc: "Freeport of Riga Authority, ECOMETHANOL, and SIA AE Risinajumi sign a tripartite MOU to develop a green methanol production and marine bunkering hub connecting Asia and Europe via the Northern Sea Route.",
-                pr2_outlet: "Gangwon Domin Ilbo", pr2_title: "Taebaek Accelerates Green Methanol Hub at Dongjeom Industrial Complex", pr2_desc: "Taebaek City, ECOMETHANOL, and Sinokor Merchant Marine sign an MOU for 120 billion KRW investment in green methanol production and marine fuel off-take.",
-                pr3_outlet: "Energy Prosumer", pr3_title: "Abandoned Waste Biomass to Marine Fuel… Taebaek Green Methanol Plant Starts Up", pr3_desc: "ECOMETHANOL and Korea Engineering Consultants Corp. (KECC) execute an EPC MOU covering basic/detailed design, procurement, construction, and commissioning for the 15,000 TPA plant.",
-                pr4_outlet: "Gangwon Domin Ilbo", pr4_title: "Connecting Green Methanol Production to Demand… Taebaek Builds Industrial Ecosystem", pr4_desc: "Taebaek City, ECOMETHANOL, Hyundai Corporation, Wallenius Wilhelmsen, and EUKOR sign a five-party MOU to establish a green methanol production, logistics, and bunkering ecosystem.",
-                c_heading: "Investor & Partnership Inquiries",
-                c_desc: "Reach out for investment discussions, NDA-protected IR materials, long-term offtake, or technical/EPC collaboration.",
-                c_co: "ECOMETHANOL Co., Ltd.",
-                f_name: "Name *", f_org: "Organization *", f_email: "Email *", f_type: "Inquiry Type *",
-                f_opt1: "Investment / IR Materials & Meeting", f_opt2: "Long-term Offtake", f_opt3: "Technical / EPC Partnership", f_opt4: "Media / General",
-                f_subject: "Subject *", f_subject_ph: "Investment / Offtake / Partnership",
-                f_msg: "Message *", f_msg_ph: "Please describe your inquiry.",
-                f_consent_pre: "I agree to the collection and use of my personal information. (Required)",
-                f_privacy_link: "View Privacy Policy",
-                pp_title: "Privacy Policy",
-                pp_close: "Close",
-                pp_body: "<p><strong>ECOMETHANOL Co., Ltd.</strong> collects and uses personal information strictly to respond to investment and partnership inquiries.</p><ul class='list-disc pl-5 space-y-1.5'><li><strong>Items Collected:</strong> Name, organization, email address, inquiry type, subject, and message</li><li><strong>Purpose:</strong> Responding to IR, offtake, and partnership inquiries</li><li><strong>Retention Period:</strong> 1 year after inquiry resolution (unless longer retention is required by law)</li><li><strong>Right to Refuse:</strong> You may refuse consent, though doing so may restrict inquiry submission.</li><li><strong>Contact:</strong> contact@eco-methanol.com</li></ul>",
-                f_submit: "Request IR / Meeting",
-                toast_t: "Your inquiry has been submitted.", toast_d: "Our team will respond shortly."
+                nav_cta: "Request Teaser",
+                hero_eyebrow: "REPUBLIC OF KOREA · GANGWON · TAEBAEK",
+                hero_title: "15,000 t/yr.<br>Korea's first commercial green methanol<br class='hidden sm:block'> replacing fossil marine fuel.",
+                hero_sub: "International shipping accounts for ~3% of global GHG emissions. Carbon regulations are already in force, yet domestic green methanol production in Korea remains 0 tons. ECOMETHANOL is building a 15,000 t/yr plant in Taebaek. What remains is the facility—and capital is the switch that builds it.",
+                hero_b1: "● Groundbreaking Target: 2027", hero_b2: "● Commercial Production Target: H2 2029", hero_b3: "● Total CAPEX: KRW 120B",
+                hero_cta_1: "Request Investor Teaser", hero_cta_2: "View KRW 120B Structure",
+                m1_label: "Taebaek Phase 1 Capacity (Plan)", m2_label: "Current Korea Green Methanol Output", m3_label: "Taebaek Phase 1–3 [Planned]", m4_label: "Riga, Latvia [Planned]",
+                s2_h: "Not a matter of choice.<br>A matter of priced compliance cost.",
+                s2_lead: "Fuel costs for fossil-powered vessels rise every year under carbon regulations. Switching to green fuel avoids escalating penalties.",
+                s2_c1_t: "Priced by Regulation", s2_c1_d: "EU ETS, FuelEU Maritime, and IMO rules attach a growing carbon price to fossil marine fuels. That spread directly drives green methanol competitiveness.",
+                s2_law_toggle: "View Domestic Legal Basis",
+                s2_law_body: "In South Korea, biomethanol is legally recognized as an alternative fuel under the Petroleum and Alternative Fuel Business Act, while the Green Shipping Corridor Act and the Special Act on Promoting the Use of Arctic Shipping Routes are institutionalizing an eco-friendly marine fuel ecosystem.",
+                s2_c2_t: "Mandated Demand, Zero Supply", s2_c2_d: "Methanol-capable vessel orders keep growing while domestic production remains zero. Korean carriers already import fuel from abroad—demand is proven, domestic supply is missing.",
+                s2_c3_t: "Drop-in Liquid Infrastructure", s2_c3_d: "Methanol is liquid at ambient temperature and pressure, enabling direct reuse of existing storage and bunkering infrastructure, plus expansion into biorefineries and SAF (MtJ).",
+                s3_h: "Regulation created the demand.<br>Domestic supply does not exist yet.", s3_sub: "We are not just selling fuel—we are building Korea's first domestic source capable of meeting carbon rules.",
+                s4_h: "Capital is not optional.<br>It is the only switch for this project.", s4_sub: "Without KRW 120B in upfront investment, output remains zero and emissions remain unchanged.",
+                s4_f_t: "Funding Structure", s4_f_eq: "Equity", s4_f_dt: "Debt / PF & Financing", s4_f_sum: "Total", s4_f_note: "* Detailed investor list, committed amounts, and use of proceeds are [Disclosed upon IR Request].",
+                s4_u_t: "Use of Proceeds", s4_btn: "Request Detailed Financials",
+                s5_h: "The 5 most expensive greentech risks<br>are largely addressed.",
+                s6_h: "We disclose remaining challenges upfront.", s6_lead: "Cost parity against fossil fuels, contract conversion, and certification timelines are actively managed.",
+                s7_h: "Proven in Taebaek.<br>Replicable in Riga.", s7_sub: "Taebaek Phase 1–3 scales to 105,000 TPA [Planned]. The standardized design is slated for replication at the Freeport of Riga (30,000 TPA, 2031 target [Planned]).",
+                s8_h: "Clear roles and binding status.", s8_sub: "We strictly distinguish MOUs from binding contracts and equity commitments.",
+                who_t: "From forest to sea and sky,<br>connecting the path to net-zero", who_d: "Converting biomass waste into green methanol for shipping decarbonization, biorefineries, and Sustainable Aviation Fuel (Methanol-to-Jet).",
+                press_heading: "Press & Media", press_sub: "Verified milestones and maritime decarbonization news",
+                c_heading: "Ready to review?", c_desc: "Documents are shared in stages. Detailed structure, financial model, and permit originals are provided under NDA.",
+                f_name: "Name *", f_org: "Organization · Title *", f_email: "Corporate Email *", f_type: "Inquiry Type *",
+                f_opt1: "Investor Teaser / IR Meeting", f_opt2: "Long-term Offtake", f_opt3: "Technical / EPC Partnership", f_opt4: "Media / General",
+                f_msg: "Focus Area & Message *", f_consent_pre: "I agree to the collection and use of my personal information. (Required)", f_privacy_link: "View Privacy Policy",
+                pp_title: "Privacy Policy", pp_close: "Close",
+                pp_body: "<p><strong>ECOMETHANOL Co., Ltd.</strong> collects and uses personal information strictly to respond to investment and partnership inquiries.</p><ul class='list-disc pl-5 space-y-1.5'><li><strong>Items Collected:</strong> Name, organization/title, email, inquiry type, and message</li><li><strong>Purpose:</strong> Responding to IR, offtake, and partnership inquiries</li><li><strong>Retention Period:</strong> 1 year after inquiry resolution (unless longer retention is required by law)</li><li><strong>Right to Refuse:</strong> You may refuse consent, though doing so may restrict inquiry submission.</li><li><strong>Contact:</strong> contact@eco-methanol.com</li></ul>",
+                f_submit: "Request Teaser / IR Meeting",
+                toast_t: "Your request has been submitted.", toast_d: "Our IR team will respond shortly."
             }
         };
 
@@ -1030,16 +812,10 @@
             currentLang = lang;
             document.documentElement.lang = lang === 'kr' ? 'ko' : 'en';
             const dict = i18n[lang];
-
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
                 if (dict[key]) el.innerHTML = dict[key];
             });
-            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
-                const key = el.getAttribute('data-i18n-placeholder');
-                if (dict[key]) el.setAttribute('placeholder', dict[key]);
-            });
-
             ['btn-kr', 'btn-kr-m'].forEach(id => {
                 const el = document.getElementById(id);
                 if (el) el.className = lang === 'kr' ? 'px-2 py-1 text-emeraldBrand font-bold transition-colors' : 'px-2 py-1 opacity-70 hover:opacity-100 transition-opacity';
@@ -1050,21 +826,9 @@
             });
         }
 
-        function toggleSpec(id) {
-            const panel = document.getElementById('spec-panel-' + id);
-            const icon = document.getElementById('spec-icon-' + id);
-            const label = document.getElementById('spec-btn-' + id);
-            const isHidden = panel.classList.contains('hidden');
-            if (isHidden) {
-                panel.classList.remove('hidden');
-                icon.style.transform = 'rotate(180deg)';
-                label.textContent = i18n[currentLang].spec_toggle_close;
-            } else {
-                panel.classList.add('hidden');
-                icon.style.transform = 'rotate(0deg)';
-                label.textContent = i18n[currentLang].spec_toggle_open;
-            }
-        }
+        // Support direct ?lang=en URL parameter
+        const params = new URLSearchParams(window.location.search);
+        setLanguage(params.get('lang') === 'en' ? 'en' : 'kr');
 
         const form = document.getElementById('contact-form');
         const toast = document.getElementById('toast');
@@ -1073,17 +837,11 @@
             const submitBtn = form.querySelector('button[type="submit"]');
             submitBtn.disabled = true;
             try {
-                const res = await fetch(form.action, {
-                    method: 'POST',
-                    body: new FormData(form),
-                    headers: { 'Accept': 'application/json' }
-                });
+                const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
                 if (res.ok) {
                     form.reset();
                     toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
-                    setTimeout(() => {
-                        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
-                    }, 4000);
+                    setTimeout(() => toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none'), 4000);
                 } else {
                     alert(currentLang === 'kr' ? '전송 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.' : 'Something went wrong. Please try again later.');
                 }
@@ -1093,14 +851,6 @@
                 submitBtn.disabled = false;
             }
         });
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) entry.target.classList.add('active');
-            });
-        }, { threshold: 0.12 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     </script>
-    <script>setLanguage('kr')</script>
 </body>
 </html>
