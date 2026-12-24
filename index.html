@@ -4,7 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>ECOMETHANOL | Pioneering Zero-Emission Green Methanol</title>
-<meta name="claude:search" content="ECOMETHANOL company homepage draft about green methanol for shipping, with full-screen hero, business panels, projects, route map, press and contact, in Korean and English.">
+    <meta name="description" content="ECOMETHANOL develops green methanol from biomass waste for global shipping decarbonization, biorefineries, and Sustainable Aviation Fuel (Methanol-to-Jet).">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ECOMETHANOL | Pioneering Zero-Emission Green Methanol">
+    <meta property="og:description" content="Sustainable marine fuel begins in Taebaek. Green methanol for global shipping, biorefineries, and SAF.">
+    <meta property="og:url" content="https://eco-methanol.com">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com/3.4.17"></script>
     <!-- Google Fonts: Inter & Pretendard Variable -->
@@ -119,15 +123,15 @@
         #toast {
             transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
         }
-    .sea{background:linear-gradient(170deg,#1d4e6e,#0b2a45 55%,#04101f)}
-.panels{display:flex;flex-direction:column}
-.panel{min-height:180px;padding:2rem;display:flex;flex-direction:column;justify-content:flex-end;transition:flex-grow .5s}
-.p1{background:linear-gradient(#14523f,#071f1a)}.p2{background:linear-gradient(#1b4d75,#071a2e)}.p3{background:linear-gradient(#3b4a5c,#0c131d)}
-@media(min-width:1024px){.panels{flex-direction:row;height:260px}.panel{flex:1;padding:3rem}.panel:hover,.panel:focus-visible{flex-grow:1.8}}
-.rounded-2xl,.rounded-xl{border-radius:4px}.reveal{opacity:1;transform:none}
-.lg-d{display:none}#navbar.nav-scrolled .lg-d{display:block}#navbar.nav-scrolled .lg-l{display:none}
-.cc-en{display:none}html[lang="en"] .cc-en{display:block}html[lang="en"] .cc-ko{display:none}
-</style>
+        .sea{background:linear-gradient(170deg,#1d4e6e,#0b2a45 55%,#04101f)}
+        .panels{display:flex;flex-direction:column}
+        .panel{min-height:180px;padding:2rem;display:flex;flex-direction:column;justify-content:flex-end;transition:flex-grow .5s}
+        .p1{background:linear-gradient(#14523f,#071f1a)}.p2{background:linear-gradient(#1b4d75,#071a2e)}.p3{background:linear-gradient(#3b4a5c,#0c131d)}
+        @media(min-width:1024px){.panels{flex-direction:row;height:260px}.panel{flex:1;padding:3rem}.panel:hover,.panel:focus-visible{flex-grow:1.8}}
+        .rounded-2xl,.rounded-xl{border-radius:4px}.reveal{opacity:1;transform:none}
+        .lg-d{display:none}#navbar.nav-scrolled .lg-d{display:block}#navbar.nav-scrolled .lg-l{display:none}
+        .cc-en{display:none}html[lang="en"] .cc-en{display:block}html[lang="en"] .cc-ko{display:none}
+    </style>
 </head>
 <body class="bg-white text-navy font-sans antialiased selection:bg-emeraldBrand selection:text-white overflow-x-hidden">
 
@@ -707,6 +711,13 @@
                             <label class="block text-xs font-bold text-navy mb-2" data-i18n="f_msg">문의 내용 *</label>
                             <textarea name="message" rows="5" required class="w-full px-4 py-3 rounded-xl bg-white border border-slateBorder text-sm focus:outline-none focus:ring-2 focus:ring-emeraldBrand/30 focus:border-emeraldBrand resize-none" data-i18n-placeholder="f_msg_ph" placeholder="문의하실 내용을 입력해 주세요."></textarea>
                         </div>
+                        <div class="flex items-start gap-2.5 pt-1">
+                            <input id="privacy-consent" type="checkbox" name="privacy_consent" required class="mt-1 h-4 w-4 rounded border-slateBorder text-emeraldBrand focus:ring-emeraldBrand">
+                            <label for="privacy-consent" class="text-xs text-slate-600 leading-relaxed">
+                                <span data-i18n="f_consent_pre">개인정보 수집 및 이용에 동의합니다. (필수)</span>
+                                <button type="button" onclick="openPrivacyModal()" class="underline font-bold text-navy hover:text-emeraldBrand ml-1" data-i18n="f_privacy_link">개인정보처리방침 보기</button>
+                            </label>
+                        </div>
                         <button type="submit" class="w-full sm:w-auto px-10 py-3.5 rounded-full bg-navy hover:bg-navy-light text-white font-bold text-sm tracking-wide transition-all shadow-lg shadow-navy/15" data-i18n="f_submit">
                             IR 자료 / 미팅 요청하기
                         </button>
@@ -734,9 +745,31 @@
                 <a href="#partnerships" class="hover:text-white transition-colors">PARTNERSHIPS</a>
                 <a href="#press" class="hover:text-white transition-colors">PRESS</a>
                 <a href="#contact" class="hover:text-white transition-colors">CONTACT</a>
+                <button type="button" onclick="openPrivacyModal()" class="hover:text-white transition-colors uppercase">PRIVACY POLICY</button>
             </div>
         </div>
     </footer>
+
+    <!-- Privacy Policy Modal -->
+    <div id="privacy-modal" class="hidden fixed inset-0 z-50 bg-navy-deep/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
+            <button type="button" onclick="closePrivacyModal()" class="absolute top-5 right-5 text-slate-400 hover:text-navy text-2xl leading-none" aria-label="Close">&times;</button>
+            <h3 class="text-xl font-extrabold text-navy mb-4" data-i18n="pp_title">개인정보처리방침</h3>
+            <div class="text-sm text-slate-600 space-y-3 leading-relaxed" data-i18n="pp_body">
+                <p><strong>주식회사 에코메탄올(ECOMETHANOL Co., Ltd.)</strong>은 투자·제휴 문의 응대를 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
+                <ul class="list-disc pl-5 space-y-1.5">
+                    <li><strong>수집 항목:</strong> 성함, 소속 기관, 이메일, 문의 유형, 문의 제목 및 내용</li>
+                    <li><strong>수집 및 이용 목적:</strong> 투자·IR 자료 안내, 장기 구매(Offtake)·협력 문의 응대 및 회신</li>
+                    <li><strong>보유 및 이용 기간:</strong> 문의 처리 완료 후 1년 (단, 관계 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관)</li>
+                    <li><strong>동의 거부 권리:</strong> 귀하는 개인정보 수집·이용에 대한 동의를 거부할 수 있으나, 거부 시 문의 접수가 제한됩니다.</li>
+                    <li><strong>문의 및 처리 부서:</strong> contact@eco-methanol.com</li>
+                </ul>
+            </div>
+            <div class="mt-6 text-right">
+                <button type="button" onclick="closePrivacyModal()" class="px-6 py-2 rounded-full bg-navy text-white text-xs font-bold hover:bg-navy-light transition-colors" data-i18n="pp_close">닫기</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Interactive Confirmation Toast -->
     <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-24 opacity-0 pointer-events-none bg-navy text-white px-6 py-4 rounded-xl shadow-2xl border border-emeraldBrand/40 flex items-center gap-3">
@@ -765,6 +798,13 @@
         document.querySelectorAll('.mobile-link').forEach(el => {
             el.addEventListener('click', () => mobileMenu.classList.add('hidden'));
         });
+
+        function openPrivacyModal() {
+            document.getElementById('privacy-modal').classList.remove('hidden');
+        }
+        function closePrivacyModal() {
+            document.getElementById('privacy-modal').classList.add('hidden');
+        }
 
         const i18n = {
             kr: {
@@ -798,6 +838,7 @@
                 h2_r: "유럽 거점", h2_n: "라트비아", h2_d: "리가 자유항에서<br>생산하고 선박에 공급",
                 ar_h: "얼음이 녹아 열리는 바닷길,<br>그 길을 가는 배는 달라야 합니다",
                 ar_p: "이곳은 북극곰의 삶터입니다. 배에서 나온 검은 그을음이 얼음에 쌓이면 얼음은 더 빨리 녹습니다. <br>청정메탄올은 그을음을 크게 줄이는 선박연료입니다.",
+                ar_c: "AI 생성 이미지",
                 tb_h: "검은 석탄으로<br>나라를 밝힌 도시",
                 tb_past: "태백은 한때 전국 석탄 생산량의 약 30%를 담당했습니다. 광부들의 땀이 산업화의 힘이 되었습니다. 그러나 탄광이 문을 닫으며 12만 명이던 인구는 3만 7천 명으로 줄었습니다.",
                 tb_h2: "이제, 청정에너지 도시로",
@@ -860,7 +901,13 @@
                 f_name: "성함 *", f_org: "소속 기관 *", f_email: "이메일 *", f_type: "문의 유형 *",
                 f_opt1: "투자 / IR 자료 및 미팅 요청", f_opt2: "장기 구매 (Offtake) 문의", f_opt3: "기술 · EPC 협력 문의", f_opt4: "언론 / 기타 문의",
                 f_subject: "문의 제목 *", f_subject_ph: "투자 / 구매 / 협력 문의",
-                f_msg: "문의 내용 *", f_msg_ph: "문의하실 내용을 입력해 주세요.", f_submit: "IR 자료 / 미팅 요청하기",
+                f_msg: "문의 내용 *", f_msg_ph: "문의하실 내용을 입력해 주세요.",
+                f_consent_pre: "개인정보 수집 및 이용에 동의합니다. (필수)",
+                f_privacy_link: "개인정보처리방침 보기",
+                pp_title: "개인정보처리방침",
+                pp_close: "닫기",
+                pp_body: "<p><strong>주식회사 에코메탄올(ECOMETHANOL Co., Ltd.)</strong>은 투자·제휴 문의 응대를 위해 아래와 같이 개인정보를 수집·이용합니다.</p><ul class='list-disc pl-5 space-y-1.5'><li><strong>수집 항목:</strong> 성함, 소속 기관, 이메일, 문의 유형, 문의 제목 및 내용</li><li><strong>수집 및 이용 목적:</strong> 투자·IR 자료 안내, 장기 구매(Offtake)·협력 문의 응대 및 회신</li><li><strong>보유 및 이용 기간:</strong> 문의 처리 완료 후 1년 (단, 관계 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관)</li><li><strong>동의 거부 권리:</strong> 귀하는 개인정보 수집·이용에 대한 동의를 거부할 수 있으나, 거부 시 문의 접수가 제한됩니다.</li><li><strong>문의 및 처리 부서:</strong> contact@eco-methanol.com</li></ul>",
+                f_submit: "IR 자료 / 미팅 요청하기",
                 toast_t: "문의가 정상적으로 접수되었습니다.", toast_d: "담당자가 확인 후 신속히 회신드리겠습니다."
             },
             en: {
@@ -957,7 +1004,13 @@
                 f_name: "Name *", f_org: "Organization *", f_email: "Email *", f_type: "Inquiry Type *",
                 f_opt1: "Investment / IR Materials & Meeting", f_opt2: "Long-term Offtake", f_opt3: "Technical / EPC Partnership", f_opt4: "Media / General",
                 f_subject: "Subject *", f_subject_ph: "Investment / Offtake / Partnership",
-                f_msg: "Message *", f_msg_ph: "Please describe your inquiry.", f_submit: "Request IR / Meeting",
+                f_msg: "Message *", f_msg_ph: "Please describe your inquiry.",
+                f_consent_pre: "I agree to the collection and use of my personal information. (Required)",
+                f_privacy_link: "View Privacy Policy",
+                pp_title: "Privacy Policy",
+                pp_close: "Close",
+                pp_body: "<p><strong>ECOMETHANOL Co., Ltd.</strong> collects and uses personal information strictly to respond to investment and partnership inquiries.</p><ul class='list-disc pl-5 space-y-1.5'><li><strong>Items Collected:</strong> Name, organization, email address, inquiry type, subject, and message</li><li><strong>Purpose:</strong> Responding to IR, offtake, and partnership inquiries</li><li><strong>Retention Period:</strong> 1 year after inquiry resolution (unless longer retention is required by law)</li><li><strong>Right to Refuse:</strong> You may refuse consent, though doing so may restrict inquiry submission.</li><li><strong>Contact:</strong> contact@eco-methanol.com</li></ul>",
+                f_submit: "Request IR / Meeting",
                 toast_t: "Your inquiry has been submitted.", toast_d: "Our team will respond shortly."
             }
         };
@@ -1038,6 +1091,6 @@
         }, { threshold: 0.12 });
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     </script>
-<script>setLanguage('kr')</script>
+    <script>setLanguage('kr')</script>
 </body>
 </html>
