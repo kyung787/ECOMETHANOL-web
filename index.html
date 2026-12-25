@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko" class="scroll-smooth">
 <head>
-    <!-- ECOMETHANOL IR v39 -->
+    <!-- ECOMETHANOL IR v40 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>ECOMETHANOL | 국내 첫 상업용 청정메탄올 프로젝트</title>
@@ -476,44 +476,70 @@
     <section id="carbon-accounting" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
             <div class="bg-slate-50 border border-slateBorder rounded-2xl p-6 sm:p-10 shadow-sm">
-                <section class="eco-ca" aria-labelledby="eco-ca-title">
-                    <p class="eco-ca__eyebrow" data-i18n="ca_eyebrow">LCA REDUCTION · BIOGENIC CYCLE</p>
-                    <h2 class="eco-ca__title" id="eco-ca-title" data-i18n="ca_title">연료로 사용할 때 CO₂가 배출되는데, 왜 지속가능한가?</h2>
-                    <p class="eco-ca__lead" data-i18n="ca_lead">답은 탄소의 출처에 있습니다. 지중 화석연료를 채굴하는 대신, 이미 자연계에서 순환 중인 바이오매스를 원료로 사용하기 때문입니다.</p>
+                <section class="eco-ca" aria-labelledby="eco-ca-title" style="max-width: 920px;">
+                    <p class="eco-ca__eyebrow" data-i18n="ca_eyebrow">CARBON CYCLE · BIOGENIC LOOP</p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy tracking-tight leading-snug mt-2 mb-2" id="eco-ca-title" data-i18n="ca_title">버려지는 바이오매스가<br>탄소중립에 중요한 이유</h2>
+                    <p class="text-sm sm:text-base text-slate-600 mb-6" data-i18n="ca_lead">답은 지구의 탄소 순환에 있습니다.</p>
 
-                    <div class="eco-ca__grid">
-                        <article class="eco-ca__card">
-                            <p class="eco-ca__tag" data-i18n="ca_f_tag">화석연료 · 온실가스 증가</p>
-                            <h3 class="eco-ca__h3" data-i18n="ca_f_h3">화석연료 연소로 대기 중 온실가스 총량 증가</h3>
-                            <p class="eco-ca__body" data-i18n="ca_f_body">지중 화석연료를 채굴·연소하면 기존 탄소 순환에 없던 CO₂가 대기 중에 추가됩니다. 비교 기준선(94.0 gCO₂e/MJ)의 출발점입니다.</p>
+                    <!-- 2050 탄소중립 사회 · 바이오리파이너리 -->
+                    <div class="bg-white border border-slateBorder rounded-xl p-5 sm:p-6 mb-6">
+                        <h3 class="text-base sm:text-lg font-extrabold text-navy mb-1.5" data-i18n="ca_bio_h">2050 탄소중립 사회</h3>
+                        <p class="text-xs sm:text-sm font-bold text-emeraldBrand mb-3" data-i18n="ca_bio_sub">바이오리파이너리 산업: 바이오매스 기반 청정메탄올로 석유 대체</p>
+                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-600 list-disc pl-5">
+                            <li data-i18n="ca_bio_l1">바이오매스 원료 → 청정메탄올 → 석유 및 석유화학 제품 대체</li>
+                            <li data-i18n="ca_bio_l2">화석 탄소를 바이오매스 탄소로 대체 (연료, 소재, 플라스틱, 섬유)</li>
+                        </ul>
+                        <figure class="mt-5">
+                            <img src="carbon-cycle-ko.png" alt="화학적 재활용과 바이오매스 탄소 순환 다이어그램" class="w-full h-auto rounded-lg border border-slateBorder bg-white">
+                            <figcaption class="mt-2.5 text-[11px] sm:text-xs text-slate-500 text-center" data-i18n="ca_img_cap">
+                                자연 흡수(광합성) → 바이오매스(산림·식물 부산물) → 청정메탄올(연료·화학원료) → 기존 석유화학·수송 연료 대체 → 대기 중 CO₂ 순환
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <!-- 4단계 순환 카드 -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-4">
+                        <div class="bg-white border border-slateBorder border-t-4 border-t-emeraldBrand rounded-xl p-5">
+                            <div class="text-2xl font-extrabold text-emeraldBrand leading-none mb-2">1</div>
+                            <h4 class="text-sm sm:text-base font-extrabold text-navy mb-1.5" data-i18n="ca_s1_t">광합성</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="ca_s1_d">식물은 공기 중 이산화탄소를 흡수해 바이오매스를 만듭니다.</p>
+                        </div>
+                        <div class="bg-white border border-slateBorder border-t-4 border-t-emeraldBrand rounded-xl p-5">
+                            <div class="text-2xl font-extrabold text-emeraldBrand leading-none mb-2">2</div>
+                            <h4 class="text-sm sm:text-base font-extrabold text-navy mb-1.5" data-i18n="ca_s2_t">버려지는 바이오매스</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="ca_s2_d">버려진 바이오매스는 썩거나 타면서 탄소를 다시 공기로 보냅니다. 에너지는 쓰이지 못합니다.</p>
+                        </div>
+                        <div class="bg-white border border-slateBorder border-t-4 border-t-emeraldBrand rounded-xl p-5">
+                            <div class="text-2xl font-extrabold text-emeraldBrand leading-none mb-2">3</div>
+                            <h4 class="text-sm sm:text-base font-extrabold text-navy mb-1.5" data-i18n="ca_s3_t">청정메탄올</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="ca_s3_d">그 탄소와 에너지를 청정메탄올에 담습니다.</p>
+                        </div>
+                        <div class="bg-white border border-slateBorder border-t-4 border-t-emeraldBrand rounded-xl p-5">
+                            <div class="text-2xl font-extrabold text-emeraldBrand leading-none mb-2">4</div>
+                            <h4 class="text-sm sm:text-base font-extrabold text-navy mb-1.5" data-i18n="ca_s4_t">선박연료</h4>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="ca_s4_d">연료를 쓰면 이산화탄소가 나옵니다. 원래 식물이 공기에서 가져온 탄소입니다.</p>
+                        </div>
+                    </div>
+
+                    <p class="text-xs sm:text-sm font-bold text-emeraldBrand mb-5 flex items-center gap-1.5" data-i18n="ca_loop">
+                        ↻ 배출된 이산화탄소는 광합성을 통해 다시 식물로 돌아갑니다.
+                    </p>
+
+                    <!-- 화석연료 vs 청정메탄올 -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                        <article class="bg-white border border-slateBorder rounded-xl p-5 sm:p-6">
+                            <h3 class="text-sm sm:text-base font-extrabold text-navy mb-1.5" data-i18n="ca_f_h3">화석연료</h3>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="ca_f_body">땅속에 묻혀 있던 탄소를 꺼냅니다. 공기 중 이산화탄소가 늘어납니다.</p>
                         </article>
-                        <article class="eco-ca__card eco-ca__card--hi">
-                            <p class="eco-ca__tag" data-i18n="ca_b_tag">청정메탄올 · 지속가능</p>
-                            <h3 class="eco-ca__h3" data-i18n="ca_b_h3">이미 순환 중인 바이오 탄소 활용</h3>
-                            <p class="eco-ca__body" data-i18n="ca_b_body">대기 중 탄소를 식물이 광합성으로 바이오매스 탄소로 전환합니다. 연료·소재·SAF로 이어지는 전과정 온실가스 감축(목표 −70%+, LCA 검증 예정)의 기반입니다.</p>
+                        <article class="bg-navy text-white border border-navy rounded-xl p-5 sm:p-6">
+                            <h3 class="text-sm sm:text-base font-extrabold text-emeraldBrand mb-1.5" data-i18n="ca_b_h3">청정메탄올</h3>
+                            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed" data-i18n="ca_b_body">이미 순환 중인 탄소를 씁니다. 화석연료를 대신하면 새로운 화석탄소가 더해지지 않습니다.</p>
                         </article>
                     </div>
 
-                    <div class="eco-ca__up" data-i18n="ca_upstream">
-                        <b>업스트림 배출 인정:</b> 원료 수집·운송·생산 과정에도 화석 에너지가 투입됩니다. 이 배출을 숨기지 않고 계상하기에 완전한 0이 아니라 <b>목표 −70%+</b>로 표기하며, 최종 수치는 <b>ISCC EU·REDcert 검증</b>으로 확정합니다.
+                    <div class="bg-amber-50 border border-amber-200/80 rounded-lg px-4 py-3 text-xs sm:text-sm text-slate-700 leading-relaxed" data-i18n="ca_upstream">
+                        원료 수집·운송·생산 과정에서도 배출이 생깁니다. 실제 감축 효과는 <b>전 과정 평가(LCA)</b>로 확인합니다.
                     </div>
-
-                    <div class="eco-ca__exp">
-                        <div class="eco-ca__ep">
-                            <p class="eco-ca__ep-k" data-i18n="ca_e1_k">선박연료</p>
-                            <p class="eco-ca__ep-v" data-i18n="ca_e1_v">규제 대응 벙커링 수요(4개사 MOU)</p>
-                        </div>
-                        <div class="eco-ca__ep">
-                            <p class="eco-ca__ep-k" data-i18n="ca_e2_k">바이오리파이너리</p>
-                            <p class="eco-ca__ep-v" data-i18n="ca_e2_v">소재·화학·플라스틱·섬유 기초원료</p>
-                        </div>
-                        <div class="eco-ca__ep">
-                            <p class="eco-ca__ep-k" data-i18n="ca_e3_k">SAF (MtJ)</p>
-                            <p class="eco-ca__ep-v" data-i18n="ca_e3_v">항공 탈탄소 연료로의 제품 확장</p>
-                        </div>
-                    </div>
-
-                    <p class="eco-ca__delta" data-i18n="ca_delta">업스트림까지 반영해 검증받은 <b>전과정 감축 산정</b>이 연료·소재·SAF 확장의 기준이 됩니다.</p>
                 </section>
             </div>
         </div>
@@ -1235,18 +1261,24 @@
                 fc_r2: "기존 인프라 재사용", fc_ok: "가능", fc_part: "부분 가능", fc_imp: "제한적", fc_imp2: "어려움",
                 fc_r3: "독성 / 누출 이슈", fc_low: "낮음", fc_lng: "메탄 누출 우려", fc_high: "높음", fc_low2: "낮음 (폭발 주의)",
                 fc_r4: "상업 공급 실적", fc_s1: "축적 중", fc_s2: "성숙", fc_s3: "초기", fc_s4: "극초기",
-                ca_eyebrow: "LCA REDUCTION · BIOGENIC CYCLE",
-                ca_title: "연료로 사용할 때 CO₂가 배출되는데, 왜 지속가능한가?",
-                ca_lead: "답은 탄소의 출처에 있습니다. 지중 화석연료를 채굴하는 대신, 이미 자연계에서 순환 중인 바이오매스를 원료로 사용하기 때문입니다.",
-                ca_f_tag: "화석연료 · 온실가스 증가", ca_f_h3: "화석연료 연소로 대기 중 온실가스 총량 증가",
-                ca_f_body: "지중 화석연료를 채굴·연소하면 기존 탄소 순환에 없던 CO₂가 대기 중에 추가됩니다. 비교 기준선(94.0 gCO₂e/MJ)의 출발점입니다.",
-                ca_b_tag: "청정메탄올 · 지속가능", ca_b_h3: "이미 순환 중인 바이오 탄소 활용",
-                ca_b_body: "대기 중 탄소를 식물이 광합성으로 바이오매스 탄소로 전환합니다. 연료·소재·SAF로 이어지는 전과정 온실가스 감축(목표 −70%+, LCA 검증 예정)의 기반입니다.",
-                ca_upstream: "<b>업스트림 배출 인정:</b> 원료 수집·운송·생산 과정에도 화석 에너지가 투입됩니다. 이 배출을 숨기지 않고 계상하기에 완전한 0이 아니라 <b>목표 −70%+</b>로 표기하며, 최종 수치는 <b>ISCC EU·REDcert 검증</b>으로 확정합니다.",
-                ca_e1_k: "선박연료", ca_e1_v: "규제 대응 벙커링 수요(4개사 MOU)",
-                ca_e2_k: "바이오리파이너리", ca_e2_v: "소재·화학·플라스틱·섬유 기초원료",
-                ca_e3_k: "SAF (MtJ)", ca_e3_v: "항공 탈탄소 연료로의 제품 확장",
-                ca_delta: "업스트림까지 반영해 검증받은 <b>전과정 감축 산정</b>이 연료·소재·SAF 확장의 기준이 됩니다.",
+                ca_eyebrow: "CARBON CYCLE · BIOGENIC LOOP",
+                ca_title: "버려지는 바이오매스가<br>탄소중립에 중요한 이유",
+                ca_lead: "답은 지구의 탄소 순환에 있습니다.",
+                ca_bio_h: "2050 탄소중립 사회",
+                ca_bio_sub: "바이오리파이너리 산업: 바이오매스 기반 청정메탄올로 석유 대체",
+                ca_bio_l1: "바이오매스 원료 → 청정메탄올 → 석유 및 석유화학 제품 대체",
+                ca_bio_l2: "화석 탄소를 바이오매스 탄소로 대체 (연료, 소재, 플라스틱, 섬유)",
+                ca_img_cap: "자연 흡수(광합성) → 바이오매스(산림·식물 부산물) → 청정메탄올(연료·화학원료) → 기존 석유화학·수송 연료 대체 → 대기 중 CO₂ 순환",
+                ca_s1_t: "광합성", ca_s1_d: "식물은 공기 중 이산화탄소를 흡수해 바이오매스를 만듭니다.",
+                ca_s2_t: "버려지는 바이오매스", ca_s2_d: "버려진 바이오매스는 썩거나 타면서 탄소를 다시 공기로 보냅니다. 에너지는 쓰이지 못합니다.",
+                ca_s3_t: "청정메탄올", ca_s3_d: "그 탄소와 에너지를 청정메탄올에 담습니다.",
+                ca_s4_t: "선박연료", ca_s4_d: "연료를 쓰면 이산화탄소가 나옵니다. 원래 식물이 공기에서 가져온 탄소입니다.",
+                ca_loop: "↻ 배출된 이산화탄소는 광합성을 통해 다시 식물로 돌아갑니다.",
+                ca_f_h3: "화석연료",
+                ca_f_body: "땅속에 묻혀 있던 탄소를 꺼냅니다. 공기 중 이산화탄소가 늘어납니다.",
+                ca_b_h3: "청정메탄올",
+                ca_b_body: "이미 순환 중인 탄소를 씁니다. 화석연료를 대신하면 새로운 화석탄소가 더해지지 않습니다.",
+                ca_upstream: "원료 수집·운송·생산 과정에서도 배출이 생깁니다. 실제 감축 효과는 <b>전 과정 평가(LCA)</b>로 확인합니다.",
                 s3_h: "수요는 커지고 있지만,<br>국내 생산량은 0입니다.",
                 s3_sub: "메탄올 추진선 확대와 규제 비용이 맞물리며, 국내 생산 인프라의 전략적 가치가 커집니다.",
                 s3_d_lbl: "DEMAND (수요)", s3_d1: "• 메탄올 추진선 발주 확대", s3_d2: "• EU·IMO 탄소 비용 압박", s3_d3: "• 트레이딩·해운 4개사 MOU 체결",
@@ -1385,18 +1417,24 @@
                 fc_r2: "Existing Infra Reuse", fc_ok: "Possible", fc_part: "Partial", fc_imp: "Limited", fc_imp2: "Difficult",
                 fc_r3: "Toxicity / Leakage", fc_low: "Low", fc_lng: "Methane slip", fc_high: "High", fc_low2: "Low (Flammability)",
                 fc_r4: "Commercial Supply", fc_s1: "Building", fc_s2: "Mature", fc_s3: "Early", fc_s4: "Nascent",
-                ca_eyebrow: "LCA REDUCTION · BIOGENIC CYCLE",
-                ca_title: "Using it as fuel emits CO₂—so why is it sustainable?",
-                ca_lead: "It comes down to carbon origin: using biomass already circulating in nature rather than extracting subsurface fossil fuels, verified under lifecycle accounting.",
-                ca_f_tag: "FOSSIL · GHG INCREASE", ca_f_h3: "Fossil Fuel Combustion Increases Atmospheric GHG",
-                ca_f_body: "Extracting and burning geological fossil fuels adds new CO₂ outside the existing carbon cycle. Anchored against the 94.0 gCO₂e/MJ reference.",
-                ca_b_tag: "GREEN METHANOL · SUSTAINABLE", ca_b_h3: "Biogenic Carbon Already in Circulation",
-                ca_b_body: "Photosynthesis converts atmospheric carbon into biomass carbon, supporting lifecycle GHG reduction (target −70%+, LCA pending) across fuels, materials, and SAF.",
-                ca_upstream: "<b>Upstream emissions accounted:</b> Harvesting, transport, and processing carry energy inputs. Disclosing them upfront supports <b>target −70%+</b> prior to <b>ISCC EU / REDcert verification</b>.",
-                ca_e1_k: "MARINE FUEL", ca_e1_v: "Compliance bunkering (4 partner MOUs)",
-                ca_e2_k: "BIOREFINERY", ca_e2_v: "Feedstock for materials, chemicals & fibers",
-                ca_e3_k: "SAF (MtJ)", ca_e3_v: "Product expansion into aviation fuel",
-                ca_delta: "Auditable <b>lifecycle LCA REDUCTION</b> underpins expansion from marine fuel to materials and SAF.",
+                ca_eyebrow: "CARBON CYCLE · BIOGENIC LOOP",
+                ca_title: "Why Waste Biomass Matters<br>for Carbon Neutrality",
+                ca_lead: "The answer lies in the Earth's carbon cycle.",
+                ca_bio_h: "2050 Carbon-Neutral Society",
+                ca_bio_sub: "Biorefinery Industry: Replacing petroleum with biomass-based clean methanol",
+                ca_bio_l1: "Biomass feedstock → Clean methanol → Replacing petroleum & petrochemical products",
+                ca_bio_l2: "Replacing fossil carbon with biomass carbon (fuels, materials, plastics, fibers)",
+                ca_img_cap: "Natural uptake (photosynthesis) → Biomass (plant waste) → Clean methanol (fuel & chemical) → Replacing petrochemicals & transport fuels → Atmospheric CO₂ cycle",
+                ca_s1_t: "Photosynthesis", ca_s1_d: "Plants absorb CO₂ from the air to build biomass.",
+                ca_s2_t: "Waste Biomass", ca_s2_d: "Uncollected biomass decays or burns, releasing carbon back to the air while its energy goes unused.",
+                ca_s3_t: "Clean Methanol", ca_s3_d: "That carbon and energy are captured in clean methanol.",
+                ca_s4_t: "Marine Fuel", ca_s4_d: "Using the fuel releases CO₂—carbon the plants originally took from the air.",
+                ca_loop: "↻ Emitted CO₂ returns to plants through photosynthesis.",
+                ca_f_h3: "Fossil Fuel",
+                ca_f_body: "Extracts carbon buried underground, adding new CO₂ to the atmosphere.",
+                ca_b_h3: "Clean Methanol",
+                ca_b_body: "Uses carbon already in circulation. Displacing fossil fuels avoids adding new fossil carbon.",
+                ca_upstream: "Emissions also occur during feedstock collection, transport, and production. Actual reductions are verified through <b>Life Cycle Assessment (LCA)</b>.",
                 s3_h: "Demand Is Growing,<br>Domestic Output Is Zero.",
                 s3_sub: "Expanding dual-fuel orders and carbon costs elevate the strategic value of local production.",
                 s3_d_lbl: "DEMAND", s3_d1: "• Methanol dual-fuel vessel orders", s3_d2: "• EU & IMO carbon cost pressure", s3_d3: "• MOUs with 4 trading & shipping partners",
