@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko" class="scroll-smooth">
 <head>
-    <!-- ECOMETHANOL IR v16 -->
+    <!-- ECOMETHANOL IR v17 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>ECOMETHANOL | 국내 첫 상업용 청정메탄올 프로젝트</title>
@@ -191,6 +191,33 @@
         .eco-tr__delta { font-size: 11.5px; color: var(--t-sub); margin: 14px 0 0; padding: 10px 12px; border-radius: 7px; background: var(--t-green-bg); line-height: 1.6; }
         .eco-tr__delta b { color: var(--t-green); }
         @media(max-width:680px) { .eco-tr__grid { grid-template-columns: 1fr; } }
+
+        .eco-ca {
+            --c-ink: #0F1E17; --c-sub: #5A6B62; --c-mute: #8B9A92; --c-line: #DDE5E0;
+            --c-bg: #FFFFFF; --c-subtle: #F6F9F7; --c-green: #0E7A4F; --c-green-bg: #EAF6F0;
+            --c-warn: #B8730E; --c-warn-bg: #FDF5E6;
+            max-width: 758px; margin: 0 auto; color: var(--c-ink); font-size: 16px; line-height: 1.5;
+        }
+        .eco-ca * { box-sizing: border-box; }
+        .eco-ca__eyebrow { font-size: 10.5px; letter-spacing: .14em; color: var(--c-mute); font-weight: 700; margin: 0; }
+        .eco-ca__title { font-size: 21px; font-weight: 700; line-height: 1.36; margin: 7px 0 6px; letter-spacing: -.01em; }
+        .eco-ca__lead { font-size: 12.5px; color: var(--c-sub); line-height: 1.65; margin: 0 0 18px; }
+        .eco-ca__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .eco-ca__card { border: 0.5px solid var(--c-line); border-radius: 9px; padding: 14px; background: var(--c-bg); }
+        .eco-ca__card--hi { border-color: var(--c-green); background: var(--c-subtle); }
+        .eco-ca__tag { font-size: 10px; font-weight: 700; letter-spacing: .06em; color: var(--c-warn); margin: 0 0 6px; }
+        .eco-ca__card--hi .eco-ca__tag { color: var(--c-green); }
+        .eco-ca__h3 { font-size: 13px; font-weight: 700; margin: 0 0 6px; line-height: 1.35; }
+        .eco-ca__body { font-size: 11.5px; color: var(--c-sub); line-height: 1.68; margin: 0; }
+        .eco-ca__up { margin-top: 12px; padding: 12px 14px; border-radius: 8px; background: var(--c-warn-bg); border: 0.5px solid rgba(184,115,14,.28); font-size: 11.5px; color: var(--c-sub); line-height: 1.65; }
+        .eco-ca__up b { color: var(--c-ink); }
+        .eco-ca__exp { margin-top: 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+        .eco-ca__ep { border: 0.5px solid var(--c-line); border-radius: 8px; padding: 11px 12px; background: var(--c-bg); }
+        .eco-ca__ep-k { font-size: 10px; font-weight: 700; color: var(--c-green); margin: 0 0 3px; }
+        .eco-ca__ep-v { font-size: 11px; color: var(--c-sub); line-height: 1.55; margin: 0; }
+        .eco-ca__delta { font-size: 11.5px; color: var(--c-sub); margin: 12px 0 0; padding: 10px 12px; border-radius: 7px; background: var(--c-green-bg); line-height: 1.6; }
+        .eco-ca__delta b { color: var(--c-green); }
+        @media(max-width:640px) { .eco-ca__grid, .eco-ca__exp { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body class="bg-white text-navy font-sans antialiased selection:bg-emeraldBrand selection:text-white overflow-x-hidden">
@@ -395,6 +422,54 @@
                         </tbody>
                     </table>
                 </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== S2-2/2-3. 탄소 회계 & 제품 확장 ==================== -->
+    <section id="carbon-accounting" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="bg-slate-50 border border-slateBorder rounded-2xl p-6 sm:p-10 shadow-sm">
+                <section class="eco-ca" aria-labelledby="eco-ca-title">
+                    <p class="eco-ca__eyebrow" data-i18n="ca_eyebrow">CARBON ACCOUNTING · ↻ CIRCULAR PATHWAY</p>
+                    <h2 class="eco-ca__title" id="eco-ca-title" data-i18n="ca_title">연료를 태울 때 CO₂가 나오는데, 왜 순환 자산인가.</h2>
+                    <p class="eco-ca__lead" data-i18n="ca_lead">감축 주장의 핵심은 탄소의 출처입니다. 땅속 화석 탄소를 끌어올리는 대신 이미 순환 중인 바이오 탄소를 활용합니다.</p>
+
+                    <div class="eco-ca__grid">
+                        <article class="eco-ca__card">
+                            <p class="eco-ca__tag" data-i18n="ca_f_tag">화석연료 · 순증</p>
+                            <h3 class="eco-ca__h3" data-i18n="ca_f_h3">땅속 탄소를 꺼내 대기 총량 증가</h3>
+                            <p class="eco-ca__body" data-i18n="ca_f_body">지하에 고정된 탄소를 연소해 대기 중 총량을 늘립니다. 기준선 비교지표(94.0 gCO₂e/MJ)의 출발점입니다.</p>
+                        </article>
+                        <article class="eco-ca__card eco-ca__card--hi">
+                            <p class="eco-ca__tag" data-i18n="ca_b_tag">청정메탄올 · ↻ 재순환</p>
+                            <h3 class="eco-ca__h3" data-i18n="ca_b_h3">이미 순환 중인 바이오 탄소 활용</h3>
+                            <p class="eco-ca__body" data-i18n="ca_b_body">산림 바이오매스가 흡수한 탄소를 전환합니다. 연료·소재·SAF로 이어지는 순환 회계(목표 −70%+, LCA 검증 예정)의 기반입니다.</p>
+                        </article>
+                    </div>
+
+                    <div class="eco-ca__up" data-i18n="ca_upstream">
+                        <b>업스트림 배출 인정:</b> 원료 수집·운송·생산 과정에도 화석 에너지가 투입됩니다. 이 배출을 숨기지 않고 계상하기에 완전한 0이 아니라 <b>목표 −70%+</b>로 표기하며, 최종 수치는 <b>ISCC EU·REDcert 검증</b>으로 확정합니다.
+                    </div>
+
+                    <div class="eco-ca__exp">
+                        <div class="eco-ca__ep">
+                            <p class="eco-ca__ep-k" data-i18n="ca_e1_k">01 · 선박연료</p>
+                            <p class="eco-ca__ep-v" data-i18n="ca_e1_v">규제 대응 벙커링 수요(4개사 MOU)</p>
+                        </div>
+                        <div class="eco-ca__ep">
+                            <p class="eco-ca__ep-k" data-i18n="ca_e2_k">02 · 바이오리파이너리</p>
+                            <p class="eco-ca__ep-v" data-i18n="ca_e2_v">소재·화학·플라스틱·섬유 기초원료</p>
+                        </div>
+                        <div class="eco-ca__ep">
+                            <p class="eco-ca__ep-k" data-i18n="ca_e3_k">03 · SAF (MtJ)</p>
+                            <p class="eco-ca__ep-v" data-i18n="ca_e3_v">항공 탈탄소 연료로의 제품 확장</p>
+                        </div>
+                    </div>
+
+                    <p class="eco-ca__delta" data-i18n="ca_delta">업스트림까지 계상해 검증받는 <b>순환 회계</b>가 연료·소재·SAF 확장의 기준이 됩니다.</p>
+                </section>
             </div>
         </div>
     </section>
@@ -1090,6 +1165,18 @@
                 fc_r2: "기존 인프라 재사용", fc_ok: "가능", fc_part: "부분 가능", fc_imp: "제한적", fc_imp2: "어려움",
                 fc_r3: "독성 / 누출 이슈", fc_low: "낮음", fc_lng: "메탄 누출 우려", fc_high: "높음", fc_low2: "낮음 (폭발 주의)",
                 fc_r4: "상업 공급 실적", fc_s1: "축적 중", fc_s2: "성숙", fc_s3: "초기", fc_s4: "극초기",
+                ca_eyebrow: "CARBON ACCOUNTING · ↻ CIRCULAR PATHWAY",
+                ca_title: "연료를 태울 때 CO₂가 나오는데, 왜 순환 자산인가.",
+                ca_lead: "감축 주장의 핵심은 탄소의 출처입니다. 땅속 화석 탄소를 끌어올리는 대신 이미 순환 중인 바이오 탄소를 활용합니다.",
+                ca_f_tag: "화석연료 · 순증", ca_f_h3: "땅속 탄소를 꺼내 대기 총량 증가",
+                ca_f_body: "지하에 고정된 탄소를 연소해 대기 중 총량을 늘립니다. 기준선 비교지표(94.0 gCO₂e/MJ)의 출발점입니다.",
+                ca_b_tag: "청정메탄올 · ↻ 재순환", ca_b_h3: "이미 순환 중인 바이오 탄소 활용",
+                ca_b_body: "산림 바이오매스가 흡수한 탄소를 전환합니다. 연료·소재·SAF로 이어지는 순환 회계(목표 −70%+, LCA 검증 예정)의 기반입니다.",
+                ca_upstream: "<b>업스트림 배출 인정:</b> 원료 수집·운송·생산 과정에도 화석 에너지가 투입됩니다. 이 배출을 숨기지 않고 계상하기에 완전한 0이 아니라 <b>목표 −70%+</b>로 표기하며, 최종 수치는 <b>ISCC EU·REDcert 검증</b>으로 확정합니다.",
+                ca_e1_k: "01 · 선박연료", ca_e1_v: "규제 대응 벙커링 수요(4개사 MOU)",
+                ca_e2_k: "02 · 바이오리파이너리", ca_e2_v: "소재·화학·플라스틱·섬유 기초원료",
+                ca_e3_k: "03 · SAF (MtJ)", ca_e3_v: "항공 탈탄소 연료로의 제품 확장",
+                ca_delta: "업스트림까지 계상해 검증받는 <b>순환 회계</b>가 연료·소재·SAF 확장의 기준이 됩니다.",
                 s3_h: "선행하는 수요,<br>선점 가능한 국내 거점",
                 s3_sub: "메탄올 추진선 확대와 규제 비용이 맞물리며, 국내 생산 인프라의 전략적 가치가 커집니다.",
                 s3_d_lbl: "DEMAND (수요)", s3_d1: "• 메탄올 추진선 발주 확대", s3_d2: "• EU·IMO 탄소 비용 압박", s3_d3: "• 트레이딩·해운 4개사 MOU 체결",
@@ -1224,6 +1311,18 @@
                 fc_r2: "Existing Infra Reuse", fc_ok: "Possible", fc_part: "Partial", fc_imp: "Limited", fc_imp2: "Difficult",
                 fc_r3: "Toxicity / Leakage", fc_low: "Low", fc_lng: "Methane slip", fc_high: "High", fc_low2: "Low (Flammability)",
                 fc_r4: "Commercial Supply", fc_s1: "Building", fc_s2: "Mature", fc_s3: "Early", fc_s4: "Nascent",
+                ca_eyebrow: "CARBON ACCOUNTING · ↻ CIRCULAR PATHWAY",
+                ca_title: "Burning Emits CO₂—Why Is It a Circular Asset?",
+                ca_lead: "Credibility starts with carbon origin: recycling biogenic carbon in circulation rather than adding subsurface fossil carbon.",
+                ca_f_tag: "FOSSIL · NET ADDITION", ca_f_h3: "Subsurface Carbon Raises Atmospheric Stock",
+                ca_f_body: "Combusting geological carbon adds to atmospheric totals. Anchored against the 94.0 gCO₂e/MJ reference.",
+                ca_b_tag: "GREEN METHANOL · ↻ RECIRCULATION", ca_b_h3: "Biogenic Carbon Already in Circulation",
+                ca_b_body: "Converts forest-residue carbon into a circular pathway (target −70%+, LCA pending) across fuels, materials, and SAF.",
+                ca_upstream: "<b>Upstream emissions accounted:</b> Harvesting, transport, and processing carry energy inputs. Disclosing them upfront supports <b>target −70%+</b> prior to <b>ISCC EU / REDcert verification</b>.",
+                ca_e1_k: "01 · MARINE FUEL", ca_e1_v: "Compliance bunkering (4 partner MOUs)",
+                ca_e2_k: "02 · BIOREFINERY", ca_e2_v: "Feedstock for materials, chemicals & fibers",
+                ca_e3_k: "03 · SAF (MtJ)", ca_e3_v: "Product expansion into aviation fuel",
+                ca_delta: "Auditable <b>circular accounting</b> underpins expansion from marine fuel to materials and SAF.",
                 s3_h: "Demand Leads;<br>First-Mover Domestic Hub",
                 s3_sub: "Expanding dual-fuel orders and carbon costs elevate the strategic value of local production.",
                 s3_d_lbl: "DEMAND", s3_d1: "• Methanol dual-fuel vessel orders", s3_d2: "• EU & IMO carbon cost pressure", s3_d3: "• MOUs with 4 trading & shipping partners",
