@@ -105,6 +105,72 @@
             .eco-ig__kpi, .eco-ig__mcell, .eco-ig__caution, .eco-ig__fig { break-inside: avoid; }
             .eco-ig__track, .eco-ig__fill, .eco-ig__mcell--hi { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
         }
+
+        .eco-reg {
+            --r-ink: #0F1E17; --r-sub: #5A6B62; --r-mute: #8B9A92; --r-line: #DDE5E0;
+            --r-line2: #EDF2EF; --r-bg: #FFFFFF; --r-subtle: #F6F9F7; --r-green: #0E7A4F;
+            --r-green-bg: #EAF6F0; --r-blue: #1668B3; --r-blue-bg: #EAF2FA;
+            max-width: 758px; margin: 0 auto; color: var(--r-ink); font-size: 16px; line-height: 1.5;
+        }
+        .eco-reg * { box-sizing: border-box; }
+        .eco-reg__eyebrow { font-size: 10.5px; letter-spacing: .14em; color: var(--r-mute); font-weight: 700; margin: 0; }
+        .eco-reg__title { font-size: 21px; font-weight: 700; line-height: 1.36; margin: 7px 0 6px; letter-spacing: -.01em; }
+        .eco-reg__lead { font-size: 12.5px; color: var(--r-sub); line-height: 1.65; margin: 0 0 18px; }
+        .eco-reg__cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .eco-reg__card { border: 0.5px solid var(--r-line); border-radius: 9px; padding: 14px 14px 12px; background: var(--r-bg); }
+        .eco-reg__card--hi { border-color: var(--r-blue); background: var(--r-blue-bg); }
+        .eco-reg__tag { font-size: 10px; font-weight: 700; letter-spacing: .06em; color: var(--r-green); margin: 0 0 6px; }
+        .eco-reg__card--hi .eco-reg__tag { color: var(--r-blue); }
+        .eco-reg__h3 { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; line-height: 1.35; }
+        .eco-reg__body { font-size: 11.5px; color: var(--r-sub); line-height: 1.7; margin: 0; }
+        .eco-reg__tbl { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 11px; }
+        .eco-reg__cap { text-align: left; font-size: 10px; color: var(--r-mute); padding-bottom: 6px; }
+        .eco-reg__tbl th { text-align: left; font-weight: 700; font-size: 10px; color: var(--r-mute); padding: 6px 8px; border-bottom: 1px solid var(--r-line); letter-spacing: .03em; }
+        .eco-reg__tbl td { padding: 8px; border-bottom: 1px solid var(--r-line2); color: var(--r-sub); line-height: 1.5; }
+        .eco-reg__tbl td:first-child { color: var(--r-ink); font-weight: 600; }
+        .eco-reg__delta { font-size: 11.5px; color: var(--r-sub); margin: 14px 0 0; padding: 10px 12px; border-radius: 7px; background: var(--r-green-bg); line-height: 1.6; }
+        .eco-reg__delta b { color: var(--r-green); }
+        .eco-reg__note { font-size: 9.5px; color: var(--r-mute); line-height: 1.65; margin: 10px 0 0; }
+        @media(max-width:600px) {
+            .eco-reg__cards { grid-template-columns: 1fr; }
+            .eco-reg__tbl { font-size: 10.5px; }
+            .eco-reg__tbl td, .eco-reg__tbl th { padding: 6px 4px; }
+        }
+        @media print {
+            .eco-reg { max-width: 100%; color: #000; }
+            .eco-reg__card, .eco-reg__tbl { break-inside: avoid; }
+            .eco-reg__card--hi, .eco-reg__delta { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
+        .eco-geo {
+            --g-ink: #0F1E17; --g-sub: #5A6B62; --g-mute: #8B9A92; --g-line: #DDE5E0;
+            --g-bg: #FFFFFF; --g-subtle: #F6F9F7; --g-green: #0E7A4F;
+            --g-green-bg: #EAF6F0; --g-blue: #1668B3; --g-blue-bg: #EAF2FA; --g-warn: #B8730E;
+            max-width: 758px; margin: 0 auto; color: var(--g-ink); font-size: 16px; line-height: 1.5;
+        }
+        .eco-geo * { box-sizing: border-box; }
+        .eco-geo__eyebrow { font-size: 10.5px; letter-spacing: .14em; color: var(--g-mute); font-weight: 700; margin: 0; }
+        .eco-geo__title { font-size: 21px; font-weight: 700; line-height: 1.36; margin: 7px 0 6px; letter-spacing: -.01em; }
+        .eco-geo__lead { font-size: 12.5px; color: var(--g-sub); line-height: 1.65; margin: 0 0 18px; }
+        .eco-geo__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+        .eco-geo__card { border: 0.5px solid var(--g-line); border-radius: 9px; padding: 13px; background: var(--g-bg); }
+        .eco-geo__card--hi { border-color: var(--g-blue); background: var(--g-blue-bg); }
+        .eco-geo__card--opt { border-color: var(--g-line); background: var(--g-subtle); }
+        .eco-geo__tag { font-size: 10px; font-weight: 700; letter-spacing: .05em; color: var(--g-green); margin: 0 0 6px; }
+        .eco-geo__card--hi .eco-geo__tag { color: var(--g-blue); }
+        .eco-geo__card--opt .eco-geo__tag { color: var(--g-warn); }
+        .eco-geo__h3 { font-size: 12.5px; font-weight: 700; margin: 0 0 8px; line-height: 1.35; }
+        .eco-geo__list { margin: 0; padding-left: 13px; }
+        .eco-geo__list li { font-size: 11px; color: var(--g-sub); line-height: 1.65; margin-bottom: 4px; }
+        .eco-geo__badge { display: inline-block; font-size: 9px; font-weight: 700; padding: 1px 5px; border-radius: 3px; background: rgba(184, 115, 14, .14); color: var(--g-warn); vertical-align: 1px; }
+        .eco-geo__delta { font-size: 11.5px; color: var(--g-sub); margin: 14px 0 0; padding: 10px 12px; border-radius: 7px; background: var(--g-green-bg); line-height: 1.6; }
+        .eco-geo__delta b { color: var(--g-green); }
+        @media(max-width:680px) { .eco-geo__grid { grid-template-columns: 1fr; } }
+        @media print {
+            .eco-geo { max-width: 100%; color: #000; }
+            .eco-geo__card { break-inside: avoid; }
+            .eco-geo__card--hi, .eco-geo__delta { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
     </style>
 </head>
 <body class="bg-white text-navy font-sans antialiased selection:bg-emeraldBrand selection:text-white overflow-x-hidden">
@@ -232,7 +298,7 @@
                     <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s2_c1_d">EU ETS와 FuelEU Maritime, IMO 기준이 강화되며 기존 연료의 비용 격차가 커지고 있습니다.</p>
                     <details class="mt-4 text-xs text-slate-500">
                         <summary class="cursor-pointer font-bold text-navy hover:text-emeraldBrand" data-i18n="s2_law_toggle">국내 관련 법적 근거 보기</summary>
-                        <p class="mt-2 leading-relaxed" data-i18n="s2_law_body">「석유 및 석유대체연료 사업법」상 바이오메탄올이 석유대체연료로 명시되어 있으며, 「녹색해운항로법」과 「북극항로 활용 촉진 및 연관산업 육성에 관한 특별법」을 통해 친환경 선박연료 생태계 조성이 제도화되고 있습니다.</p>
+                        <p class="mt-2 leading-relaxed" data-i18n="s2_law_body">「석유 및 석유대체연료 사업법 시행령」상 바이오메탄올이 석유대체연료로 열거되어 있으며, 「녹색해운항로법」과 「북극항로 활용 촉진 및 연관산업 육성에 관한 특별법」을 통해 친환경 선박연료 생태계 조성이 제도화되고 있습니다.</p>
                     </details>
                 </div>
                 <div class="bg-white rounded-xl border border-slateBorder p-7">
@@ -328,6 +394,115 @@
                         <li data-i18n="s3_s3">• 태백 Phase 1~3 계획: 105,000 t/yr</li>
                     </ul>
                 </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== S2-5. 제도적 근거 (Regulatory Standing) ==================== -->
+    <section id="regulatory" class="py-20 sm:py-24 bg-slate-50 border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="bg-white border border-slateBorder rounded-2xl p-6 sm:p-10 shadow-sm">
+                <section class="eco-reg" aria-labelledby="eco-reg-title">
+                    <p class="eco-reg__eyebrow" data-i18n="reg_eyebrow">REGULATORY STANDING · 시행 중</p>
+                    <h2 class="eco-reg__title" id="eco-reg-title" data-i18n="reg_title">규제가 만든 시장, 제도가 연 진입로</h2>
+                    <p class="eco-reg__lead" data-i18n="reg_lead">연료 지위와 녹색분류체계가 동시에 작동합니다. 이미 시행 중인 제도 위에서 상업 플랜트를 구축합니다.</p>
+
+                    <div class="eco-reg__cards">
+                        <article class="eco-reg__card">
+                            <p class="eco-reg__tag" data-i18n="reg_a_tag">A · 연료 지위</p>
+                            <h3 class="eco-reg__h3" data-i18n="reg_a_h3">「석유 및 석유대체연료 사업법 시행령」</h3>
+                            <p class="eco-reg__body" data-i18n="reg_a_body">바이오메탄올 열거 및 석유관리원 체계. 국내 첫 상업 생산으로 기존 유통·품질 틀에 바로 진입합니다.</p>
+                        </article>
+                        <article class="eco-reg__card eco-reg__card--hi">
+                            <p class="eco-reg__tag" data-i18n="reg_b_tag">B · 금융 지위</p>
+                            <h3 class="eco-reg__h3" data-i18n="reg_b_h3">한국형 녹색분류체계(K-Taxonomy)</h3>
+                            <p class="eco-reg__body" data-i18n="reg_b_body">2026년 1월 1일 시행 ‘청정메탄올 제조 활동’. 산림잔재 바이오 경로를 기반으로 녹색·정책금융 접점을 넓힙니다.</p>
+                        </article>
+                    </div>
+
+                    <table class="eco-reg__tbl">
+                        <caption class="eco-reg__cap" data-i18n="reg_cap">제도 근거 요약</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" data-i18n="reg_th1">제도</th>
+                                <th scope="col" data-i18n="reg_th2">근거</th>
+                                <th scope="col" data-i18n="reg_th3">이 사업에 주는 것</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-i18n="reg_r1_1">석유대체연료 지정</td>
+                                <td data-i18n="reg_r1_2">석유 및 석유대체연료 사업법 시행령</td>
+                                <td data-i18n="reg_r1_3">판매·혼합·품질관리 지위</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="reg_r2_1">석유대체연료 전문기관</td>
+                                <td data-i18n="reg_r2_2">산업통상자원부 (석유관리원)</td>
+                                <td data-i18n="reg_r2_3">품질기준·통계·기술개발 지원</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="reg_r3_1">청정메탄올 제조 활동</td>
+                                <td data-i18n="reg_r3_2">K-Taxonomy, 2026.1.1 시행</td>
+                                <td data-i18n="reg_r3_3">녹색금융·정책금융 접점</td>
+                            </tr>
+                            <tr>
+                                <td data-i18n="reg_r4_1">녹색해운항로 등</td>
+                                <td data-i18n="reg_r4_2">관련 특별법</td>
+                                <td data-i18n="reg_r4_3">국내 수요 기반</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p class="eco-reg__delta" data-i18n="reg_delta">규제는 비용이자 동시에 지위입니다. <b>제도는 이미 열렸습니다.</b></p>
+                    <p class="eco-reg__note" data-i18n="reg_note">시행령 조문·고시 세부 및 K-Taxonomy 사업별 충족 여부는 데이터룸·법률 검토 메모로 관리합니다.</p>
+                </section>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== S2-6. 거점 선정 기준 & 북극 규제 옵션 ==================== -->
+    <section id="geo" class="py-20 sm:py-24 bg-white border-b border-slateBorder">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+            <div class="bg-slate-50 border border-slateBorder rounded-2xl p-6 sm:p-10 shadow-sm">
+                <section class="eco-geo" aria-labelledby="eco-geo-title">
+                    <p class="eco-geo__eyebrow" data-i18n="geo_eyebrow">WHY THESE TWO PLACES</p>
+                    <h2 class="eco-geo__title" id="eco-geo-title" data-i18n="geo_title">두 거점의 기준은 원료·선적과 탄소가격입니다.</h2>
+                    <p class="eco-geo__lead" data-i18n="geo_lead">태백은 원료와 부지를 갖추고, 리가는 탄소가격이 높은 유럽 시장에 인접합니다. 북극 연료 규제는 사업계획에 반영하지 않는 옵션으로 둡니다.</p>
+
+                    <div class="eco-geo__grid">
+                        <article class="eco-geo__card">
+                            <p class="eco-geo__tag" data-i18n="geo_a_tag">A · 태백 (원료·인허가)</p>
+                            <h3 class="eco-geo__h3" data-i18n="geo_a_h3">동점산단·동해안 선적 연계</h3>
+                            <ul class="eco-geo__list">
+                                <li data-i18n="geo_a_l1">산림 부산물 조달·부지·통합환경허가 기반</li>
+                                <li data-i18n="geo_a_l2">동해안 항만을 통한 선적·벙커링 접근</li>
+                                <li data-i18n="geo_a_l3">남단을 우회하지 않는 북방 접근성</li>
+                            </ul>
+                        </article>
+                        <article class="eco-geo__card eco-geo__card--hi">
+                            <p class="eco-geo__tag" data-i18n="geo_b_tag">B · 리가 (탄소가격 시장)</p>
+                            <h3 class="eco-geo__h3" data-i18n="geo_b_h3">발트해·북해 권역 근접 거점</h3>
+                            <ul class="eco-geo__list">
+                                <li data-i18n="geo_b_l1">EU ETS·FuelEU Maritime 적용권 인접</li>
+                                <li data-i18n="geo_b_l2">태백 설계 복제 검토 (30,000 TPA, 2031년 목표)</li>
+                                <li data-i18n="geo_b_l3">항로 기점이 아닌 탄소가격 기준 선택</li>
+                            </ul>
+                        </article>
+                        <article class="eco-geo__card eco-geo__card--opt">
+                            <p class="eco-geo__tag" data-i18n="geo_c_tag">C · 북극 <span class="eco-geo__badge">옵션</span></p>
+                            <h3 class="eco-geo__h3" data-i18n="geo_c_h3">HFO 규제 대응 (미반영)</h3>
+                            <ul class="eco-geo__list">
+                                <li data-i18n="geo_c_l1">북극해 중유(HFO) 금지 규제의 통과 연료</li>
+                                <li data-i18n="geo_c_l2">통항 허가·쇄빙·계절 제약으로 계획 미반영</li>
+                                <li data-i18n="geo_c_l3">제도 확대 시 추가 검토 옵션</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <p class="eco-geo__delta" data-i18n="geo_delta">매출 기반은 항로가 아니라 <b>국내 0톤 공백과 발효된 탄소 규제</b>입니다.</p>
+                </section>
             </div>
         </div>
     </section>
@@ -568,9 +743,9 @@
                             <h3 class="text-xl font-extrabold" data-i18n="s7_lv_t">라트비아 · 리가</h3>
                             <span class="px-3 py-1 rounded bg-white/15 text-white text-xs font-bold">계획 · Freeport of Riga</span>
                         </div>
-                        <p class="text-sm text-slate-300 leading-relaxed mb-6" data-i18n="s7_lv_d">리가 자유항만청 및 AE Risinājumi와의 MOU(2026.10.20)를 바탕으로 유럽 거점(30,000 TPA, 50/50 SPV, 2031년 목표)을 검토합니다.</p>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6" data-i18n="s7_lv_d">리가 자유항만청 및 AE Risinājumi와의 MOU(2026.10.20)를 바탕으로 발트해·북해 인접 거점(30,000 TPA, 50/50 SPV, 2031년 목표)을 검토합니다.</p>
                     </div>
-                    <img src="nsr-route.jpg" alt="한국과 라트비아를 잇는 북극항로 지도" class="w-full h-auto rounded-lg border border-white/10">
+                    <img src="nsr-route.jpg" alt="동해안–발트해 권역 연계 참고도" class="w-full h-auto rounded-lg border border-white/10">
                 </div>
             </div>
 
@@ -840,6 +1015,42 @@
                 s3_sub: "메탄올 추진선 확대와 규제 비용이 맞물리며, 국내 생산 인프라의 전략적 가치가 커집니다.",
                 s3_d_lbl: "DEMAND (수요)", s3_d1: "• 메탄올 추진선 발주 확대", s3_d2: "• EU·IMO 탄소 비용 압박", s3_d3: "• 트레이딩·해운 4개사 MOU 체결",
                 s3_s_lbl: "SUPPLY (국내 공급)", s3_s1: "• 현재 국내 상업 생산량: 0 t", s3_s2: "• 태백 Phase 1 (2029년 하반기 목표): 15,000 t/yr", s3_s3: "• 태백 Phase 1~3 계획: 105,000 t/yr",
+                reg_eyebrow: "REGULATORY STANDING · 시행 중",
+                reg_title: "규제가 만든 시장, 제도가 연 진입로",
+                reg_lead: "연료 지위와 녹색분류체계가 동시에 작동합니다. 이미 시행 중인 제도 위에서 상업 플랜트를 구축합니다.",
+                reg_a_tag: "A · 연료 지위",
+                reg_a_h3: "「석유 및 석유대체연료 사업법 시행령」",
+                reg_a_body: "바이오메탄올 열거 및 석유관리원 체계. 국내 첫 상업 생산으로 기존 유통·품질 틀에 바로 진입합니다.",
+                reg_b_tag: "B · 금융 지위",
+                reg_b_h3: "한국형 녹색분류체계(K-Taxonomy)",
+                reg_b_body: "2026년 1월 1일 시행 ‘청정메탄올 제조 활동’. 산림잔재 바이오 경로를 기반으로 녹색·정책금융 접점을 넓힙니다.",
+                reg_cap: "제도 근거 요약",
+                reg_th1: "제도", reg_th2: "근거", reg_th3: "이 사업에 주는 것",
+                reg_r1_1: "석유대체연료 지정", reg_r1_2: "석유 및 석유대체연료 사업법 시행령", reg_r1_3: "판매·혼합·품질관리 지위",
+                reg_r2_1: "석유대체연료 전문기관", reg_r2_2: "산업통상자원부 (석유관리원)", reg_r2_3: "품질기준·통계·기술개발 지원",
+                reg_r3_1: "청정메탄올 제조 활동", reg_r3_2: "K-Taxonomy, 2026.1.1 시행", reg_r3_3: "녹색금융·정책금융 접점",
+                reg_r4_1: "녹색해운항로 등", reg_r4_2: "관련 특별법", reg_r4_3: "국내 수요 기반",
+                reg_delta: "규제는 비용이자 동시에 지위입니다. <b>제도는 이미 열렸습니다.</b>",
+                reg_note: "시행령 조문·고시 세부 및 K-Taxonomy 사업별 충족 여부는 데이터룸·법률 검토 메모로 관리합니다.",
+                geo_eyebrow: "WHY THESE TWO PLACES",
+                geo_title: "두 거점의 기준은 원료·선적과 탄소가격입니다.",
+                geo_lead: "태백은 원료와 부지를 갖추고, 리가는 탄소가격이 높은 유럽 시장에 인접합니다. 북극 연료 규제는 사업계획에 반영하지 않는 옵션으로 둡니다.",
+                geo_a_tag: "A · 태백 (원료·인허가)",
+                geo_a_h3: "동점산단·동해안 선적 연계",
+                geo_a_l1: "산림 부산물 조달·부지·통합환경허가 기반",
+                geo_a_l2: "동해안 항만을 통한 선적·벙커링 접근",
+                geo_a_l3: "남단을 우회하지 않는 북방 접근성",
+                geo_b_tag: "B · 리가 (탄소가격 시장)",
+                geo_b_h3: "발트해·북해 권역 근접 거점",
+                geo_b_l1: "EU ETS·FuelEU Maritime 적용권 인접",
+                geo_b_l2: "태백 설계 복제 검토 (30,000 TPA, 2031년 목표)",
+                geo_b_l3: "항로 기점이 아닌 탄소가격 기준 선택",
+                geo_c_tag: "C · 북극 <span class=\"eco-geo__badge\">옵션</span>",
+                geo_c_h3: "HFO 규제 대응 (미반영)",
+                geo_c_l1: "북극해 중유(HFO) 금지 규제의 통과 연료",
+                geo_c_l2: "통항 허가·쇄빙·계절 제약으로 계획 미반영",
+                geo_c_l3: "제도 확대 시 추가 검토 옵션",
+                geo_delta: "매출 기반은 항로가 아니라 <b>국내 0톤 공백과 발효된 탄소 규제</b>입니다.",
                 s4_h: "총사업비 1,200억 원 자본·금융 구조",
                 s4_sub: "자본금 320억 원(26.7%)과 금융조달 880억 원(73.3%)으로 구성했습니다. 항목별 배분과 재무 모델은 데이터룸에서 제공합니다.",
                 s4_f_t: "총사업비 조달 구조", s4_f_eq: "자본금 (Equity)", s4_f_dt: "금융조달 (Debt / PF 등)", s4_f_sum: "합계",
@@ -878,7 +1089,7 @@
                 s7_h: "태백에서 유럽까지<br>이어지는 확장 축",
                 s7_sub: "태백 Phase 1(15,000 t/yr)을 표준 모델로 Phase 1~3(105,000 t/yr)과 라트비아 리가 거점(30,000 t/yr)을 단계적으로 확장합니다.",
                 s7_kr_t: "대한민국 · 태백", s7_p1_badge: "추진 중", s7_p1_d: "2027년 착공 목표 → 2029년 하반기", s7_p1_l: "Phase 1 · 동점산업단지", s7_p2_l: "Phase 2 · 고토실", s7_p3_l: "Phase 3 · 장성",
-                s7_lv_t: "라트비아 · 리가", s7_lv_d: "리가 자유항만청 및 AE Risinājumi와의 MOU(2026.10.20)를 바탕으로 유럽 거점(30,000 TPA, 50/50 SPV, 2031년 목표)을 검토합니다.",
+                s7_lv_t: "라트비아 · 리가", s7_lv_d: "리가 자유항만청 및 AE Risinājumi와의 MOU(2026.10.20)를 바탕으로 발트해·북해 인접 거점(30,000 TPA, 50/50 SPV, 2031년 목표)을 검토합니다.",
                 who_t: "숲에서 바다와 하늘까지,<br>탄소중립의 길을 잇습니다",
                 who_d: "에코메탄올은 버려지는 바이오매스를 청정메탄올로 전환해 해운 탈탄소를 이끌고, 바이오리파이너리와 지속가능항공유(MtJ)로 확장합니다.",
                 s8_h: "핵심 파트너 및 협약 현황",
@@ -926,6 +1137,42 @@
                 s3_sub: "Expanding dual-fuel orders and carbon costs elevate the strategic value of local production.",
                 s3_d_lbl: "DEMAND", s3_d1: "• Methanol dual-fuel vessel orders", s3_d2: "• EU & IMO carbon cost pressure", s3_d3: "• MOUs with 4 trading & shipping partners",
                 s3_s_lbl: "SUPPLY (DOMESTIC)", s3_s1: "• Current Korea output: 0 t", s3_s2: "• Taebaek Phase 1 (H2 2029): 15,000 t/yr", s3_s3: "• Taebaek Phase 1–3 planned: 105,000 t/yr",
+                reg_eyebrow: "REGULATORY STANDING · IN FORCE",
+                reg_title: "Regulation Built the Market; Policy Opened the Track",
+                reg_lead: "Fuel status and green taxonomy align. Building a commercial plant on frameworks already in effect.",
+                reg_a_tag: "A · FUEL STATUS",
+                reg_a_h3: "Enforcement Decree of the Petroleum & Alternative Fuel Act",
+                reg_a_body: "Lists biomethanol alongside K-Petro oversight. First domestic commercial output enters existing quality and distribution tracks.",
+                reg_b_tag: "B · FINANCE STATUS",
+                reg_b_h3: "Korean Taxonomy (K-Taxonomy)",
+                reg_b_body: "Clean methanol manufacturing in force Jan 1, 2026. Forest-residue biomass pathways expand green and policy finance access.",
+                reg_cap: "Regulatory summary",
+                reg_th1: "Framework", reg_th2: "Basis", reg_th3: "Role for project",
+                reg_r1_1: "Alternative fuel listing", reg_r1_2: "Petroleum Act Enforcement Decree", reg_r1_3: "Sales, blending & quality status",
+                reg_r2_1: "Designated agency", reg_r2_2: "MOTIE (Korea Petroleum Quality & Distribution Auth.)", reg_r2_3: "Standards, stats & R&D support",
+                reg_r3_1: "Clean methanol activity", reg_r3_2: "K-Taxonomy, effective Jan 1, 2026", reg_r3_3: "Green & policy finance access",
+                reg_r4_1: "Green corridors & acts", reg_r4_2: "Special legislation", reg_r4_3: "Domestic demand track",
+                reg_delta: "Regulation is both cost and standing. <b>The framework is already open.</b>",
+                reg_note: "Decree citations and project-level K-Taxonomy eligibility are maintained in the data room and legal memos.",
+                geo_eyebrow: "WHY THESE TWO PLACES",
+                geo_title: "Anchored by Feedstock, Shipping, and Carbon Price.",
+                geo_lead: "Taebaek pairs feedstock and permits; Riga sits near high-carbon European markets. Arctic fuel rules remain a non-modeled option.",
+                geo_a_tag: "A · TAEBAEK (FEEDSTOCK & PERMITS)",
+                geo_a_h3: "Dongjeom & East Coast Dispatch",
+                geo_a_l1: "Forestry supply, site, and integrated permit base",
+                geo_a_l2: "Loading and bunkering via East Coast ports",
+                geo_a_l3: "Northern access without rounding the south",
+                geo_b_tag: "B · RIGA (CARBON PRICE MARKET)",
+                geo_b_h3: "Baltic & North Sea Proximity",
+                geo_b_l1: "Adjacent to EU ETS and FuelEU Maritime zones",
+                geo_b_l2: "Replication under review (30,000 TPA, 2031 target)",
+                geo_b_l3: "Chosen for carbon pricing, not route-hub status",
+                geo_c_tag: "C · ARCTIC <span class=\"eco-geo__badge\">OPTION</span>",
+                geo_c_h3: "HFO Rule Alignment (Unmodeled)",
+                geo_c_l1: "Compatible with Arctic HFO restrictions",
+                geo_c_l2: "Excluded from plan due to transit, ice & seasonality",
+                geo_c_l3: "Contingency upside as rules expand",
+                geo_delta: "Revenue rests on <b>zero domestic supply and active carbon rules</b>, not transit routes.",
                 s4_h: "KRW 120B Capital and Financing Structure",
                 s4_sub: "Structured with KRW 32B equity (26.7%) and KRW 88B financing (73.3%). Allocations and financial models are available in the data room.",
                 s4_f_t: "Funding Structure", s4_f_eq: "Equity", s4_f_dt: "Debt / PF & Financing", s4_f_sum: "Total",
@@ -964,7 +1211,7 @@
                 s7_h: "Expansion Axis From<br>Taebaek to Europe",
                 s7_sub: "Anchored by Taebaek Phase 1 (15,000 t/yr), scaling across Phase 1–3 (105,000 t/yr) and Riga, Latvia (30,000 t/yr).",
                 s7_kr_t: "Republic of Korea · Taebaek", s7_p1_badge: "In Progress", s7_p1_d: "2027 target → H2 2029", s7_p1_l: "Phase 1 · Dongjeom", s7_p2_l: "Phase 2 · Gotosil", s7_p3_l: "Phase 3 · Jangseong",
-                s7_lv_t: "Latvia · Riga", s7_lv_d: "Under the MOU (Oct 20, 2026) with Freeport of Riga Authority and AE Risinājumi, the 30,000 TPA hub (50/50 SPV, 2031 target) is under review.",
+                s7_lv_t: "Latvia · Riga", s7_lv_d: "Under the MOU (Oct 20, 2026) with Freeport of Riga Authority and AE Risinājumi, the Baltic-adjacent 30,000 TPA hub (50/50 SPV, 2031 target) is under review.",
                 who_t: "From forest to sea and sky,<br>connecting the path to net-zero",
                 who_d: "Converting biomass waste into green methanol for shipping decarbonization, biorefineries, and SAF (MtJ).",
                 s8_h: "Key Partners & Agreement Status",
