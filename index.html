@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko" class="scroll-smooth">
 <head>
-    <!-- ECOMETHANOL IR v17 -->
+    <!-- ECOMETHANOL IR v18 -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>ECOMETHANOL | 국내 첫 상업용 청정메탄올 프로젝트</title>
@@ -218,6 +218,26 @@
         .eco-ca__delta { font-size: 11.5px; color: var(--c-sub); margin: 12px 0 0; padding: 10px 12px; border-radius: 7px; background: var(--c-green-bg); line-height: 1.6; }
         .eco-ca__delta b { color: var(--c-green); }
         @media(max-width:640px) { .eco-ca__grid, .eco-ca__exp { grid-template-columns: 1fr; } }
+
+        .eco-tv {
+            display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 22px;
+        }
+        .eco-tv__row {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+        }
+        .eco-tv__card {
+            position: relative; border-radius: 12px; overflow: hidden;
+            border: 1px solid #DDE5E0; background: #071324;
+        }
+        .eco-tv__card img {
+            width: 100%; height: 220px; object-fit: cover; display: block;
+        }
+        .eco-tv__cap {
+            padding: 10px 12px; background: rgba(7, 19, 36, 0.92); color: #E2E8F0;
+            font-size: 12px; line-height: 1.45;
+        }
+        .eco-tv__cap b { color: #35A46F; }
+        @media (max-width: 640px) { .eco-tv__row { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body class="bg-white text-navy font-sans antialiased selection:bg-emeraldBrand selection:text-white overflow-x-hidden">
@@ -339,6 +359,28 @@
                 국가 석탄 생산의 핵심 거점이었던 이 땅의 산업·전력·물류 기반을 산림 바이오매스 기반 청정메탄올 생산으로 전환합니다.
                 유럽 시장이 익숙한 정의로운 전환(Just Transition)의 문법이 국내 첫 상업 플랜트의 실행 속도와 연결됩니다.
             </p>
+            <div id="transition-visuals" class="eco-tv">
+                <div class="eco-tv__row">
+                    <figure class="eco-tv__card">
+                        <img src="tb-past1.jpg" alt="과거 태백 석탄 산업 및 선탄 설비">
+                        <figcaption class="eco-tv__cap" data-i18n="tv_past1"><b>과거 · 석탄 생산 거점</b> — 전국 석탄 생산의 중추를 담당했던 산업 현장</figcaption>
+                    </figure>
+                    <figure class="eco-tv__card">
+                        <img src="tb-past2.jpg" alt="과거 태백 갱도 내 광부들">
+                        <figcaption class="eco-tv__cap" data-i18n="tv_past2"><b>과거 · 1987년 12만 도시의 기억</b> — 2024년 6월 장성광업소 폐광까지 이어진 전환기</figcaption>
+                    </figure>
+                </div>
+                <div class="eco-tv__row">
+                    <figure class="eco-tv__card">
+                        <img src="tb-future1.jpg" alt="미래 청정메탄올 플랜트 및 바이오매스 조화">
+                        <figcaption class="eco-tv__cap" data-i18n="tv_fut1"><b>미래 · 동점산단 상업 플랜트</b> — 산림 바이오매스 기반 청정메탄올 생산(2027 착공 목표)</figcaption>
+                    </figure>
+                    <figure class="eco-tv__card">
+                        <img src="tb-future2.jpg" alt="미래 친환경 연료 및 순환 모빌리티 개념도">
+                        <figcaption class="eco-tv__cap" data-i18n="tv_fut2"><b>미래 · 저탄소 연료·소재 확장</b> — 해운 벙커링·바이오리파이너리·SAF 연계</figcaption>
+                    </figure>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -1150,6 +1192,10 @@
                 hero_b1: "● 2027년 착공 목표", hero_b2: "● 2029년 하반기 상업생산 목표", hero_b3: "● 총사업비 1,200억 원",
                 hero_cta_1: "투자 안내서 요청", hero_cta_2: "조달 구조 보기",
                 m1_label: "태백 Phase 1 목표 생산능력", m2_label: "현재 국내 상업 생산량", m3_label: "태백 Phase 1~3 계획", m4_label: "라트비아 리가 계획",
+                tv_past1: "<b>과거 · 석탄 생산 거점</b> — 전국 석탄 생산의 중추를 담당했던 산업 현장",
+                tv_past2: "<b>과거 · 1987년 12만 도시의 기억</b> — 2024년 6월 장성광업소 폐광까지 이어진 전환기",
+                tv_fut1: "<b>미래 · 동점산단 상업 플랜트</b> — 산림 바이오매스 기반 청정메탄올 생산(2027 착공 목표)",
+                tv_fut2: "<b>미래 · 저탄소 연료·소재 확장</b> — 해운 벙커링·바이오리파이너리·SAF 연계",
                 tr_eyebrow: "INDUSTRIAL TRANSITION · TAEBAEK",
                 tr_intro_p: "1987년 12만 명을 넘던 태백은 2024년 6월 장성광업소 폐광을 거치며 약 3만 6천 명 규모의 전환 도시로 재편되고 있습니다. 국가 석탄 생산의 핵심 거점이었던 이 땅의 산업·전력·물류 기반을 산림 바이오매스 기반 청정메탄올 생산으로 전환합니다. 유럽 시장이 익숙한 정의로운 전환(Just Transition)의 문법이 국내 첫 상업 플랜트의 실행 속도와 연결됩니다.",
                 s2_h: "선택이 아니라,<br>커지는 규제 비용의 문제입니다.",
@@ -1296,6 +1342,10 @@
                 hero_b1: "● Groundbreaking target: 2027", hero_b2: "● Commercial output target: H2 2029", hero_b3: "● Total CAPEX: KRW 120B",
                 hero_cta_1: "Request Teaser", hero_cta_2: "Funding Structure",
                 m1_label: "Taebaek Phase 1 target", m2_label: "Current Korea commercial output", m3_label: "Taebaek Phase 1–3 planned", m4_label: "Riga, Latvia planned",
+                tv_past1: "<b>Past · Coal Heritage</b> — Industrial base that anchored national coal output",
+                tv_past2: "<b>Past · 120K Era (1987)</b> — Transition through the June 2024 Jangseong closure",
+                tv_fut1: "<b>Future · Dongjeom Plant</b> — Forest-biomass clean methanol (2027 target)",
+                tv_fut2: "<b>Future · Fuels &amp; Materials</b> — Scaling to bunkering, biorefineries &amp; SAF",
                 tr_eyebrow: "INDUSTRIAL TRANSITION · TAEBAEK",
                 tr_intro_p: "From over 120,000 in 1987 to roughly 36,000 following the June 2024 Jangseong mine closure, Taebaek is reconfiguring its industrial, power, and logistics base around forest-biomass clean methanol. It is a Just Transition grammar European capital already prices.",
                 s2_h: "Less a choice,<br>more a rising compliance cost.",
